@@ -1,10 +1,11 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { Arrow } from '@/components/Arrow';
+import { CtaBand } from '@/components/CtaBand';
 import { HeroOrnament } from '@/components/HeroOrnament';
-import { PreviewMedia } from '@/components/PreviewMedia';
+import { CategoryGlyph } from '@/components/Iso';
+import { ProjectCard } from '@/components/ProjectCard';
 import { StatusBadge } from '@/components/StatusBadge';
-import { OFFICIAL_SITE_URL } from '@/config/site';
 import { getDictionary } from '@/content/dictionary';
 import { CATEGORY_IDS, STATUS_IDS } from '@/content/types';
 import { getAllItems, getFeaturedItems, getItemsByCategory } from '@/lib/catalogue';
@@ -25,6 +26,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const dict = getDictionary(locale);
   const featured = getFeaturedItems();
   const total = getAllItems().length;
+  const systems = getItemsByCategory('business-systems');
+  const systemsCopy = dict.services.items['business-systems'];
 
   return (
     <>
@@ -33,15 +36,15 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           <div className="hero__copy">
             <p className="eyebrow">{dict.home.eyebrow}</p>
             <h1 id="hero-title" className="hero__title">
-              {dict.home.title}
+              {dict.home.title} <span className="accent">{dict.home.titleAccent}</span>
             </h1>
             <p className="hero__lead">{dict.home.lead}</p>
             <div className="hero__actions">
-              <Link href={href(locale, 'showcase')} className="button button--primary">
+              <Link href={href(locale, 'showcase')} className="button button--primary button--lg">
                 {dict.home.primaryCta}
                 <Arrow />
               </Link>
-              <Link href={href(locale, 'services')} className="button button--secondary">
+              <Link href={href(locale, 'services')} className="button button--secondary button--lg">
                 {dict.home.secondaryCta}
               </Link>
             </div>
@@ -51,7 +54,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </div>
       </section>
 
-      <section className="section disciplines" aria-labelledby="disciplines-title">
+      <section className="section section--subtle disciplines" aria-labelledby="disciplines-title">
         <div className="container">
           <header className="section__header">
             <p className="eyebrow">{dict.home.disciplinesEyebrow}</p>
@@ -64,14 +67,17 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             {CATEGORY_IDS.map((id, i) => {
               const count = getItemsByCategory(id).length;
               return (
-                <li key={id} className="triptych__item">
-                  <p className="triptych__numeral" aria-hidden="true">
-                    {ROMAN[i]}
-                  </p>
+                <li key={id} className="card triptych__item">
+                  <div className="triptych__head">
+                    <p className="triptych__numeral" aria-hidden="true">
+                      {ROMAN[i]}
+                    </p>
+                    <CategoryGlyph kind={id} />
+                  </div>
                   <h3 className="triptych__title">{dict.categories[id].label}</h3>
                   <p className="triptych__body">{dict.categories[id].blurb}</p>
                   <p className="triptych__count">{dict.home.disciplineCount(count)}</p>
-                  <Link href={`${href(locale, 'showcase')}?category=${id}`} className="text-link">
+                  <Link href={`${href(locale, 'showcase')}?category=${id}`} className="text-link stretched-link">
                     {dict.home.disciplineCta}
                     <span className="visually-hidden">: {dict.categories[id].label}</span>
                     <Arrow />
@@ -92,33 +98,25 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             </h2>
             <p className="section__lead">{dict.home.featuredLead}</p>
           </header>
-          <ul className="feature-list">
-            {featured.map((item, i) => (
-              <li key={item.code} className={`feature ${i % 2 === 1 ? 'feature--reverse' : ''}`}>
-                <div className="feature__media">
-                  <PreviewMedia item={item} locale={locale} labels={dict.media} />
-                </div>
-                <div className="feature__copy">
-                  <p className="feature__kicker">
-                    <span className="feature__code">{item.code}</span>
-                    <span>{dict.categories[item.category].label}</span>
-                  </p>
-                  <h3 className="feature__name">
-                    <Link href={href(locale, 'showcase', item.slug)} className="stretched-link">
-                      <bdi>{item.name[locale]}</bdi>
-                    </Link>
-                  </h3>
-                  <p className="feature__sector">{item.sector[locale]}</p>
-                  <p className="feature__summary">{item.summary[locale]}</p>
-                  <div className="feature__meta">
-                    <StatusBadge status={item.status} label={dict.statuses[item.status].label} />
-                    <span className="entry__cta" aria-hidden="true">
-                      {dict.showcase.viewDetails}
-                      <Arrow />
-                    </span>
-                  </div>
-                </div>
-              </li>
+          <ul className="entries entries--featured">
+            {featured.map((item) => (
+              <ProjectCard
+                key={item.code}
+                item={{
+                  code: item.code,
+                  href: href(locale, 'showcase', item.slug),
+                  name: item.name[locale],
+                  sector: item.sector[locale],
+                  summary: item.summary[locale],
+                  category: item.category,
+                  status: item.status,
+                  preview: item.preview,
+                }}
+                locale={locale}
+                statusLabel={dict.statuses[item.status].label}
+                viewDetails={dict.showcase.viewDetails}
+                media={dict.media}
+              />
             ))}
           </ul>
           <p className="featured__all">
@@ -130,7 +128,46 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </div>
       </section>
 
-      <section className="section section--green status-explainer" aria-labelledby="status-title">
+      <section className="section section--subtle systems" aria-labelledby="systems-title">
+        <div className="container systems__inner">
+          <header className="systems__copy">
+            <p className="eyebrow">{dict.services.eyebrow}</p>
+            <h2 id="systems-title" className="section__title">
+              {systemsCopy.title}
+            </h2>
+            <p className="section__lead">{systemsCopy.lead}</p>
+            <ul className="chips">
+              {systemsCopy.includes.map((x) => (
+                <li key={x} className="chip">
+                  {x}
+                </li>
+              ))}
+            </ul>
+            <Link href={`${href(locale, 'showcase')}?category=business-systems`} className="text-link">
+              {dict.home.disciplineCta}
+              <span className="visually-hidden">: {dict.categories['business-systems'].label}</span>
+              <Arrow />
+            </Link>
+          </header>
+          <ul className="systems__list">
+            {systems.map((item) => (
+              <li key={item.code} className="systems__row">
+                <span className="systems__code">{item.code}</span>
+                <div>
+                  <p className="systems__name">
+                    <Link href={href(locale, 'showcase', item.slug)} className="systems__link">
+                      <bdi>{item.name[locale]}</bdi>
+                    </Link>
+                  </p>
+                  <p className="systems__sector">{item.sector[locale]}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="section status-explainer" aria-labelledby="status-title">
         <div className="container status-explainer__inner">
           <header className="section__header">
             <p className="eyebrow">{dict.home.statusEyebrow}</p>
@@ -161,18 +198,15 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </div>
       </section>
 
-      <section className="section closing" aria-labelledby="closing-title">
-        <div className="container closing__inner">
-          <h2 id="closing-title" className="closing__title">
-            {dict.home.closingTitle}
-          </h2>
-          <p className="closing__lead">{dict.home.closingLead}</p>
-          <a href={OFFICIAL_SITE_URL} className="button button--primary">
-            {dict.contactCta}
-            <span className="visually-hidden"> {dict.externalLinkHint}</span>
-          </a>
-        </div>
-      </section>
+      <CtaBand
+        titleId="closing-title"
+        eyebrow={dict.nav.contact}
+        title={dict.home.closingTitle}
+        lead={dict.home.closingLead}
+        cta={dict.contactCta}
+        externalHint={dict.externalLinkHint}
+        grid
+      />
     </>
   );
 }

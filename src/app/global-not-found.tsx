@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-export const viewport: Viewport = { themeColor: '#0a0c0b', colorScheme: 'dark' };
+export const viewport: Viewport = { themeColor: '#0A0F0D', colorScheme: 'dark' };
 
 /** Bilingual 404 for any unmatched URL (served as 404.html by static hosts). */
 export default function GlobalNotFound() {
@@ -16,6 +16,8 @@ export default function GlobalNotFound() {
     <html lang="en" dir="ltr" className={fontVariables}>
       <body>
         <main className="not-found" id="main">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/brand/iyc-logo-white.webp" width={600} height={218} alt="IYC — Innovate Your Code" className="chooser__logo" decoding="async" />
           <p className="not-found__code" aria-hidden="true">
             404
           </p>
@@ -26,8 +28,8 @@ export default function GlobalNotFound() {
               </h1>
               <p>This address does not exist in the IYC Demo Center. It may have been mistyped, or the project may not be published here.</p>
               <ul className="not-found__links">
-                <li><a href="/en/">Home</a></li>
-                <li><a href="/en/showcase/">Showcase</a></li>
+                <li><a href="/en/" className="text-link">Home</a></li>
+                <li><a href="/en/showcase/" className="text-link">Showcase</a></li>
               </ul>
             </section>
             <section className="not-found__col" lang="ar" dir="rtl" aria-labelledby="nf-ar">
@@ -36,8 +38,8 @@ export default function GlobalNotFound() {
               </h2>
               <p>هذا العنوان غير موجود في مركز عروض IYC. ربما كُتب بشكل خاطئ، أو أن المشروع غير منشور هنا.</p>
               <ul className="not-found__links">
-                <li><a href="/ar/">الرئيسية</a></li>
-                <li><a href="/ar/showcase/">المعرض</a></li>
+                <li><a href="/ar/" className="text-link">الرئيسية</a></li>
+                <li><a href="/ar/showcase/" className="text-link">المعرض</a></li>
               </ul>
             </section>
           </div>

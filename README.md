@@ -13,8 +13,8 @@ A bilingual (English / Arabic, full RTL) static showcase hub for **Innovate Your
 |---|---|
 | Framework | Next.js 16.4.6 (App Router, `output: 'export'`, Turbopack), React 19.3.1 |
 | Language | TypeScript 5.9.3 (strict) |
-| Styling | One global CSS file with design tokens; no UI library |
-| Fonts | Self-hosted OFL fonts via `@fontsource` packages + `next/font/local` |
+| Styling | Plain CSS on the IYC corporate design tokens (`src/styles/iyc/`); no UI library, no Tailwind |
+| Fonts | IYC brand fonts (Sora, Inter, JetBrains Mono; Noto Kufi/Naskh Arabic), self-hosted OFL files via `next/font/local` |
 | Tests | `node:test` (unit), Playwright 1.63.0 / Chromium (browser) |
 | Runtime | None. Static HTML/CSS/JS only: no server, database, analytics, tracking, embeds or external requests |
 
@@ -44,6 +44,8 @@ npm run preview        # serves out/ at http://127.0.0.1:4173 (local only, no ac
 | `npm run test:e2e` | Playwright against `out/` (run `build` first) |
 | `npm run measure` | Initial-JS gzip size per exported route, 250 KB budget |
 | `npm run screenshots` | Regenerates `docs/screenshots/` |
+| `npm run screenshots:brand -- --out <dir>` | Before/after capture set used by the brand-alignment report |
+| `npm run measure:vitals -- --dir out` | Bytes per resource type and FCP/LCP/CLS (lab) |
 | `npm run check` | lint → typecheck → unit → build → measure → e2e |
 
 If your Chromium doesn't match Playwright 1.63.0, set `PW_CHROMIUM_PATH=/path/to/chromium`.
@@ -71,11 +73,13 @@ src/lib/launch.ts             ← launch-URL gate
 src/lib/catalogue-validation.ts
 scripts/                      ← validator, static preview server, payload measure, screenshots
 tests/unit, tests/e2e
-docs/                         ← DESIGN, CATALOGUE, REPORT, screenshots, payload.json
+src/styles/iyc/               ← IYC tokens (verbatim), base, components, chrome, pages
+docs/                         ← DESIGN, CATALOGUE, REPORT, BRAND_ALIGNMENT_REPORT, screenshots, payload.json
 ```
 
 - To add approved screenshots or demo URLs, see **[docs/CATALOGUE.md](docs/CATALOGUE.md)**.
-- For design decisions, see **[docs/DESIGN.md](docs/DESIGN.md)**.
+- For the IYC corporate brand alignment (tokens, fonts, components, differences, measurements, rollback), see **[docs/BRAND_ALIGNMENT_REPORT.md](docs/BRAND_ALIGNMENT_REPORT.md)**.
+- For the original design decisions (superseded visually by the brand alignment), see **[docs/DESIGN.md](docs/DESIGN.md)**.
 - For verification results and blockers, see **[docs/REPORT.md](docs/REPORT.md)**.
 
 ## Release gates (all closed by default)

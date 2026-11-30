@@ -14,14 +14,15 @@ export default function RootPage() {
   return (
     <main className="chooser" id="main">
       <script dangerouslySetInnerHTML={{ __html: REDIRECT_SCRIPT }} />
-      <p className="chooser__mark">IYC</p>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/brand/iyc-logo-white.webp" width={600} height={218} alt="IYC — Innovate Your Code" className="chooser__logo" decoding="async" />
       <h1 className="visually-hidden">IYC Demo Center — مركز عروض IYC</h1>
       <div className="chooser__options">
-        <a href="/en/" hrefLang="en" lang="en" className="chooser__option">
+        <a href="/en/" hrefLang="en" lang="en" className="card chooser__option">
           <span className="chooser__title">IYC Demo Center</span>
           <span className="chooser__lang">English</span>
         </a>
-        <a href="/ar/" hrefLang="ar" lang="ar" dir="rtl" className="chooser__option">
+        <a href="/ar/" hrefLang="ar" lang="ar" dir="rtl" className="card chooser__option">
           <span className="chooser__title">مركز عروض IYC</span>
           <span className="chooser__lang">العربية</span>
         </a>

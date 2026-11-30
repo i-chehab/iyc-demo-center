@@ -1,14 +1,11 @@
 'use client';
 
-import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { Suspense, useId, useMemo, useState } from 'react';
 import type { CatalogueItem, CategoryId, Locale, StatusId } from '@/content/types';
 import { CATEGORY_IDS, STATUS_IDS } from '@/content/types';
 import { MAX_QUERY_LENGTH, matchesQuery } from '@/lib/search';
-import { Arrow } from './Arrow';
-import { PreviewMedia } from './PreviewMedia';
-import { StatusBadge } from './StatusBadge';
+import { ProjectCard } from './ProjectCard';
 
 export interface ExplorerItem {
   code: CatalogueItem['code'];
@@ -226,28 +223,15 @@ function ExplorerView({
               </header>
               <ol className="entries">
                 {group.map((item) => (
-                  <li key={item.code} className="entry" data-code={item.code}>
-                    <span className="entry__code">{item.code}</span>
-                    <div className="entry__body">
-                      <h3 className="entry__name">
-                        <Link href={item.href} className="entry__link stretched-link">
-                          <bdi>{item.name}</bdi>
-                        </Link>
-                      </h3>
-                      <p className="entry__sector">{item.sector}</p>
-                      <p className="entry__summary">{item.summary}</p>
-                      <div className="entry__meta">
-                        <StatusBadge status={item.status} label={labels.statuses[item.status]} />
-                        <span className="entry__cta" aria-hidden="true">
-                          {labels.viewDetails}
-                          <Arrow />
-                        </span>
-                      </div>
-                    </div>
-                    <div className="entry__media">
-                      <PreviewMedia item={item} locale={locale} labels={labels.media} size="thumb" />
-                    </div>
-                  </li>
+                  <ProjectCard
+                    key={item.code}
+                    item={item}
+                    locale={locale}
+                    statusLabel={labels.statuses[item.status]}
+                    viewDetails={labels.viewDetails}
+                    media={labels.media}
+                    className="entry"
+                  />
                 ))}
               </ol>
             </section>

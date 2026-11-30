@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { Breadcrumbs } from '@/components/Breadcrumbs';
-import { OFFICIAL_SITE_URL } from '@/config/site';
+import { CtaBand } from '@/components/CtaBand';
+import { PageHero } from '@/components/PageHero';
 import { getDictionary } from '@/content/dictionary';
 import { CATEGORY_IDS } from '@/content/types';
 import { getItemsByCategory } from '@/lib/catalogue';
@@ -23,14 +23,14 @@ export default async function ServicesPage({ params }: { params: Promise<{ local
   const s = dict.services;
 
   return (
-    <div className="container page">
-      <Breadcrumbs label={dict.nav.breadcrumb} items={[{ label: dict.nav.home, href: href(locale) }, { label: s.eyebrow }]} />
-      <header className="page__header">
-        <p className="eyebrow">{s.eyebrow}</p>
-        <h1 className="page__title">{s.title}</h1>
-        <p className="page__lead">{s.lead}</p>
-      </header>
-
+    <>
+      <PageHero
+        breadcrumbLabel={dict.nav.breadcrumb}
+        crumbs={[{ label: dict.nav.home, href: href(locale) }, { label: s.eyebrow }]}
+        eyebrow={s.eyebrow}
+        title={s.title}
+        lead={s.lead}
+      >
       <nav className="service-index" aria-label={s.eyebrow}>
         <ol>
           {CATEGORY_IDS.map((id, i) => (
@@ -42,7 +42,9 @@ export default async function ServicesPage({ params }: { params: Promise<{ local
           ))}
         </ol>
       </nav>
+      </PageHero>
 
+      <div className="container page">
       {CATEGORY_IDS.map((id, i) => {
         const svc = s.items[id];
         const related = getItemsByCategory(id);
@@ -100,16 +102,16 @@ export default async function ServicesPage({ params }: { params: Promise<{ local
         </ul>
       </section>
 
-      <section className="contact-band" aria-labelledby="svc-contact">
-        <h2 id="svc-contact" className="contact-band__title">
-          {dict.home.closingTitle}
-        </h2>
-        <p>{dict.home.closingLead}</p>
-        <a href={OFFICIAL_SITE_URL} className="button button--primary">
-          {dict.contactCta}
-          <span className="visually-hidden"> {dict.externalLinkHint}</span>
-        </a>
-      </section>
-    </div>
+      </div>
+
+      <CtaBand
+        titleId="svc-contact"
+        eyebrow={dict.nav.contact}
+        title={dict.home.closingTitle}
+        lead={dict.home.closingLead}
+        cta={dict.contactCta}
+        externalHint={dict.externalLinkHint}
+      />
+    </>
   );
 }

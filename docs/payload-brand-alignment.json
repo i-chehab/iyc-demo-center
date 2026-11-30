@@ -1,0 +1,294 @@
+{
+  "method": "gzip level 9 of locally referenced <script src>/script preloads per exported HTML; nomodule excluded",
+  "budgetBytes": 256000,
+  "rows": [
+    {
+      "route": "/404.html",
+      "scripts": 6,
+      "jsRaw": 457720,
+      "jsGzip": 135165,
+      "inlineGzip": 1948,
+      "htmlGzip": 2591
+    },
+    {
+      "route": "/404/",
+      "scripts": 6,
+      "jsRaw": 457720,
+      "jsGzip": 135165,
+      "inlineGzip": 1948,
+      "htmlGzip": 2591
+    },
+    {
+      "route": "/_not-found/",
+      "scripts": 6,
+      "jsRaw": 457720,
+      "jsGzip": 135165,
+      "inlineGzip": 1948,
+      "htmlGzip": 2591
+    },
+    {
+      "route": "/ar/about/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 4685,
+      "htmlGzip": 6349
+    },
+    {
+      "route": "/ar/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 8844,
+      "htmlGzip": 14743
+    },
+    {
+      "route": "/ar/services/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 6079,
+      "htmlGzip": 8360
+    },
+    {
+      "route": "/ar/showcase/aelvora/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5659,
+      "htmlGzip": 8087
+    },
+    {
+      "route": "/ar/showcase/business-management/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5617,
+      "htmlGzip": 8081
+    },
+    {
+      "route": "/ar/showcase/halation/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5586,
+      "htmlGzip": 8024
+    },
+    {
+      "route": "/ar/showcase/ilvane/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5912,
+      "htmlGzip": 8346
+    },
+    {
+      "route": "/ar/showcase/",
+      "scripts": 8,
+      "jsRaw": 479303,
+      "jsGzip": 143280,
+      "inlineGzip": 7361,
+      "htmlGzip": 13085
+    },
+    {
+      "route": "/ar/showcase/nawra/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5780,
+      "htmlGzip": 8228
+    },
+    {
+      "route": "/ar/showcase/nerivane/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5711,
+      "htmlGzip": 8178
+    },
+    {
+      "route": "/ar/showcase/orrery/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5821,
+      "htmlGzip": 8278
+    },
+    {
+      "route": "/ar/showcase/ostrel/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5728,
+      "htmlGzip": 8175
+    },
+    {
+      "route": "/ar/showcase/restaurant-management/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5589,
+      "htmlGzip": 8030
+    },
+    {
+      "route": "/ar/showcase/sahn/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5733,
+      "htmlGzip": 8158
+    },
+    {
+      "route": "/ar/showcase/store-pos/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5627,
+      "htmlGzip": 8085
+    },
+    {
+      "route": "/ar/showcase/tessaline/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5758,
+      "htmlGzip": 8212
+    },
+    {
+      "route": "/en/about/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 4293,
+      "htmlGzip": 5934
+    },
+    {
+      "route": "/en/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 8190,
+      "htmlGzip": 13585
+    },
+    {
+      "route": "/en/services/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5518,
+      "htmlGzip": 7762
+    },
+    {
+      "route": "/en/showcase/aelvora/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5177,
+      "htmlGzip": 7442
+    },
+    {
+      "route": "/en/showcase/business-management/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5154,
+      "htmlGzip": 7570
+    },
+    {
+      "route": "/en/showcase/halation/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5144,
+      "htmlGzip": 7423
+    },
+    {
+      "route": "/en/showcase/ilvane/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5367,
+      "htmlGzip": 7638
+    },
+    {
+      "route": "/en/showcase/",
+      "scripts": 8,
+      "jsRaw": 479303,
+      "jsGzip": 143280,
+      "inlineGzip": 6809,
+      "htmlGzip": 12144
+    },
+    {
+      "route": "/en/showcase/nawra/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5286,
+      "htmlGzip": 7644
+    },
+    {
+      "route": "/en/showcase/nerivane/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5233,
+      "htmlGzip": 7548
+    },
+    {
+      "route": "/en/showcase/orrery/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5320,
+      "htmlGzip": 7608
+    },
+    {
+      "route": "/en/showcase/ostrel/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5258,
+      "htmlGzip": 7545
+    },
+    {
+      "route": "/en/showcase/restaurant-management/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5108,
+      "htmlGzip": 7511
+    },
+    {
+      "route": "/en/showcase/sahn/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5225,
+      "htmlGzip": 7499
+    },
+    {
+      "route": "/en/showcase/store-pos/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5130,
+      "htmlGzip": 7550
+    },
+    {
+      "route": "/en/showcase/tessaline/",
+      "scripts": 7,
+      "jsRaw": 469356,
+      "jsGzip": 139854,
+      "inlineGzip": 5245,
+      "htmlGzip": 7540
+    },
+    {
+      "route": "/",
+      "scripts": 6,
+      "jsRaw": 457720,
+      "jsGzip": 135165,
+      "inlineGzip": 2576,
+      "htmlGzip": 3203
+    }
+  ]
+}

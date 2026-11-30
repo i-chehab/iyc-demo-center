@@ -1,5 +1,7 @@
 # Design notes: IYC Demo Center
 
+> **Superseded visually.** The palette, typography, wordmark and component descriptions below describe the original editorial design (Fraunces, `#D4AF37`, text wordmark). The application now follows the IYC corporate design system; see [BRAND_ALIGNMENT_REPORT.md](BRAND_ALIGNMENT_REPORT.md). Information architecture, status model, RTL approach and accessibility decisions below still apply.
+
 ## Intent
 
 The hub should read like an **exhibition catalogue**, not an admin dashboard. Entries are numbered (D01–D09, P01–P03), grouped into three chapters (I, II, III), and set in editorial typography with generous whitespace. It deliberately avoids a uniform grid of twelve tiles.

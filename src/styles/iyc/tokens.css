@@ -1,0 +1,280 @@
+/* ============================================================================
+   IYC DESIGN SYSTEM — CANONICAL TOKENS
+   Innovate Your Code · v1.0 · dark-first
+   ----------------------------------------------------------------------------
+   This file is the SINGLE SOURCE OF TRUTH for every value in the system.
+   Tailwind (tailwind.config.ts) and every component reference these variables.
+   Do not hard-code hex, px, or ms anywhere else — always `var(--iyc-*)`.
+
+   Derived from BRAND.md v1.0 (locked 2026-08-31). Where BRAND.md and the legacy
+   index.html disagreed, the LOCKED brand value wins:
+     - Single gold: #C9A23A  (legacy #D4AF37 retired — FIX 1)
+     - Ground: obsidian near-black #0A0F0D  (FIX 5)
+     - mint/teal are UI-state / data-viz only, never brand surfaces (FIX 4)
+     - Flat fills on 2D surfaces; metallic gold gradient is 3D/foil only (§14/§29)
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------ *
+   * 1. BRAND CORE — the four locked colors. This is the brand.          *
+   * ------------------------------------------------------------------ */
+  --iyc-forest: #0F3D2E;   /* primary brand green */
+  --iyc-black:  #0A0F0D;   /* near-black, primary dark ground */
+  --iyc-gold:   #C9A23A;   /* muted gold — accent ONLY, target <=10% of a view */
+  --iyc-white:  #F5F8F4;   /* light ground, primary text on dark */
+
+  /* ------------------------------------------------------------------ *
+   * 2. EXTENDED GREENS — surfaces, depth, cube two-tone.                *
+   * ------------------------------------------------------------------ */
+  --iyc-pine:    #0A2A20;  /* darkest sections, cube shadow face */
+  --iyc-emerald: #1E7A56;  /* cube lit face, sparing highlight, success state */
+
+  /* ------------------------------------------------------------------ *
+   * 3. GOLD RAMP — borders / hover / 3D-foil gradient stops only.       *
+   *    NEVER used as a flat field on 2D surfaces.                       *
+   * ------------------------------------------------------------------ */
+  --iyc-gold-deep:  #A07A1A;  /* gold text on LIGHT bg, borders, dark gradient stop */
+  --iyc-gold-light: #E6C978;  /* hover, light gradient stop (3D/foil), warning state */
+
+  /* ------------------------------------------------------------------ *
+   * 4. SEMANTIC SURFACES (dark-first / obsidian — the default site).    *
+   *    Layer order (back -> front): bg < bg-subtle < surface < raised.  *
+   * ------------------------------------------------------------------ */
+  --iyc-bg:            #0A0F0D;  /* page ground */
+  --iyc-bg-subtle:     #10201B;  /* alternating / banded section */
+  --iyc-surface:       #13241F;  /* raised card / glass panel */
+  --iyc-surface-raised:#1A2E28;  /* card hover / higher elevation */
+  --iyc-surface-inset: #070F0C;  /* recessed: code blocks, wells */
+  --iyc-surface-chip:  rgba(22, 87, 74, 0.30); /* translucent green fill: tech chips / pills */
+  --iyc-surface-nav:   rgba(10, 15, 13, 0.85); /* fixed nav glass, scrolled state */
+  --iyc-track-invert:  rgba(10, 15, 13, 0.30); /* spinner track on a gold/light fill */
+  --iyc-scrim:         rgba(5, 8, 7, 0.66); /* modal / drawer backdrop */
+  --iyc-blur-nav:      18px;                /* backdrop-filter blur on the nav glass */
+
+  /* ------------------------------------------------------------------ *
+   * 5. TEXT — on dark surfaces.                                         *
+   * ------------------------------------------------------------------ */
+  --iyc-text:        #F5F8F4;  /* primary */
+  --iyc-text-2:      #D6DED8;  /* secondary, long-form body */
+  --iyc-text-muted:  #A4B0AA;  /* tertiary: captions, meta, disabled label */
+  --iyc-text-invert: #0A0F0D;  /* text on gold / on light fills */
+
+  /* ------------------------------------------------------------------ *
+   * 6. BORDERS & RULES — hairlines do the structural work, not boxes.   *
+   * ------------------------------------------------------------------ */
+  --iyc-border:        rgba(214, 222, 216, 0.10);  /* default hairline */
+  --iyc-border-strong: rgba(214, 222, 216, 0.18);  /* emphasis hairline */
+  --iyc-border-gold:   rgba(201, 162, 58, 0.40);   /* accent border (gold rgb) */
+  --iyc-border-focus:  #C9A23A;                    /* focus ring color */
+
+  /* ------------------------------------------------------------------ *
+   * 7. FUNCTIONAL / UI-STATE — screens & data-viz ONLY.                 *
+   *    Never in logo, print, or a brand hero surface.                  *
+   * ------------------------------------------------------------------ */
+  --iyc-success: #1E7A56;  /* emerald */
+  --iyc-warning: #E6C978;  /* light gold */
+  --iyc-danger:  #E07A5F;  /* terracotta */
+  --iyc-info:    #39E0C0;  /* signal mint — interactive/live/active, data-viz key */
+  --iyc-danger-bg:  rgba(224, 122, 95, 0.12);
+  --iyc-success-bg: rgba(30, 122, 86, 0.14);
+
+  /* ------------------------------------------------------------------ *
+   * 8. GRADIENTS — reserved. Only these two exist; do not invent more.  *
+   *    grad-gold is for 3D renders / foil-emulation accents ONLY        *
+   *    (hero cube, key stat sheen). NOT for button fills or text runs.  *
+   * ------------------------------------------------------------------ */
+  --iyc-grad-gold: linear-gradient(135deg, #A07A1A 0%, #C9A23A 50%, #E6C978 100%);
+  --iyc-grad-fade: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0));
+
+  /* ------------------------------------------------------------------ *
+   * 9. TYPOGRAPHY — families.                                           *
+   * ------------------------------------------------------------------ */
+  --iyc-font-display: 'Sora', system-ui, sans-serif;            /* headings */
+  --iyc-font-body:    'Inter', system-ui, sans-serif;           /* body / UI */
+  --iyc-font-mono:    'JetBrains Mono', ui-monospace, monospace;/* eyebrows/meta/code */
+
+  /* Font sizes (base 16px). Fluid tokens use clamp(min, vw, max). */
+  --iyc-fs-display: clamp(40px, 5.6vw, 64px); /* hero can push to 76px inline */
+  --iyc-fs-h1:      clamp(34px, 4.6vw, 48px);
+  --iyc-fs-h2:      clamp(28px, 3.4vw, 36px);
+  --iyc-fs-h3:      24px;
+  --iyc-fs-h4:      20px;
+  --iyc-fs-body-lg: 18px;
+  --iyc-fs-body:    16px;
+  --iyc-fs-small:   14px;
+  --iyc-fs-caption: 13px;
+  --iyc-fs-ui:      15px;  /* nav links, inputs, buttons (typography.md UI table) */
+  --iyc-fs-eyebrow: 12px;
+  --iyc-fs-micro:   10px;  /* tech pills, stat units — the scale floor */
+
+  /* Stat numerals (component 27). Sora, bold. Not headings — own ramp. */
+  --iyc-fs-stat-sm: clamp(22px, 2.4vw, 32px);
+  --iyc-fs-stat:    clamp(28px, 3vw, 40px);
+  --iyc-fs-stat-lg: clamp(36px, 5vw, 56px);
+  --iyc-fs-mega:    clamp(72px, 14vw, 140px); /* 404 numeral only */
+
+  /* Line heights — tight on display, generous on body. */
+  --iyc-lh-display: 1.05;
+  --iyc-lh-h1:      1.1;
+  --iyc-lh-h2:      1.15;
+  --iyc-lh-h3:      1.25;
+  --iyc-lh-h4:      1.3;
+  --iyc-lh-body:    1.6;
+  --iyc-lh-small:   1.55;
+  --iyc-lh-caption: 1.4;
+
+  /* Letter spacing / tracking. */
+  --iyc-tracking-display: -0.02em;
+  --iyc-tracking-h2:      -0.015em;
+  --iyc-tracking-h3:      -0.01em;
+  --iyc-tracking-body:     0;
+  --iyc-tracking-eyebrow:  0.18em;  /* UPPERCASE mono kicker */
+  --iyc-tracking-meta:     0.08em;  /* mono metadata / stat unit */
+  --iyc-tracking-ui:       0.01em;  /* Inter buttons + form labels */
+
+  /* Font weights. */
+  --iyc-fw-regular: 400;
+  --iyc-fw-medium:  500;
+  --iyc-fw-semibold:600;
+  --iyc-fw-bold:    700;
+  --iyc-fw-black:   800;  /* Sora's heaviest LOADED face. 900 is not loaded — see
+                             tailwind.config.ts fontWeight, which remaps `font-black`
+                             to 800 so the utility can't synthesize a fake weight. */
+
+  /* ------------------------------------------------------------------ *
+   * 10. SPACING — 4px base grid. Use tokens, never magic px.            *
+   * ------------------------------------------------------------------ */
+  --iyc-space-0:  0;
+  --iyc-space-1:  4px;
+  --iyc-space-2:  8px;
+  --iyc-space-3:  12px;
+  --iyc-space-4:  16px;
+  --iyc-space-5:  20px;
+  --iyc-space-6:  24px;
+  --iyc-space-8:  32px;
+  --iyc-space-10: 40px;
+  --iyc-space-12: 48px;
+  --iyc-space-16: 64px;
+  --iyc-space-20: 80px;
+  --iyc-space-24: 96px;
+  --iyc-space-32: 128px;
+  --iyc-space-40: 160px;
+
+  /* Section vertical rhythm (BRAND: 140px desktop / 80px mobile). */
+  --iyc-section-y: clamp(80px, 10vw, 140px);
+  --iyc-section-y-sm: clamp(56px, 8vw, 96px); /* tighter sub-sections */
+
+  /* ------------------------------------------------------------------ *
+   * 11. LAYOUT — containers, gutters, grid.                            *
+   * ------------------------------------------------------------------ */
+  --iyc-container:        1280px;  /* default max */
+  --iyc-container-narrow:  960px;  /* focused content */
+  --iyc-container-prose:   720px;  /* long-form, ~72ch line length */
+  --iyc-container-wide:   1440px;  /* rare full-bleed layouts */
+  --iyc-gutter:      24px;         /* grid column gap (desktop) */
+  --iyc-gutter-sm:   16px;         /* grid column gap (mobile) */
+  --iyc-page-inset:  4vw;          /* min side margin; container = min(max, 100% - 2*inset) */
+  --iyc-grid-cols:   12;
+
+  /* ------------------------------------------------------------------ *
+   * 12. RADIUS.                                                         *
+   * ------------------------------------------------------------------ */
+  --iyc-radius-none: 0;
+  --iyc-radius-sm:   8px;   /* inputs, code, small tiles */
+  --iyc-radius-md:   12px;  /* buttons(square), chips-as-box, mid tiles */
+  --iyc-radius-lg:   16px;  /* panels, mock frames */
+  --iyc-radius-xl:   20px;  /* cards, case studies, CTA blocks */
+  --iyc-radius-2xl:  24px;  /* hero visual, large media */
+  --iyc-radius-pill: 999px; /* buttons, badges, chips, nav pills */
+  --iyc-radius-full: 50%;   /* avatars, dots, round icon buttons */
+
+  /* ------------------------------------------------------------------ *
+   * 13. BORDER WIDTHS.                                                  *
+   * ------------------------------------------------------------------ */
+  --iyc-bw-hairline: 1px;   /* default — everything structural */
+  --iyc-bw-focus:    2px;   /* focus ring */
+  --iyc-bw-icon:     1.5px; /* line-icon stroke (§26) */
+
+  /* ------------------------------------------------------------------ *
+   * 14. SHADOWS / ELEVATION — subtle on dark; borders carry structure.  *
+   *     Depth cue = darker drop + a 1px inner top highlight.            *
+   * ------------------------------------------------------------------ */
+  --iyc-shadow-0: none;
+  --iyc-shadow-1: 0 2px 8px rgba(0, 0, 0, 0.30);
+  --iyc-shadow-2: 0 16px 40px rgba(0, 0, 0, 0.35);
+  --iyc-shadow-3: 0 24px 60px rgba(0, 0, 0, 0.45);
+  --iyc-shadow-4: 0 30px 80px rgba(0, 0, 0, 0.50);
+  --iyc-hairline-top: inset 0 1px 0 rgba(255, 255, 255, 0.05); /* glass top edge */
+  --iyc-glow-gold: 0 8px 30px rgba(201, 162, 58, 0.18);        /* gold CTA lift */
+  --iyc-ring-gold: 0 0 0 4px rgba(201, 162, 58, 0.18);         /* focus halo */
+
+  /* ------------------------------------------------------------------ *
+   * 15. Z-INDEX scale — named, never raw integers in components.        *
+   * ------------------------------------------------------------------ */
+  --iyc-z-hide:     -1;
+  --iyc-z-base:      0;
+  --iyc-z-raised:    10;
+  --iyc-z-sticky:    100;   /* fixed nav */
+  --iyc-z-dropdown:  200;   /* menus, popovers, selects */
+  --iyc-z-overlay:   900;   /* scrim behind modal/drawer */
+  --iyc-z-modal:     1000;  /* dialog, mobile nav sheet */
+  --iyc-z-toast:     1100;  /* notifications */
+  --iyc-z-tooltip:   1200;  /* highest transient layer */
+
+  /* ------------------------------------------------------------------ *
+   * 16. MOTION — the brand curve is the ease-out in §30.                *
+   * ------------------------------------------------------------------ */
+  --iyc-ease:        cubic-bezier(0.22, 1, 0.36, 1); /* signature confident ease-out */
+  --iyc-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --iyc-ease-linear: linear;
+
+  --iyc-dur-fast:   150ms; /* micro: color/opacity on hover */
+  --iyc-dur-base:   250ms; /* buttons, links, most hovers */
+  --iyc-dur-slow:   350ms; /* cards, borders, transforms */
+  --iyc-dur-slower: 600ms; /* scroll reveals, section entrances */
+  --iyc-dur-hero:  1200ms; /* hero build ceiling — never exceed */
+
+  /* Composed transitions (convenience). */
+  --iyc-transition-colors: color var(--iyc-dur-base) var(--iyc-ease),
+                           background-color var(--iyc-dur-base) var(--iyc-ease),
+                           border-color var(--iyc-dur-base) var(--iyc-ease);
+  --iyc-transition-transform: transform var(--iyc-dur-slow) var(--iyc-ease);
+}
+
+/* ==========================================================================
+   LIGHT SECTION SCOPE
+   Dark is the default. For the rare white section (BRAND §31/§34 — proposals,
+   an occasional light band), scope with [data-surface="light"]. Gold text on
+   light MUST use --iyc-gold-deep (contrast); flat gold #C9A23A is too light
+   for small text on white — see accessibility/accessibility.md.
+   ========================================================================== */
+[data-surface="light"] {
+  --iyc-bg:             #F5F8F4;
+  --iyc-bg-subtle:      #ECF1ED;
+  --iyc-surface:        #FFFFFF;
+  --iyc-surface-raised: #FFFFFF;
+  --iyc-surface-inset:  #ECF1ED;
+  --iyc-text:           #0A0F0D;
+  --iyc-text-2:         #2A342F;
+  --iyc-text-muted:     #4A554F;
+  --iyc-text-invert:    #F5F8F4;
+  --iyc-border:         rgba(10, 15, 13, 0.12);
+  --iyc-border-strong:  rgba(10, 15, 13, 0.20);
+  --iyc-surface-chip:   rgba(30, 122, 86, 0.12);
+  --iyc-surface-nav:    rgba(245, 248, 244, 0.85);
+  --iyc-accent-text:    var(--iyc-gold-deep); /* use for gold text on light */
+}
+
+/* ==========================================================================
+   REDUCED MOTION — collapse all durations. Components must not encode motion
+   any way that ignores this (see motion/motion.md §43).
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --iyc-dur-fast: 0.01ms;
+    --iyc-dur-base: 0.01ms;
+    --iyc-dur-slow: 0.01ms;
+    --iyc-dur-slower: 0.01ms;
+    --iyc-dur-hero: 0.01ms;
+  }
+}

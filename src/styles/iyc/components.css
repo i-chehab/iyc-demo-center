@@ -1,0 +1,329 @@
+/* ============================================================================
+   IYC component recipes used across the Demo Center.
+   Ported from handoff references/snippets/styles/iyc-components.css (class
+   names adapted to this codebase; every value is a --iyc-* token).
+   ========================================================================== */
+
+/* ---- Eyebrow: mono, UPPERCASE, +0.18em, gold hairline tick ---------------- */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--iyc-space-3);
+  font-family: var(--iyc-font-mono);
+  font-size: var(--iyc-fs-eyebrow);
+  line-height: 1.2;
+  letter-spacing: var(--iyc-tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--iyc-text-muted);
+}
+.eyebrow::before {
+  content: '';
+  flex: none;
+  inline-size: var(--iyc-space-6);
+  block-size: 1px;
+  background: var(--iyc-gold);
+}
+.eyebrow__link {
+  border-block-end: var(--iyc-bw-hairline) solid transparent;
+  transition: color var(--iyc-dur-base) var(--iyc-ease), border-color var(--iyc-dur-base) var(--iyc-ease);
+}
+.eyebrow__link:hover {
+  color: var(--iyc-text);
+  border-color: var(--iyc-border-gold);
+}
+.mono-meta {
+  font-family: var(--iyc-font-mono);
+  font-size: var(--iyc-fs-eyebrow);
+  letter-spacing: var(--iyc-tracking-meta);
+  text-transform: uppercase;
+  color: var(--iyc-text-muted);
+}
+.accent {
+  color: var(--iyc-gold); /* flat gold, trailing phrase of one heading — never a gradient */
+}
+
+/* ---- Section rhythm: hairline-separated bands ------------------------------ */
+.section {
+  position: relative;
+  padding-block: var(--iyc-section-y-sm);
+  border-block-start: var(--iyc-bw-hairline) solid var(--iyc-border);
+}
+.section--subtle {
+  background: var(--iyc-bg-subtle);
+}
+.section__header {
+  max-inline-size: var(--iyc-container-prose);
+  margin-block-end: var(--iyc-space-12);
+}
+.section__title {
+  margin-block-start: var(--iyc-space-5);
+  font-size: var(--iyc-fs-h2);
+}
+.section__lead {
+  margin-block-start: var(--iyc-space-4);
+  font-size: var(--iyc-fs-body-lg);
+  color: var(--iyc-text-2);
+}
+
+/* ---- Buttons: pill, Inter 600, flat gold primary --------------------------- */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--iyc-space-2);
+  padding: var(--iyc-space-3) var(--iyc-space-6);
+  border-radius: var(--iyc-radius-pill);
+  font-family: var(--iyc-font-body);
+  font-size: var(--iyc-fs-small);
+  line-height: var(--iyc-lh-small);
+  font-weight: var(--iyc-fw-semibold);
+  letter-spacing: var(--iyc-tracking-ui);
+  text-align: center;
+  cursor: pointer;
+  transition:
+    transform var(--iyc-dur-base) var(--iyc-ease),
+    filter var(--iyc-dur-base) var(--iyc-ease),
+    color var(--iyc-dur-base) var(--iyc-ease),
+    border-color var(--iyc-dur-base) var(--iyc-ease),
+    box-shadow var(--iyc-dur-base) var(--iyc-ease);
+}
+.button--sm {
+  padding: var(--iyc-space-2) var(--iyc-space-4);
+  font-size: var(--iyc-fs-caption);
+  line-height: var(--iyc-lh-caption);
+}
+.button--lg {
+  padding: var(--iyc-space-4) var(--iyc-space-8);
+  font-size: var(--iyc-fs-body);
+  line-height: var(--iyc-lh-body);
+}
+.button:focus-visible {
+  border-radius: var(--iyc-radius-pill);
+  box-shadow: var(--iyc-ring-gold); /* halo IN ADDITION to the global outline */
+}
+.button--primary {
+  background: var(--iyc-gold);
+  color: var(--iyc-text-invert);
+  box-shadow: var(--iyc-glow-gold);
+}
+.button--primary:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+.button--primary:active {
+  transform: none;
+}
+.button--primary:focus-visible {
+  box-shadow: var(--iyc-glow-gold), var(--iyc-ring-gold);
+}
+.button--secondary {
+  background: transparent;
+  color: var(--iyc-text);
+  border: var(--iyc-bw-hairline) solid var(--iyc-border-strong);
+}
+.button--secondary:hover {
+  border-color: var(--iyc-border-gold);
+  color: var(--iyc-gold);
+}
+.arrow {
+  flex: none;
+  transition: transform var(--iyc-dur-base) var(--iyc-ease);
+}
+:is(.button, .text-link, .entry__cta):hover .arrow,
+.card:hover .arrow {
+  transform: translateX(4px);
+}
+[dir='rtl'] .arrow {
+  transform: scaleX(-1);
+}
+[dir='rtl'] :is(.button, .text-link, .entry__cta):hover .arrow,
+[dir='rtl'] .card:hover .arrow {
+  transform: scaleX(-1) translateX(4px);
+}
+
+/* ---- Links ----------------------------------------------------------------- */
+/* cta: mono uppercase gold with underline rule; gap widens on hover */
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--iyc-space-2);
+  inline-size: fit-content;
+  padding-block-end: 6px;
+  border-block-end: var(--iyc-bw-hairline) solid var(--iyc-border-gold);
+  font-family: var(--iyc-font-mono);
+  font-size: var(--iyc-fs-caption);
+  line-height: var(--iyc-lh-caption);
+  text-transform: uppercase;
+  letter-spacing: var(--iyc-tracking-eyebrow);
+  color: var(--iyc-gold);
+  transition: gap var(--iyc-dur-base) var(--iyc-ease), border-color var(--iyc-dur-base) var(--iyc-ease);
+}
+.text-link:hover {
+  gap: var(--iyc-space-3);
+  border-color: var(--iyc-gold);
+}
+.text-button {
+  padding: 0;
+  border-block-end: var(--iyc-bw-hairline) solid var(--iyc-border-gold);
+  color: var(--iyc-gold);
+  font-size: var(--iyc-fs-small);
+  transition: border-color var(--iyc-dur-base) var(--iyc-ease);
+}
+.text-button:hover {
+  border-color: var(--iyc-gold);
+}
+.stretched-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+.muted {
+  color: var(--iyc-text-muted);
+}
+
+/* ---- Status badge / chip: mono, hairline, chip fill ------------------------ */
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: var(--iyc-radius-pill);
+  border: var(--iyc-bw-hairline) solid var(--iyc-border);
+  background: var(--iyc-surface-chip);
+  font-family: var(--iyc-font-mono);
+  font-size: var(--iyc-fs-eyebrow);
+  line-height: 1.2;
+  letter-spacing: var(--iyc-tracking-meta);
+  color: var(--iyc-text-2);
+  max-inline-size: 100%;
+}
+.status__dot {
+  flex: none;
+  inline-size: 6px;
+  block-size: 6px;
+  border-radius: var(--iyc-radius-full);
+  border: var(--iyc-bw-hairline) solid var(--iyc-text-muted);
+}
+/* filled = a demo edition exists; hollow = planned. Colour is never the only cue:
+   the full label is always written out. */
+.status--demo-edition .status__dot {
+  background: var(--iyc-gold-light);
+  border-color: var(--iyc-gold-light);
+}
+.status--media .status__dot {
+  border-style: dashed;
+}
+
+/* ---- Cards: 20px radius, surface, hairline-strong, whole-card link lifts --- */
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--iyc-radius-xl);
+  border: var(--iyc-bw-hairline) solid var(--iyc-border-strong);
+  background: var(--iyc-surface);
+  padding: 28px;
+  box-shadow: var(--iyc-hairline-top);
+  transition:
+    transform var(--iyc-dur-slow) var(--iyc-ease),
+    border-color var(--iyc-dur-slow) var(--iyc-ease),
+    box-shadow var(--iyc-dur-slow) var(--iyc-ease);
+}
+.card:hover,
+.card:focus-within {
+  border-color: var(--iyc-border-gold);
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--iyc-shadow-3), var(--iyc-hairline-top);
+}
+.card:has(:focus-visible) {
+  outline: var(--iyc-bw-focus) solid var(--iyc-border-focus);
+  outline-offset: 3px;
+}
+.card :focus-visible {
+  outline: none;
+}
+
+/* Static panel: never lifts. */
+.panel {
+  border-radius: var(--iyc-radius-xl);
+  border: var(--iyc-bw-hairline) solid var(--iyc-border-strong);
+  background: var(--iyc-surface);
+  padding: var(--iyc-space-6);
+  box-shadow: var(--iyc-hairline-top);
+}
+.panel__eyebrow {
+  font-family: var(--iyc-font-mono);
+  font-size: var(--iyc-fs-eyebrow);
+  font-weight: var(--iyc-fw-regular);
+  letter-spacing: var(--iyc-tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--iyc-text-muted);
+  line-height: 1.2;
+}
+.panel__title {
+  margin-block-start: var(--iyc-space-4);
+  font-family: var(--iyc-font-display);
+  font-size: var(--iyc-fs-h4);
+  font-weight: var(--iyc-fw-semibold);
+  line-height: var(--iyc-lh-h4);
+}
+.panel__note {
+  margin-block-start: var(--iyc-space-3);
+  font-size: var(--iyc-fs-small);
+  line-height: var(--iyc-lh-small);
+  color: var(--iyc-text-muted);
+}
+.panel .text-link {
+  margin-block-start: var(--iyc-space-5);
+}
+.panel--access .button {
+  margin-block-start: var(--iyc-space-5);
+}
+.panel__state {
+  display: flex;
+  align-items: center;
+  gap: var(--iyc-space-3);
+  margin-block-start: var(--iyc-space-4);
+  font-family: var(--iyc-font-display);
+  font-size: var(--iyc-fs-h4);
+  font-weight: var(--iyc-fw-semibold);
+  line-height: var(--iyc-lh-h4);
+}
+.panel__lock {
+  flex: none;
+  inline-size: 20px;
+  block-size: 20px;
+  color: var(--iyc-text-muted);
+}
+
+/* ---- Inputs: 8px radius, inset surface, gold hover/focus ------------------- */
+.control {
+  inline-size: 100%;
+  border-radius: var(--iyc-radius-sm);
+  background: var(--iyc-surface-inset);
+  color: var(--iyc-text);
+  border: var(--iyc-bw-hairline) solid var(--iyc-border-strong);
+  font-family: var(--iyc-font-body);
+  font-size: var(--iyc-fs-ui);
+  padding: var(--iyc-space-3) var(--iyc-space-4);
+  transition: border-color var(--iyc-dur-base) var(--iyc-ease), box-shadow var(--iyc-dur-base) var(--iyc-ease);
+}
+.control::placeholder {
+  color: var(--iyc-text-muted);
+  opacity: 1;
+}
+.control:hover {
+  border-color: var(--iyc-border-gold);
+}
+.control:focus {
+  outline: none;
+  border-color: var(--iyc-gold);
+  box-shadow: var(--iyc-ring-gold);
+}
+.control:focus-visible {
+  outline: none;
+}

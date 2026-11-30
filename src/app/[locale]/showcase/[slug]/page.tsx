@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Arrow } from '@/components/Arrow';
-import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { PageHero } from '@/components/PageHero';
 import { LaunchPanel } from '@/components/LaunchPanel';
 import { PreviewMedia } from '@/components/PreviewMedia';
 import { StatusBadge } from '@/components/StatusBadge';
@@ -45,28 +45,26 @@ export default async function ProjectPage({ params }: { params: Params }) {
   const category = dict.categories[item.category];
 
   return (
-    <article className="container page project" data-code={item.code}>
-      <Breadcrumbs
-        label={dict.nav.breadcrumb}
-        items={[
+    <article className="project" data-code={item.code}>
+      <PageHero
+        breadcrumbLabel={dict.nav.breadcrumb}
+        crumbs={[
           { label: dict.nav.home, href: href(locale) },
           { label: dict.nav.showcase, href: href(locale, 'showcase') },
           { label: item.name[locale] },
         ]}
-      />
-
-      <header className="project__header">
-        <p className="eyebrow">
-          <span className="project__code">{item.code}</span>
-          <span aria-hidden="true"> · </span>
-          <Link href={`${href(locale, 'showcase')}?category=${item.category}`} className="eyebrow__link">
-            {category.label}
-          </Link>
-        </p>
-        <h1 className="project__title">
-          <bdi>{item.name[locale]}</bdi>
-        </h1>
-        <p className="project__lead">{item.summary[locale]}</p>
+        eyebrow={
+          <>
+            <span className="project__code">{item.code}</span>
+            <span aria-hidden="true"> · </span>
+            <Link href={`${href(locale, 'showcase')}?category=${item.category}`} className="eyebrow__link">
+              {category.label}
+            </Link>
+          </>
+        }
+        title={<bdi>{item.name[locale]}</bdi>}
+        lead={item.summary[locale]}
+      >
         <dl className="project__facts">
           <div>
             <dt>{dict.detail.code}</dt>
@@ -87,11 +85,12 @@ export default async function ProjectPage({ params }: { params: Params }) {
             </dd>
           </div>
         </dl>
-      </header>
+      </PageHero>
 
-      <div className="project__media">
-        <PreviewMedia item={item} locale={locale} labels={dict.media} priority />
-      </div>
+      <div className="container project__body">
+        <div className="project__media">
+          <PreviewMedia item={item} locale={locale} labels={dict.media} priority />
+        </div>
 
       <div className="project__layout">
         <div className="project__main">
@@ -162,7 +161,7 @@ export default async function ProjectPage({ params }: { params: Params }) {
         </aside>
       </div>
 
-      <nav className="pager" aria-label={dict.nav.showcase}>
+        <nav className="pager" aria-label={dict.nav.showcase}>
         {prev ? (
           <Link href={href(locale, 'showcase', prev.slug)} className="pager__link pager__link--prev" rel="prev">
             <span className="pager__label">{dict.detail.previous}</span>
@@ -186,7 +185,8 @@ export default async function ProjectPage({ params }: { params: Params }) {
         ) : (
           <span />
         )}
-      </nav>
+        </nav>
+      </div>
     </article>
   );
 }

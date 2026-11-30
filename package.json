@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "IYC Demo Center \u2014 bilingual (EN/AR) static showcase hub. Preview build; not approved for indexing or public release.",
+  "description": "IYC Demo Center — bilingual (EN/AR) static showcase hub. Preview build; not approved for indexing or public release.",
   "license": "UNLICENSED",
   "engines": {
     "node": ">=22.18.0"
@@ -19,13 +19,11 @@
     "test:e2e": "playwright test --trace off",
     "measure": "node scripts/measure-payload.mjs",
     "screenshots": "node scripts/screenshots.mjs",
+    "screenshots:brand": "node scripts/brand-screenshots.mjs",
+    "measure:vitals": "node scripts/measure-web-vitals.mjs",
     "check": "npm run lint && npm run typecheck && npm run test:unit && npm run build && npm run measure && npm run test:e2e"
   },
   "dependencies": {
-    "@fontsource-variable/fraunces": "5.3.0",
-    "@fontsource-variable/instrument-sans": "5.3.0",
-    "@fontsource-variable/noto-naskh-arabic": "5.3.0",
-    "@fontsource/ibm-plex-sans-arabic": "5.3.0",
     "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1"

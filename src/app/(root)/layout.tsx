@@ -3,7 +3,7 @@ import '@/styles/globals.css';
 import { fontVariables } from '@/lib/fonts';
 import { ROBOTS } from '@/lib/metadata';
 
-export const viewport: Viewport = { themeColor: '#0a0c0b', colorScheme: 'dark', width: 'device-width', initialScale: 1 };
+export const viewport: Viewport = { themeColor: '#0A0F0D', colorScheme: 'dark', width: 'device-width', initialScale: 1 };
 
 export const metadata: Metadata = {
   title: 'IYC Demo Center · مركز عروض IYC',

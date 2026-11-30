@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { PageHero } from '@/components/PageHero';
 import { ShowcaseExplorer, type ExplorerItem, type ExplorerLabels } from '@/components/ShowcaseExplorer';
 import { getDictionary } from '@/content/dictionary';
 import { getAllItems } from '@/lib/catalogue';
@@ -48,14 +48,17 @@ export default async function ShowcasePage({ params }: { params: Promise<{ local
   };
 
   return (
-    <div className="container page">
-      <Breadcrumbs label={dict.nav.breadcrumb} items={[{ label: dict.nav.home, href: href(locale) }, { label: dict.showcase.eyebrow }]} />
-      <header className="page__header">
-        <p className="eyebrow">{dict.showcase.eyebrow}</p>
-        <h1 className="page__title">{dict.showcase.title}</h1>
-        <p className="page__lead">{dict.showcase.lead}</p>
-      </header>
-      <ShowcaseExplorer locale={locale} items={items} labels={labels} />
-    </div>
+    <>
+      <PageHero
+        breadcrumbLabel={dict.nav.breadcrumb}
+        crumbs={[{ label: dict.nav.home, href: href(locale) }, { label: dict.showcase.eyebrow }]}
+        eyebrow={dict.showcase.eyebrow}
+        title={dict.showcase.title}
+        lead={dict.showcase.lead}
+      />
+      <div className="container page">
+        <ShowcaseExplorer locale={locale} items={items} labels={labels} />
+      </div>
+    </>
   );
 }

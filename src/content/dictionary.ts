@@ -27,6 +27,8 @@ export interface Dictionary {
     readonly about: string;
     readonly menu: string;
     readonly close: string;
+    /** Header action that opens the official IYC website. */
+    readonly contact: string;
     readonly switchTo: string;
     readonly switchToLabel: string;
     readonly breadcrumb: string;
@@ -38,7 +40,9 @@ export interface Dictionary {
     readonly metaTitle: string;
     readonly metaDescription: string;
     readonly eyebrow: string;
+    /** Hero heading, leading part. `titleAccent` is the trailing phrase set in flat gold. */
     readonly title: string;
+    readonly titleAccent: string;
     readonly lead: string;
     readonly primaryCta: string;
     readonly secondaryCta: string;
@@ -142,6 +146,7 @@ export interface Dictionary {
     readonly preview: string;
     readonly official: string;
     readonly explore: string;
+    readonly showcase: string;
   };
   readonly contactCta: string;
   readonly externalLinkHint: string;
@@ -161,6 +166,7 @@ const en: Dictionary = {
     about: 'About & contact',
     menu: 'Menu',
     close: 'Close',
+    contact: 'Contact IYC',
     switchTo: 'العربية',
     switchToLabel: 'اقرأ هذه الصفحة بالعربية',
     breadcrumb: 'Breadcrumb',
@@ -198,7 +204,8 @@ const en: Dictionary = {
     metaDescription:
       'A curated showcase of self-initiated IYC demo editions across premium websites, interactive and AI experiences, and business systems.',
     eyebrow: 'IYC Demo Center',
-    title: 'Concepts that make a digital idea tangible.',
+    title: 'Concepts that make a digital idea',
+    titleAccent: 'tangible.',
     lead: 'A curated collection of self-initiated demo editions by Innovate Your Code — premium websites, interactive and AI experiences, and business systems — each built to show what a business could put in front of its own customers and teams.',
     primaryCta: 'Explore the showcase',
     secondaryCta: 'See how IYC can help',
@@ -331,6 +338,7 @@ const en: Dictionary = {
     preview: 'Preview build — not indexed and not for public distribution.',
     official: 'Official website',
     explore: 'Explore',
+    showcase: 'Showcase',
   },
   contactCta: 'Contact IYC at iyc.global',
   externalLinkHint: '(external site)',
@@ -350,6 +358,7 @@ const ar: Dictionary = {
     about: 'من نحن والتواصل',
     menu: 'القائمة',
     close: 'إغلاق',
+    contact: 'تواصل مع IYC',
     switchTo: 'English',
     switchToLabel: 'Read this page in English',
     breadcrumb: 'مسار التنقل',
@@ -386,7 +395,8 @@ const ar: Dictionary = {
     metaTitle: 'مفاهيم رقمية من Innovate Your Code',
     metaDescription: 'معرض مختار لنسخ العرض التوضيحي التي أعدّتها IYC بمبادرة منها في المواقع المتميّزة والتجارب التفاعلية وأنظمة الأعمال.',
     eyebrow: 'مركز عروض IYC',
-    title: 'نماذج تُحوِّل الفكرة الرقمية إلى شيء ملموس.',
+    title: 'نماذج تُحوِّل الفكرة الرقمية إلى شيء',
+    titleAccent: 'ملموس.',
     lead: 'مجموعة مختارة من نسخ العرض التوضيحي التي أعدّتها Innovate Your Code بمبادرة منها — مواقع إلكترونية متميّزة، وتجارب تفاعلية وذكاء اصطناعي، وأنظمة أعمال — صُمِّم كلٌّ منها ليُظهر ما يمكن لأي نشاط تجاري أن يقدّمه لعملائه وفرق عمله.',
     primaryCta: 'استكشف المعرض',
     secondaryCta: 'تعرّف إلى خدمات IYC',
@@ -519,6 +529,7 @@ const ar: Dictionary = {
     preview: 'نسخة معاينة — غير مفهرسة وغير مخصصة للنشر العام.',
     official: 'الموقع الرسمي',
     explore: 'استكشف',
+    showcase: 'المعرض',
   },
   contactCta: 'تواصل مع IYC عبر iyc.global',
   externalLinkHint: '(موقع خارجي)',

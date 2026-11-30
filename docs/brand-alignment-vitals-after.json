@@ -1,0 +1,416 @@
+{
+  "label": "after",
+  "note": "headless Chromium, localhost, cold cache, no throttling; text types gzip level 9",
+  "rows": [
+    {
+      "profile": "desktop",
+      "path": "/en/",
+      "fcp": 152,
+      "lcp": 152,
+      "cls": 0,
+      "requests": 23,
+      "transferKB": 391.5,
+      "bytes": {
+        "html": {
+          "n": 1,
+          "raw": 73715,
+          "gzip": 13585
+        },
+        "font": {
+          "n": 4,
+          "raw": 127156,
+          "gzip": 127156
+        },
+        "css": {
+          "n": 1,
+          "raw": 51198,
+          "gzip": 8866
+        },
+        "image": {
+          "n": 1,
+          "raw": 13056,
+          "gzip": 13056
+        },
+        "js": {
+          "n": 8,
+          "raw": 479303,
+          "gzip": 143280
+        },
+        "other": {
+          "n": 8,
+          "raw": 94922,
+          "gzip": 94922
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "path": "/ar/",
+      "fcp": 112,
+      "lcp": 112,
+      "cls": 0.0383,
+      "requests": 25,
+      "transferKB": 465.2,
+      "bytes": {
+        "html": {
+          "n": 1,
+          "raw": 78445,
+          "gzip": 14743
+        },
+        "css": {
+          "n": 1,
+          "raw": 51198,
+          "gzip": 8866
+        },
+        "font": {
+          "n": 6,
+          "raw": 191504,
+          "gzip": 191504
+        },
+        "image": {
+          "n": 1,
+          "raw": 13056,
+          "gzip": 13056
+        },
+        "js": {
+          "n": 8,
+          "raw": 479303,
+          "gzip": 143280
+        },
+        "other": {
+          "n": 8,
+          "raw": 104911,
+          "gzip": 104911
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "path": "/en/showcase/",
+      "fcp": 128,
+      "lcp": 128,
+      "cls": 0,
+      "requests": 23,
+      "transferKB": 390.1,
+      "bytes": {
+        "html": {
+          "n": 1,
+          "raw": 65270,
+          "gzip": 12144
+        },
+        "font": {
+          "n": 4,
+          "raw": 127156,
+          "gzip": 127156
+        },
+        "css": {
+          "n": 1,
+          "raw": 51198,
+          "gzip": 8866
+        },
+        "image": {
+          "n": 1,
+          "raw": 13056,
+          "gzip": 13056
+        },
+        "js": {
+          "n": 8,
+          "raw": 479303,
+          "gzip": 143280
+        },
+        "other": {
+          "n": 8,
+          "raw": 94922,
+          "gzip": 94922
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "path": "/en/showcase/ilvane/",
+      "fcp": 124,
+      "lcp": 124,
+      "cls": 0,
+      "requests": 24,
+      "transferKB": 386.3,
+      "bytes": {
+        "html": {
+          "n": 1,
+          "raw": 34556,
+          "gzip": 7638
+        },
+        "font": {
+          "n": 4,
+          "raw": 127156,
+          "gzip": 127156
+        },
+        "css": {
+          "n": 1,
+          "raw": 51198,
+          "gzip": 8866
+        },
+        "image": {
+          "n": 1,
+          "raw": 13056,
+          "gzip": 13056
+        },
+        "js": {
+          "n": 8,
+          "raw": 479303,
+          "gzip": 143280
+        },
+        "other": {
+          "n": 9,
+          "raw": 95525,
+          "gzip": 95525
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "path": "/ar/showcase/ilvane/",
+      "fcp": 128,
+      "lcp": 128,
+      "cls": 0,
+      "requests": 26,
+      "transferKB": 459.5,
+      "bytes": {
+        "html": {
+          "n": 1,
+          "raw": 37794,
+          "gzip": 8346
+        },
+        "font": {
+          "n": 6,
+          "raw": 191504,
+          "gzip": 191504
+        },
+        "css": {
+          "n": 1,
+          "raw": 51198,
+          "gzip": 8866
+        },
+        "image": {
+          "n": 1,
+          "raw": 13056,
+          "gzip": 13056
+        },
+        "js": {
+          "n": 8,
+          "raw": 479303,
+          "gzip": 143280
+        },
+        "other": {
+          "n": 9,
+          "raw": 105514,
+          "gzip": 105514
+        }
+      }
+    },
+    {
+      "profile": "mobile",
+      "path": "/en/",
+      "fcp": 84,
+      "lcp": 84,
+      "cls": 0,
+      "requests": 20,
+      "transferKB": 356.3,
+      "bytes": {
+        "html": {
+          "n": 1,
+          "raw": 73715,
+          "gzip": 13585
+        },
+        "css": {
+          "n": 1,
+          "raw": 51198,
+          "gzip": 8866
+        },
+        "image": {
+          "n": 1,
+          "raw": 13056,
+          "gzip": 13056
+        },
+        "js": {
+          "n": 8,
+          "raw": 479303,
+          "gzip": 143280
+        },
+        "font": {
+          "n": 3,
+          "raw": 105012,
+          "gzip": 105012
+        },
+        "other": {
+          "n": 6,
+          "raw": 81085,
+          "gzip": 81085
+        }
+      }
+    },
+    {
+      "profile": "mobile",
+      "path": "/ar/",
+      "fcp": 132,
+      "lcp": 132,
+      "cls": 0,
+      "requests": 23,
+      "transferKB": 450.4,
+      "bytes": {
+        "html": {
+          "n": 1,
+          "raw": 78445,
+          "gzip": 14743
+        },
+        "css": {
+          "n": 1,
+          "raw": 51198,
+          "gzip": 8866
+        },
+        "font": {
+          "n": 6,
+          "raw": 191504,
+          "gzip": 191504
+        },
+        "image": {
+          "n": 1,
+          "raw": 13056,
+          "gzip": 13056
+        },
+        "js": {
+          "n": 8,
+          "raw": 479303,
+          "gzip": 143280
+        },
+        "other": {
+          "n": 6,
+          "raw": 89794,
+          "gzip": 89794
+        }
+      }
+    },
+    {
+      "profile": "mobile",
+      "path": "/en/showcase/",
+      "fcp": 64,
+      "lcp": 64,
+      "cls": 0,
+      "requests": 16,
+      "transferKB": 313.7,
+      "bytes": {
+        "html": {
+          "n": 1,
+          "raw": 65270,
+          "gzip": 12144
+        },
+        "font": {
+          "n": 3,
+          "raw": 105012,
+          "gzip": 105012
+        },
+        "css": {
+          "n": 1,
+          "raw": 51198,
+          "gzip": 8866
+        },
+        "image": {
+          "n": 1,
+          "raw": 13056,
+          "gzip": 13056
+        },
+        "js": {
+          "n": 8,
+          "raw": 479303,
+          "gzip": 143280
+        },
+        "other": {
+          "n": 2,
+          "raw": 38915,
+          "gzip": 38915
+        }
+      }
+    },
+    {
+      "profile": "mobile",
+      "path": "/en/showcase/ilvane/",
+      "fcp": 56,
+      "lcp": 56,
+      "cls": 0,
+      "requests": 19,
+      "transferKB": 331,
+      "bytes": {
+        "html": {
+          "n": 1,
+          "raw": 34556,
+          "gzip": 7638
+        },
+        "font": {
+          "n": 3,
+          "raw": 105012,
+          "gzip": 105012
+        },
+        "css": {
+          "n": 1,
+          "raw": 51198,
+          "gzip": 8866
+        },
+        "image": {
+          "n": 1,
+          "raw": 13056,
+          "gzip": 13056
+        },
+        "js": {
+          "n": 8,
+          "raw": 479303,
+          "gzip": 143280
+        },
+        "other": {
+          "n": 5,
+          "raw": 61064,
+          "gzip": 61064
+        }
+      }
+    },
+    {
+      "profile": "mobile",
+      "path": "/ar/showcase/ilvane/",
+      "fcp": 68,
+      "lcp": 68,
+      "cls": 0,
+      "requests": 22,
+      "transferKB": 422.5,
+      "bytes": {
+        "html": {
+          "n": 1,
+          "raw": 37794,
+          "gzip": 8346
+        },
+        "font": {
+          "n": 6,
+          "raw": 191504,
+          "gzip": 191504
+        },
+        "css": {
+          "n": 1,
+          "raw": 51198,
+          "gzip": 8866
+        },
+        "image": {
+          "n": 1,
+          "raw": 13056,
+          "gzip": 13056
+        },
+        "js": {
+          "n": 8,
+          "raw": 479303,
+          "gzip": 143280
+        },
+        "other": {
+          "n": 5,
+          "raw": 67621,
+          "gzip": 67621
+        }
+      }
+    }
+  ]
+}

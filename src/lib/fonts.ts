@@ -1,52 +1,69 @@
 import localFont from 'next/font/local';
 
 /*
- * Self-hosted OFL fonts from @fontsource packages (no runtime requests to
- * third-party font services). Licences: see ASSET_LICENSES.md.
- * Preload is disabled so each locale downloads only the faces it renders.
+ * IYC brand fonts, self-hosted (SIL OFL 1.1; texts in /public/licenses/fonts).
+ * No request ever leaves the origin. Licences and provenance: ASSET_LICENSES.md.
+ *
+ * Variable names are deliberately NOT --iyc-font-*: the corporate website
+ * redefines those on <html> and loses to tokens.css at equal specificity, so
+ * its brand fonts never apply (handoff DESIGN_SYSTEM §4.6). Here the generated
+ * families are prepended to the token stacks in src/styles/iyc/base.css.
+ *
+ * Latin faces: Sora (display), Inter (body/UI), JetBrains Mono (eyebrows/meta).
+ * Arabic faces (IYC's Arabic print precedent): Noto Kufi Arabic for headings
+ * and labels, Noto Naskh Arabic for body. Both are subset to Arabic code
+ * points and carry a unicode-range, so a locale downloads them only when it
+ * renders Arabic glyphs. They carry no bundled fallback: next/font writes each
+ * font's fallback list (ending in a generic family) into its CSS variable, which
+ * would swallow Latin text before the brand Latin faces in a combined stack.
  */
-export const fontDisplay = localFont({
-  src: [
-    { path: '../../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2', weight: '100 900', style: 'normal' },
-    { path: '../../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-wght-italic.woff2', weight: '100 900', style: 'italic' },
-  ],
-  variable: '--font-display-latin',
+// next/font options must be literals (statically evaluated), so the unicode-range is repeated below.
+export const fontSora = localFont({
+  src: [{ path: '../assets/fonts/sora/Sora-latin-variable.woff2', weight: '400 800', style: 'normal' }],
+  variable: '--font-sora',
   display: 'swap',
-  preload: false,
-  fallback: ['Georgia', 'Times New Roman', 'serif'],
+  preload: true,
+  fallback: ['system-ui', 'sans-serif'],
 });
 
-export const fontBody = localFont({
-  src: [
-    { path: '../../node_modules/@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2', weight: '400 700', style: 'normal' },
-  ],
-  variable: '--font-body-latin',
+export const fontInter = localFont({
+  src: [{ path: '../assets/fonts/inter/Inter-latin-variable.woff2', weight: '400 600', style: 'normal' }],
+  variable: '--font-inter',
   display: 'swap',
-  preload: false,
-  fallback: ['system-ui', 'Segoe UI', 'Helvetica Neue', 'Arial', 'sans-serif'],
+  preload: true,
+  fallback: ['system-ui', 'sans-serif'],
 });
 
-export const fontDisplayArabic = localFont({
-  src: [
-    { path: '../../node_modules/@fontsource-variable/noto-naskh-arabic/files/noto-naskh-arabic-arabic-wght-normal.woff2', weight: '400 700', style: 'normal' },
-  ],
-  variable: '--font-display-arabic',
+export const fontMono = localFont({
+  src: [{ path: '../assets/fonts/jetbrains-mono/JetBrainsMono-latin-variable.woff2', weight: '400 500', style: 'normal' }],
+  variable: '--font-jetbrains',
   display: 'swap',
   preload: false,
-  fallback: ['Geeza Pro', 'Traditional Arabic', 'serif'],
-  declarations: [{ prop: 'unicode-range', value: 'U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC' }],
+  fallback: ['ui-monospace', 'monospace'],
 });
 
-export const fontBodyArabic = localFont({
+export const fontKufi = localFont({
   src: [
-    { path: '../../node_modules/@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-400-normal.woff2', weight: '400', style: 'normal' },
-    { path: '../../node_modules/@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-600-normal.woff2', weight: '600', style: 'normal' },
+    { path: '../assets/fonts/noto-kufi-arabic/NotoKufiArabic-Regular-subset.woff2', weight: '400', style: 'normal' },
+    { path: '../assets/fonts/noto-kufi-arabic/NotoKufiArabic-Bold-subset.woff2', weight: '700', style: 'normal' },
   ],
-  variable: '--font-body-arabic',
+  variable: '--font-kufi',
   display: 'swap',
   preload: false,
-  fallback: ['Segoe UI', 'Tahoma', 'sans-serif'],
-  declarations: [{ prop: 'unicode-range', value: 'U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC' }],
+  adjustFontFallback: false, // no bundled fallback: see the stack note in styles/iyc/base.css
+  declarations: [{ prop: 'unicode-range', value: 'U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFC, U+200C-200F, U+2010-2011, U+00A0, U+0640, U+25CC' }],
 });
 
-export const fontVariables = [fontDisplay, fontBody, fontDisplayArabic, fontBodyArabic].map((f) => f.variable).join(' ');
+export const fontNaskh = localFont({
+  src: [
+    { path: '../assets/fonts/noto-naskh-arabic/NotoNaskhArabic-Regular-subset.woff2', weight: '400', style: 'normal' },
+    { path: '../assets/fonts/noto-naskh-arabic/NotoNaskhArabic-Bold-subset.woff2', weight: '700', style: 'normal' },
+  ],
+  variable: '--font-naskh',
+  display: 'swap',
+  preload: false,
+  adjustFontFallback: false,
+  declarations: [{ prop: 'unicode-range', value: 'U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFC, U+200C-200F, U+2010-2011, U+00A0, U+0640, U+25CC' }],
+});
+
+export const fontVariables = [fontSora, fontInter, fontMono, fontKufi, fontNaskh].map((f) => f.variable).join(' ');
