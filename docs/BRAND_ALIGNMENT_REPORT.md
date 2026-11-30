@@ -1,6 +1,6 @@
 # Brand alignment report: IYC Demo Center to the IYC corporate design system
 
-Status: **local preview for owner visual approval.** Nothing is pushed, merged, deployed or released. Indexing, launch gates and every catalogue approval flag are unchanged (all closed).
+Status: **Brand Alignment phase complete; visual review approved by the owner** (one final adjustment applied: header action is secondary). Nothing is pushed, merged, deployed or released. Indexing, launch gates and every catalogue approval flag are unchanged (all closed).
 
 | | |
 |---|---|
@@ -8,6 +8,8 @@ Status: **local preview for owner visual approval.** Nothing is pushed, merged, 
 | This work | local branch `worktree-brand-alignment` (git worktree `.claude/worktrees/brand-alignment`), one commit on top of the baseline |
 | Design source | `IYC-DESIGN-HANDOFF/` generated 2026-11-30 from the IYC website repository, revision `84f8d4eaaca2bfe09dbeddc24c1efc4daca9a625` (`main`, committed 2026-11-29). The handoff is an untracked folder in the main checkout and is **not** committed here. |
 | Preview | `npm ci && npm run build && npm run preview`, then <http://127.0.0.1:4173/en/> and <http://127.0.0.1:4173/ar/> (local only, no access control) |
+
+Upstream finding (corporate website font variables) is recorded separately in `docs/upstream-findings/IYC-WEBSITE-FONT-VARIABLE.md`; the corporate repository was not modified.
 
 ## 1. Handoff inspection
 
@@ -46,7 +48,7 @@ Removed dependencies: `@fontsource-variable/fraunces`, `@fontsource-variable/ins
 
 | Area | Change |
 |---|---|
-| Header | Sticky, transparent at the top, hairline glass after 8 px scroll (glass on a pseudo-element so the fixed mobile sheet is not trapped). Official lockup + "Demo Center" label, four existing links, active page gets the single gold underline, language switch (pill, 44 px, label in the target language/script), "Contact IYC" gold action (to the official site only). |
+| Header | Sticky, transparent at the top, hairline glass after 8 px scroll (glass on a pseudo-element so the fixed mobile sheet is not trapped). Official lockup + "Demo Center" label, four existing links, active page gets the single gold underline, language switch (pill, 44 px, label in the target language/script), "Contact IYC" secondary (hairline pill) action to the official site only. |
 | Mobile nav | 44 px menu button morphing to ×, full-height sheet under the header, scroll lock, Escape closes and returns focus, Tab cycles inside the header, closes on navigation and when resized to desktop. Language switch and contact action pinned at the bottom of the sheet. |
 | Footer | Inset surface, logo, locked positioning line, statement and disclaimer, three link columns (Explore, Showcase categories, Official website), mono meta row. |
 | Home | Hero (mono eyebrow, display H1 with one gold trailing word, lead, two CTAs, honesty note, original isometric illustration), service categories (three cards with isometric glyphs), featured projects (cards), business-systems section (services copy, chips, the three business-system projects), status explainer, closing CTA block with isometric grid. |
@@ -65,7 +67,7 @@ Project-specific identity stays in project names (`<bdi>` Latin brand names), su
 | Mobile menu is a disclosure (existing, tested pattern), not `role="dialog"` | Preserves existing accessibility semantics; added scroll lock and Tab cycling to match the corporate behaviour. |
 | Hero is an original isometric illustration, not the 3D poster | The 3D scene code is not exported and the poster is the corporate hero; the illustration uses the same kit, lighting and line-draw motion and depicts the three kinds of work. |
 | One gold word in the hero H1 | Allowed by the system ("one gold phrase per heading"); delete `titleAccent` to remove. |
-| Header and hero both carry a gold button in the first viewport | The corporate home does the same. Flagged below because the written rule says one gold element per viewport. |
+| Header "Contact IYC" is the secondary button variant (the corporate header uses primary gold) | Owner decision after visual review: keeps the hero CTA as the viewport's gold field. The hero's gold heading accent is kept, also by owner decision. |
 | Project placeholder art uses emerald/forest instead of gold | Twelve gold strokes on the showcase would break the single-accent rule. Placeholders are otherwise unchanged. |
 | Selected filter pills use a gold hairline | Selection is a sanctioned gold use; two small hairlines per view. |
 | Arabic: Kufi/Naskh, no uppercase/tracking, body +1 px (17 px, line-height 1.75) | Handoff print precedent plus legibility: Naskh has a small x-height, so web body is a step *larger*, not smaller as in print. |
@@ -115,7 +117,7 @@ One review pass over every captured page. Defects fixed: chapter numeral misalig
 ## 10. Remaining limitations and open decisions for the owner
 
 1. **Arabic is derived, not sourced.** Kufi/Naskh, the +1 px body step and the mirrored layout need your approval; no IYC Arabic web design exists to compare against.
-2. **Gold budget.** Header "Contact IYC" and the hero CTA are both gold, plus one gold word in the H1 and the nav underline. This matches the corporate home page but exceeds the literal "one gold element per viewport" rule. Options: make the header action secondary, or drop the H1 accent.
+2. **Gold budget (resolved).** Owner approved the visual review with one adjustment: the header "Contact IYC" action became the secondary variant. The primary gold hero CTA and the gold heading accent stay. Remaining gold in the first viewport: hero CTA, one heading word, the active-nav underline, eyebrow tick.
 3. **Corporate site comparison used the handoff's screenshots only;** the live iyc.global was not inspected (the handoff states the same).
 4. **Logo SVG/favicon are traced from raster masters** (handoff caveat); the 28 px header lockup is the approved raster. No logo authorship record exists.
 5. **Scroll-reveal animation is not implemented** (the corporate `RevealObserver`); motion is limited to hover/press, the hero line draw and block rise. Adding it needs a small client observer.

@@ -16,7 +16,7 @@ export function SiteHeader({ locale, dict }: { locale: Locale; dict: Dictionary 
         brand={<Wordmark locale={locale} label={dict.wordmarkLabel} accessibleName={`${dict.siteName} — ${dict.nav.home}`} />}
       >
         <LanguageSwitch target={otherLocale(locale)} label={dict.nav.switchTo} ariaLabel={dict.nav.switchToLabel} />
-        <a href={OFFICIAL_SITE_URL} className="button button--primary button--sm" rel="noopener">
+        <a href={OFFICIAL_SITE_URL} className="button button--secondary button--sm" rel="noopener">
           {dict.nav.contact}
           <span className="visually-hidden"> {dict.externalLinkHint}</span>
         </a>

@@ -8,7 +8,7 @@
       "jsRaw": 457720,
       "jsGzip": 135165,
       "inlineGzip": 1948,
-      "htmlGzip": 2591
+      "htmlGzip": 2590
     },
     {
       "route": "/404/",
@@ -16,7 +16,7 @@
       "jsRaw": 457720,
       "jsGzip": 135165,
       "inlineGzip": 1948,
-      "htmlGzip": 2591
+      "htmlGzip": 2590
     },
     {
       "route": "/_not-found/",
@@ -24,38 +24,38 @@
       "jsRaw": 457720,
       "jsGzip": 135165,
       "inlineGzip": 1948,
-      "htmlGzip": 2591
+      "htmlGzip": 2590
     },
     {
       "route": "/ar/about/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 4685,
-      "htmlGzip": 6349
+      "inlineGzip": 4690,
+      "htmlGzip": 6354
     },
     {
       "route": "/ar/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 8844,
-      "htmlGzip": 14743
+      "inlineGzip": 8846,
+      "htmlGzip": 14744
     },
     {
       "route": "/ar/services/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 6079,
-      "htmlGzip": 8360
+      "inlineGzip": 6083,
+      "htmlGzip": 8365
     },
     {
       "route": "/ar/showcase/aelvora/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5659,
+      "inlineGzip": 5658,
       "htmlGzip": 8087
     },
     {
@@ -63,15 +63,15 @@
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5617,
-      "htmlGzip": 8081
+      "inlineGzip": 5615,
+      "htmlGzip": 8080
     },
     {
       "route": "/ar/showcase/halation/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5586,
+      "inlineGzip": 5585,
       "htmlGzip": 8024
     },
     {
@@ -79,15 +79,15 @@
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5912,
-      "htmlGzip": 8346
+      "inlineGzip": 5911,
+      "htmlGzip": 8348
     },
     {
       "route": "/ar/showcase/",
       "scripts": 8,
       "jsRaw": 479303,
       "jsGzip": 143280,
-      "inlineGzip": 7361,
+      "inlineGzip": 7358,
       "htmlGzip": 13085
     },
     {
@@ -95,15 +95,15 @@
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5780,
-      "htmlGzip": 8228
+      "inlineGzip": 5779,
+      "htmlGzip": 8226
     },
     {
       "route": "/ar/showcase/nerivane/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5711,
+      "inlineGzip": 5710,
       "htmlGzip": 8178
     },
     {
@@ -111,7 +111,7 @@
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5821,
+      "inlineGzip": 5820,
       "htmlGzip": 8278
     },
     {
@@ -119,23 +119,23 @@
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5728,
-      "htmlGzip": 8175
+      "inlineGzip": 5729,
+      "htmlGzip": 8172
     },
     {
       "route": "/ar/showcase/restaurant-management/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5589,
-      "htmlGzip": 8030
+      "inlineGzip": 5588,
+      "htmlGzip": 8029
     },
     {
       "route": "/ar/showcase/sahn/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5733,
+      "inlineGzip": 5732,
       "htmlGzip": 8158
     },
     {
@@ -144,46 +144,46 @@
       "jsRaw": 469356,
       "jsGzip": 139854,
       "inlineGzip": 5627,
-      "htmlGzip": 8085
+      "htmlGzip": 8084
     },
     {
       "route": "/ar/showcase/tessaline/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5758,
-      "htmlGzip": 8212
+      "inlineGzip": 5756,
+      "htmlGzip": 8208
     },
     {
       "route": "/en/about/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 4293,
-      "htmlGzip": 5934
+      "inlineGzip": 4298,
+      "htmlGzip": 5939
     },
     {
       "route": "/en/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 8190,
-      "htmlGzip": 13585
+      "inlineGzip": 8187,
+      "htmlGzip": 13586
     },
     {
       "route": "/en/services/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5518,
-      "htmlGzip": 7762
+      "inlineGzip": 5522,
+      "htmlGzip": 7765
     },
     {
       "route": "/en/showcase/aelvora/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5177,
+      "inlineGzip": 5176,
       "htmlGzip": 7442
     },
     {
@@ -191,7 +191,7 @@
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5154,
+      "inlineGzip": 5153,
       "htmlGzip": 7570
     },
     {
@@ -199,7 +199,7 @@
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5144,
+      "inlineGzip": 5143,
       "htmlGzip": 7423
     },
     {
@@ -207,7 +207,7 @@
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5367,
+      "inlineGzip": 5366,
       "htmlGzip": 7638
     },
     {
@@ -215,23 +215,23 @@
       "scripts": 8,
       "jsRaw": 479303,
       "jsGzip": 143280,
-      "inlineGzip": 6809,
-      "htmlGzip": 12144
+      "inlineGzip": 6808,
+      "htmlGzip": 12145
     },
     {
       "route": "/en/showcase/nawra/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5286,
-      "htmlGzip": 7644
+      "inlineGzip": 5284,
+      "htmlGzip": 7647
     },
     {
       "route": "/en/showcase/nerivane/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5233,
+      "inlineGzip": 5232,
       "htmlGzip": 7548
     },
     {
@@ -239,7 +239,7 @@
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5320,
+      "inlineGzip": 5318,
       "htmlGzip": 7608
     },
     {
@@ -247,23 +247,23 @@
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5258,
-      "htmlGzip": 7545
+      "inlineGzip": 5257,
+      "htmlGzip": 7544
     },
     {
       "route": "/en/showcase/restaurant-management/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5108,
-      "htmlGzip": 7511
+      "inlineGzip": 5106,
+      "htmlGzip": 7510
     },
     {
       "route": "/en/showcase/sahn/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5225,
+      "inlineGzip": 5224,
       "htmlGzip": 7499
     },
     {
@@ -271,15 +271,15 @@
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5130,
-      "htmlGzip": 7550
+      "inlineGzip": 5129,
+      "htmlGzip": 7548
     },
     {
       "route": "/en/showcase/tessaline/",
       "scripts": 7,
       "jsRaw": 469356,
       "jsGzip": 139854,
-      "inlineGzip": 5245,
+      "inlineGzip": 5244,
       "htmlGzip": 7540
     },
     {
@@ -287,8 +287,8 @@
       "scripts": 6,
       "jsRaw": 457720,
       "jsGzip": 135165,
-      "inlineGzip": 2576,
-      "htmlGzip": 3203
+      "inlineGzip": 2575,
+      "htmlGzip": 3201
     }
   ]
 }
