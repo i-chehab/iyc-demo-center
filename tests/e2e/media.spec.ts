@@ -39,31 +39,87 @@ test.describe('catalogue thumbnails', () => {
     });
   }
 
-  test('D04 and D06 thumbnails are flagged provisional in the markup', async ({ page }) => {
+  test('no thumbnail is flagged provisional in the markup', async ({ page }) => {
     await page.goto('/en/showcase/');
-    const provisional = await page.$$eval('.entry [data-provisional="true"]', (els) =>
-      els.map((e) => e.closest('.entry')?.getAttribute('data-code')),
-    );
-    expect(provisional).toEqual(['D04', 'D06']);
+    await expect(page.locator('.entry [data-preview="image"]')).toHaveCount(9);
+    await expect(page.locator('[data-provisional]')).toHaveCount(0);
   });
 
-  test('desktop cards pick the 720w file; a 3x phone picks 1440w', async ({ browser, baseURL }) => {
-    const desktop = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1, baseURL });
-    const dp = await desktop.newPage();
-    await dp.goto('/en/');
-    await loadAllImages(dp);
-    const desktopSrcs = await dp.$$eval('.entries--featured img.media__img', (imgs) => imgs.map((i) => (i as HTMLImageElement).currentSrc));
-    expect(desktopSrcs.length).toBe(3);
-    for (const s of desktopSrcs) expect(s).toMatch(/thumbnail-720w\.webp$/);
-    await desktop.close();
+  test('srcset picks 480w at 1x, 960w at 2x and 1200w at 3x for cards; 1440w for the desktop detail image', async ({ browser, baseURL }) => {
+    const cases = [
+      { name: 'desktop 1x', ctx: { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 }, path: '/en/', want: '480w' },
+      { name: 'phone 2x', ctx: { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true }, path: '/en/', want: '960w' },
+      { name: 'phone 3x', ctx: { viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true }, path: '/ar/', want: '1200w' },
+    ];
+    for (const c of cases) {
+      const ctx = await browser.newContext({ ...c.ctx, baseURL });
+      const page = await ctx.newPage();
+      await page.goto(c.path);
+      await loadAllImages(page);
+      const srcs = await page.$$eval('.entries--featured img.media__img', (imgs) => imgs.map((i) => (i as HTMLImageElement).currentSrc));
+      expect(srcs.length, c.name).toBe(3);
+      for (const s of srcs) expect(s, c.name).toMatch(new RegExp(`thumbnail-${c.want}\\.webp$`));
+      await ctx.close();
+    }
+    const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1, baseURL });
+    const page = await ctx.newPage();
+    await page.goto('/en/showcase/ilvane/');
+    const hero = page.locator('.project__media img');
+    await expect.poll(() => hero.evaluate((el: HTMLImageElement) => el.complete && el.currentSrc)).toMatch(/thumbnail-1440w\.webp$/);
+    await ctx.close();
+  });
 
-    const phone = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true, baseURL });
-    const pp = await phone.newPage();
-    await pp.goto('/ar/');
-    await loadAllImages(pp);
-    const phoneSrcs = await pp.$$eval('.entries--featured img.media__img', (imgs) => imgs.map((i) => (i as HTMLImageElement).currentSrc));
-    for (const s of phoneSrcs) expect(s).toMatch(/thumbnail-1440w\.webp$/);
-    await phone.close();
+  test('project cards do not prefetch detail routes; card navigation and the detail hero still work', async ({ browser, baseURL }) => {
+    const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1, baseURL });
+    const page = await ctx.newPage();
+    const detailFetches: string[] = [];
+    const media: string[] = [];
+    page.on('request', (r) => {
+      const p = new URL(r.url()).pathname;
+      if (/^\/en\/showcase\/[^/]+\/.+\.txt$/.test(p)) detailFetches.push(p);
+      if (p.startsWith('/media/showcase/')) media.push(p);
+    });
+    await page.goto('/en/showcase/', { waitUntil: 'networkidle' });
+    await loadAllImages(page);
+    await page.waitForLoadState('networkidle');
+    expect(detailFetches).toEqual([]);
+    expect(media.length).toBe(9);
+    for (const m of media) expect(m).toMatch(/thumbnail-480w\.webp$/);
+
+    await page.locator('.entry[data-code="D04"] .stretched-link').click();
+    await expect(page).toHaveURL(/\/en\/showcase\/nerivane\/$/);
+    await expect(page.locator('h1')).toContainText('NERIVANE');
+    const hero = page.locator('.project__media img');
+    await expect(hero).toHaveAttribute('loading', 'eager');
+    await expect.poll(() => hero.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
+    await ctx.close();
+  });
+
+  test('detail pager links do not prefetch neighbours; prev/next navigation and the hero still work', async ({ browser, baseURL }) => {
+    const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1, baseURL });
+    const page = await ctx.newPage();
+    const neighbourFetches: string[] = [];
+    const media: string[] = [];
+    page.on('request', (r) => {
+      const p = new URL(r.url()).pathname;
+      if (/^\/en\/showcase\/(?!nerivane\/)[^/]+\/.+\.txt$/.test(p)) neighbourFetches.push(p);
+      if (p.startsWith('/media/showcase/')) media.push(p);
+    });
+    await page.goto('/en/showcase/nerivane/', { waitUntil: 'networkidle' });
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+    await page.waitForLoadState('networkidle');
+    await page.waitForTimeout(500);
+    expect(neighbourFetches).toEqual([]);
+    expect(media).toEqual(['/media/showcase/nerivane/thumbnail-1440w.webp']);
+
+    await page.locator('.pager__link--next').click();
+    await expect(page).toHaveURL(/\/en\/showcase\/sahn\/$/);
+    const hero = page.locator('.project__media img');
+    await expect(hero).toHaveAttribute('loading', 'eager');
+    await expect.poll(() => hero.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
+    await page.locator('.pager__link--prev').click();
+    await expect(page).toHaveURL(/\/en\/showcase\/nerivane\/$/);
+    await ctx.close();
   });
 
   test('detail page shows the 16:10 image eagerly with the long disclosure, mirrored in Arabic', async ({ page }) => {

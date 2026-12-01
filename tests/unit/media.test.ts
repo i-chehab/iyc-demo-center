@@ -70,11 +70,32 @@ test('catalogue images, sizes, disclosures and provisional flags agree with prov
   }
 });
 
-test('D04 and D06 media are marked provisional; nothing else is', () => {
+test('no thumbnail is provisional; D04 and D06 carry the owner final-approval record', () => {
   assert.deepEqual(
     CATALOGUE.filter((i) => i.preview.provisional).map((i) => i.code),
-    ['D04', 'D06'],
+    [],
   );
+  const addendum = readFileSync(join(ROOT, 'docs', 'MEDIA_ADDENDUM_20261201.json'));
+  const addendumHash = createHash('sha256').update(addendum).digest('hex');
+  for (const code of ['D04', 'D06']) {
+    const rec = provenance.imported.find((r) => r.code === code) as unknown as {
+      approval: { final_for_internal_preview?: { addendum_sha256: string } };
+    };
+    assert.equal(rec.approval.final_for_internal_preview?.addendum_sha256, addendumHash, `${code} final approval`);
+  }
+});
+
+test('every derived variant traces to the verified original of its item', () => {
+  for (const rec of provenance.imported) {
+    for (const f of rec.files as (typeof rec.files[number] & { original_sha256?: string; byte_identical_to_handoff?: boolean })[]) {
+      if (f.byte_identical_to_handoff === false) assert.equal(f.original_sha256, rec.original.sha256, f.path);
+    }
+    assert.deepEqual(
+      rec.files.map((f) => f.width),
+      [480, 720, 960, 1200, 1440],
+      `${rec.code} widths`,
+    );
+  }
 });
 
 test('the nine concepts state what is simulated, fictional or AI-generated', () => {

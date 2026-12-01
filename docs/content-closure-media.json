@@ -1,0 +1,8773 @@
+{
+ "round1_hold": {
+  "build": "33e353a",
+  "note": "headless Chromium (Playwright 1.63.0), localhost, static server without Cache-Control/ETag; image bytes = CDP encodedDataLength",
+  "rows": [
+   {
+    "profile": "desktop-1440@1",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 920.1,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 334.1,
+     "totalWireKB": 1283.1,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 334.1,
+     "totalWireKB": 1283.1,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1121.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 18,
+     "mediaFromCache": 0,
+     "mediaKB": 1094.7,
+     "totalWireKB": 2158.1,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 18,
+     "mediaFromCache": 0,
+     "mediaKB": 1094.7,
+     "totalWireKB": 2158.1,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1205,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 18,
+     "mediaFromCache": 0,
+     "mediaKB": 1094.7,
+     "totalWireKB": 2263.3,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 18,
+     "mediaFromCache": 0,
+     "mediaKB": 1094.7,
+     "totalWireKB": 2263.3,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 875.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 942.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 942.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 954.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1071.8,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1191.9,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1191.9,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1631.5,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1865.8,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1865.8,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1715.1,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1971,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1971,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 875.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 922.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 876.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 954.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 957.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1366@1",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 920.1,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 334.1,
+     "totalWireKB": 1283.1,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 334.1,
+     "totalWireKB": 1283.1,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1366@1",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1121.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 18,
+     "mediaFromCache": 0,
+     "mediaKB": 1094.7,
+     "totalWireKB": 2158.1,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 17,
+     "mediaFromCache": 0,
+     "mediaKB": 1035.5,
+     "totalWireKB": 1982.9,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1366@1",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1205,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 15,
+     "mediaFromCache": 0,
+     "mediaKB": 872.9,
+     "totalWireKB": 1912.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 19,
+     "mediaFromCache": 0,
+     "mediaKB": 1094.7,
+     "totalWireKB": 2266.8,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1366@1",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 875.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 942.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 942.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1366@1",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 954.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1035.9,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1156,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1156,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1545.8,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1773.2,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1844.8,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1642.7,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1933.7,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1971.8,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 818.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 918.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 618,
+     "totalWireKB": 1556.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 159.8,
+     "totalWireKB": 952.7,
+     "selectedWidths": {
+      "1440w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1156,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1156,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 476.5,
+     "totalWireKB": 1220,
+     "selectedWidths": {
+      "1440w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1720.9,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1666.1,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 476.5,
+     "totalWireKB": 1316.8,
+     "selectedWidths": {
+      "1440w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1837.2,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1875.9,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 818.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 159.8,
+     "totalWireKB": 952.7,
+     "selectedWidths": {
+      "1440w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1137.2,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1138,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 476.5,
+     "totalWireKB": 1220,
+     "selectedWidths": {
+      "1440w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1668.4,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1777.5,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 580.6,
+     "totalWireKB": 1420.9,
+     "selectedWidths": {
+      "1440w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1734.7,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1916,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 818.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1230.1,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1283.1,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 159.8,
+     "totalWireKB": 952.7,
+     "selectedWidths": {
+      "1440w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1062,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1156,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 476.5,
+     "totalWireKB": 1220,
+     "selectedWidths": {
+      "1440w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1759.7,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1777.5,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 580.6,
+     "totalWireKB": 1420.9,
+     "selectedWidths": {
+      "1440w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1874.9,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1797.5,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 818.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 886.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.1,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1267.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 159.8,
+     "totalWireKB": 952.7,
+     "selectedWidths": {
+      "1440w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1079.9,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1213,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 476.5,
+     "totalWireKB": 1220,
+     "selectedWidths": {
+      "1440w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1682.5,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1739.8,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 476.5,
+     "totalWireKB": 1316.8,
+     "selectedWidths": {
+      "1440w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1856.3,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1916.1,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 818.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 159.8,
+     "totalWireKB": 952.7,
+     "selectedWidths": {
+      "1440w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1156,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1042,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 580.6,
+     "totalWireKB": 1324,
+     "selectedWidths": {
+      "1440w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1777.5,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1777.5,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 580.6,
+     "totalWireKB": 1420.9,
+     "selectedWidths": {
+      "1440w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1896,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1856.2,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 818.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1252.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 209.9,
+     "totalWireKB": 1090.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   }
+  ],
+  "selection_probe": [
+   {
+    "profile": "desktop-1440@1",
+    "dpr": 1,
+    "vw": 1440,
+    "card_now": "720w",
+    "card_with960": "720w",
+    "detail_now": "1440w",
+    "detail_with960": "1440w"
+   },
+   {
+    "profile": "desktop-1440@2",
+    "dpr": 2,
+    "vw": 1440,
+    "card_now": "1440w",
+    "card_with960": "960w",
+    "detail_now": "1440w",
+    "detail_with960": "1440w"
+   },
+   {
+    "profile": "laptop-1366@1",
+    "dpr": 1,
+    "vw": 1366,
+    "card_now": "720w",
+    "card_with960": "720w",
+    "detail_now": "1440w",
+    "detail_with960": "1440w"
+   },
+   {
+    "profile": "tablet-768@2",
+    "dpr": 2,
+    "vw": 768,
+    "card_now": "1440w",
+    "card_with960": "960w",
+    "detail_now": "1440w",
+    "detail_with960": "1440w"
+   },
+   {
+    "profile": "phone-375@2",
+    "dpr": 2,
+    "vw": 375,
+    "card_now": "1440w",
+    "card_with960": "960w",
+    "detail_now": "1440w",
+    "detail_with960": "960w"
+   },
+   {
+    "profile": "phone-390@2",
+    "dpr": 2,
+    "vw": 390,
+    "card_now": "1440w",
+    "card_with960": "960w",
+    "detail_now": "1440w",
+    "detail_with960": "960w"
+   },
+   {
+    "profile": "phone-390@3",
+    "dpr": 3,
+    "vw": 390,
+    "card_now": "1440w",
+    "card_with960": "1440w",
+    "detail_now": "1440w",
+    "detail_with960": "1440w"
+   },
+   {
+    "profile": "phone-360@3",
+    "dpr": 3,
+    "vw": 360,
+    "card_now": "1440w",
+    "card_with960": "1440w",
+    "detail_now": "1440w",
+    "detail_with960": "1440w"
+   },
+   {
+    "profile": "phone-412@2.625",
+    "dpr": 2.625,
+    "vw": 412,
+    "card_now": "1440w",
+    "card_with960": "1440w",
+    "detail_now": "1440w",
+    "detail_with960": "1440w"
+   }
+  ]
+ },
+ "round2": {
+  "note": "Same harness, 14 profiles x 5 pages, headless Chromium (Playwright 1.63.0), localhost static server without Cache-Control/ETag (revisits re-download: 0 cache hits). 'before' = clean 33e353a build; 'after' = final worktree build (480/720/960/1200/1440w srcset, no prefetch on project cards).",
+  "before": [
+   {
+    "profile": "desktop-1920@1",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 920.1,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 923.9,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 171.6,
+     "totalWireKB": 1004,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1920@1",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1021,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 12,
+     "mediaFromCache": 0,
+     "mediaKB": 546.6,
+     "totalWireKB": 1433.4,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 16,
+     "mediaFromCache": 0,
+     "mediaKB": 955,
+     "totalWireKB": 1901.3,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1920@1",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1093.2,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 15,
+     "mediaFromCache": 0,
+     "mediaKB": 628.7,
+     "totalWireKB": 1648.7,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 15,
+     "mediaFromCache": 0,
+     "mediaKB": 872.9,
+     "totalWireKB": 1912.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1920@1",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 763.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 875.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 875.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1920@1",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 831.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 954.1,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 920.1,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 334.1,
+     "totalWireKB": 1283.1,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 334.1,
+     "totalWireKB": 1265.1,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1121.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 18,
+     "mediaFromCache": 0,
+     "mediaKB": 1094.7,
+     "totalWireKB": 2158.1,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 18,
+     "mediaFromCache": 0,
+     "mediaKB": 1094.7,
+     "totalWireKB": 2158.1,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1205,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 18,
+     "mediaFromCache": 0,
+     "mediaKB": 1094.7,
+     "totalWireKB": 2263.3,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 18,
+     "mediaFromCache": 0,
+     "mediaKB": 1094.7,
+     "totalWireKB": 2261.6,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 875.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 876.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 921.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 954.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 954.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 209.9,
+     "totalWireKB": 1083.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 920.1,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 925,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 7,
+     "mediaFromCache": 0,
+     "mediaKB": 334.1,
+     "totalWireKB": 1285.5,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1121.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 15,
+     "mediaFromCache": 0,
+     "mediaKB": 732.8,
+     "totalWireKB": 1624.3,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 13,
+     "mediaFromCache": 0,
+     "mediaKB": 546.6,
+     "totalWireKB": 1515.2,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1205,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 15,
+     "mediaFromCache": 0,
+     "mediaKB": 768.8,
+     "totalWireKB": 1788.9,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 16,
+     "mediaFromCache": 0,
+     "mediaKB": 872.9,
+     "totalWireKB": 1916,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 875.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 942.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 942.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 954.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 954.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 920.1,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 922.7,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 334.1,
+     "totalWireKB": 1247.1,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1121.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 18,
+     "mediaFromCache": 0,
+     "mediaKB": 1094.7,
+     "totalWireKB": 2098.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 15,
+     "mediaFromCache": 0,
+     "mediaKB": 768.8,
+     "totalWireKB": 1678.8,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1205,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 18,
+     "mediaFromCache": 0,
+     "mediaKB": 952.3,
+     "totalWireKB": 1995.4,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 18,
+     "mediaFromCache": 0,
+     "mediaKB": 1094.7,
+     "totalWireKB": 2222.3,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 875.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 942.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 942.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 954.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.1,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1265.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1071.8,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1155.9,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1191.9,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1631.5,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1865.8,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1826.9,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1715.1,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1904.3,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1829.8,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 875.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 942.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 942.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 954.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 954.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 957.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1035.9,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1137.9,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1156,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1545.8,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1758.7,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1669.3,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1642.7,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1859.7,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1778.7,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 818.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 60,
+     "totalWireKB": 852.9,
+     "selectedWidths": {
+      "720w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 1004.3,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 985.5,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 173.1,
+     "totalWireKB": 916.6,
+     "selectedWidths": {
+      "720w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1267.4,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1267.4,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 211.3,
+     "totalWireKB": 1051.6,
+     "selectedWidths": {
+      "720w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1246.4,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1366.8,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 31.5,
+     "totalWireKB": 769.9,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 51.4,
+     "totalWireKB": 845.4,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 51.4,
+     "totalWireKB": 845.4,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 29.4,
+     "totalWireKB": 864.1,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 121.7,
+     "totalWireKB": 1038.6,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 121.7,
+     "totalWireKB": 1038.6,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 60,
+     "totalWireKB": 852.9,
+     "selectedWidths": {
+      "720w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 986.2,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 1004.3,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 173.1,
+     "totalWireKB": 916.6,
+     "selectedWidths": {
+      "720w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1208.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1211.7,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 173.1,
+     "totalWireKB": 1013.4,
+     "selectedWidths": {
+      "720w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1201.6,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1367,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 31.5,
+     "totalWireKB": 769.9,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 51.4,
+     "totalWireKB": 845.4,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 51.4,
+     "totalWireKB": 845.4,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 29.4,
+     "totalWireKB": 864.1,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 121.7,
+     "totalWireKB": 1038.6,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 121.7,
+     "totalWireKB": 1038.6,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 159.8,
+     "totalWireKB": 952.7,
+     "selectedWidths": {
+      "1440w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1101.2,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1100.8,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 476.5,
+     "totalWireKB": 1220,
+     "selectedWidths": {
+      "1440w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1665,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1684.3,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 476.5,
+     "totalWireKB": 1316.8,
+     "selectedWidths": {
+      "1440w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1735.7,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1728.4,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 818.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 159.8,
+     "totalWireKB": 952.7,
+     "selectedWidths": {
+      "1440w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1057.7,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1157.1,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 476.5,
+     "totalWireKB": 1220,
+     "selectedWidths": {
+      "1440w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1778.3,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1805.7,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 580.6,
+     "totalWireKB": 1420.9,
+     "selectedWidths": {
+      "1440w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1735.7,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1775.8,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 818.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 907.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 159.8,
+     "totalWireKB": 952.7,
+     "selectedWidths": {
+      "1440w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1039.6,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1043.1,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 580.6,
+     "totalWireKB": 1324,
+     "selectedWidths": {
+      "1440w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1723,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1724.1,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 580.6,
+     "totalWireKB": 1420.9,
+     "selectedWidths": {
+      "1440w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1776.2,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1754.8,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 818.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 159.8,
+     "totalWireKB": 952.7,
+     "selectedWidths": {
+      "1440w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1156,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1079.9,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 476.5,
+     "totalWireKB": 1220,
+     "selectedWidths": {
+      "1440w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1757.8,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1758.7,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 476.5,
+     "totalWireKB": 1316.8,
+     "selectedWidths": {
+      "1440w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1896,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1896,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 818.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 907.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 905.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1249.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 159.8,
+     "totalWireKB": 855.6,
+     "selectedWidths": {
+      "1440w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1062.9,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1061,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 476.5,
+     "totalWireKB": 1220,
+     "selectedWidths": {
+      "1440w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1759.6,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1777.5,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 580.6,
+     "totalWireKB": 1420.9,
+     "selectedWidths": {
+      "1440w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1874.9,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1875.5,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 818.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 819.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 172.5,
+     "totalWireKB": 986.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 159.8,
+     "totalWireKB": 952.7,
+     "selectedWidths": {
+      "1440w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1098,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1080.5,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 580.6,
+     "totalWireKB": 1324,
+     "selectedWidths": {
+      "1440w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1592.2,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1778.3,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 580.6,
+     "totalWireKB": 1420.9,
+     "selectedWidths": {
+      "1440w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1874.9,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1795.3,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 818.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 920.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1266.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   }
+  ],
+  "after": [
+   {
+    "profile": "desktop-1920@1",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 879.2,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 881.8,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 923.9,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1920@1",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 986.3,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 986.3,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 986.3,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1920@1",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 1069.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 1069.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 1069.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1920@1",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 878.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 943.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 946.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1920@1",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 957.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1270.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 957.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 879.2,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 941.7,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 941.7,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 986.3,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 986.3,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 986.3,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 1069.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 1069.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 1069.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 878.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 945.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 943.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 957.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1270.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 959.1,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 811.6,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 985.8,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 985.8,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1127,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1129.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1129.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1210.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1213.1,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1210.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 878.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 878.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 945.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 832.1,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 957.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 957.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 809.9,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 985.8,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 985.8,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1127,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1127,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1127,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1210.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1210.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1213.1,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 867.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 945.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 945.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 957.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 960.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 960.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 968.6,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 1031.1,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 1031.1,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1285.9,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1285.9,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1286.8,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1369.4,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1372,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1369.4,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 767.3,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 945.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 878.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 832.1,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1270.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 960.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 932.6,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 995.1,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 995.1,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1198.4,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1266.6,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1200.2,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1255.3,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1295.3,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1295.3,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 821.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 909.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 823.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 919.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 942.4,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 1188.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 30.3,
+     "totalWireKB": 826.5,
+     "selectedWidths": {
+      "480w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 905.7,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 846.8,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 90.6,
+     "totalWireKB": 800.5,
+     "selectedWidths": {
+      "480w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 898.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 898.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 109.6,
+     "totalWireKB": 953.6,
+     "selectedWidths": {
+      "480w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 995.6,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 995.6,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 16.4,
+     "totalWireKB": 757.6,
+     "selectedWidths": {
+      "480w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 27.9,
+     "totalWireKB": 809.3,
+     "selectedWidths": {
+      "480w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 16.4,
+     "totalWireKB": 773.8,
+     "selectedWidths": {
+      "480w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 16,
+     "totalWireKB": 766,
+     "selectedWidths": {
+      "480w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 62.7,
+     "totalWireKB": 983.2,
+     "selectedWidths": {
+      "480w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 62.7,
+     "totalWireKB": 983.2,
+     "selectedWidths": {
+      "480w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 60,
+     "totalWireKB": 856.2,
+     "selectedWidths": {
+      "720w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 949.9,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 949.9,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 173.1,
+     "totalWireKB": 920.3,
+     "selectedWidths": {
+      "720w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1039.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1039.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 173.1,
+     "totalWireKB": 1017.1,
+     "selectedWidths": {
+      "720w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1136.3,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1136.3,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 31.5,
+     "totalWireKB": 772.7,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 51.4,
+     "totalWireKB": 848.6,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 51.4,
+     "totalWireKB": 848.6,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 29.4,
+     "totalWireKB": 866.9,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 121.7,
+     "totalWireKB": 1042.2,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 121.7,
+     "totalWireKB": 1042.2,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 87.5,
+     "totalWireKB": 883.7,
+     "selectedWidths": {
+      "960w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 995.1,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 996,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 269.1,
+     "totalWireKB": 1016.2,
+     "selectedWidths": {
+      "960w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1198.4,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1198.4,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 269.1,
+     "totalWireKB": 1113.1,
+     "selectedWidths": {
+      "960w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1370.3,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1370.3,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 46.3,
+     "totalWireKB": 787.5,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 74.9,
+     "totalWireKB": 872.1,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 74.9,
+     "totalWireKB": 872.1,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 45.6,
+     "totalWireKB": 883.1,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 194.2,
+     "totalWireKB": 1114.7,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 194.2,
+     "totalWireKB": 1114.7,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 87.5,
+     "totalWireKB": 883.7,
+     "selectedWidths": {
+      "960w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 995.1,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 995.1,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 269.1,
+     "totalWireKB": 1016.2,
+     "selectedWidths": {
+      "960w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1198.4,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1229.3,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 328.3,
+     "totalWireKB": 1172.3,
+     "selectedWidths": {
+      "960w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1295.3,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1295.3,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 46.3,
+     "totalWireKB": 787.5,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 46.3,
+     "totalWireKB": 824,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 74.9,
+     "totalWireKB": 872.1,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 45.6,
+     "totalWireKB": 883.1,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 194.2,
+     "totalWireKB": 1114.7,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 194.2,
+     "totalWireKB": 1114.7,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 120.6,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1200w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 187.8,
+     "totalWireKB": 1046.4,
+     "selectedWidths": {
+      "1200w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 187.8,
+     "totalWireKB": 1046.4,
+     "selectedWidths": {
+      "1200w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 452,
+     "totalWireKB": 1199.2,
+     "selectedWidths": {
+      "1200w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1369.3,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1369.3,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 452,
+     "totalWireKB": 1296,
+     "selectedWidths": {
+      "1200w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1466.2,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1466.2,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 63.4,
+     "totalWireKB": 804.6,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 100.9,
+     "totalWireKB": 898.2,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 100.9,
+     "totalWireKB": 898.2,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 62.6,
+     "totalWireKB": 900.1,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 270.1,
+     "totalWireKB": 1190.6,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 270.1,
+     "totalWireKB": 1190.6,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 120.6,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1200w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 187.8,
+     "totalWireKB": 1046.4,
+     "selectedWidths": {
+      "1200w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 187.8,
+     "totalWireKB": 1046.4,
+     "selectedWidths": {
+      "1200w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 371.1,
+     "totalWireKB": 1118.2,
+     "selectedWidths": {
+      "1200w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1369.3,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1369.3,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 371.1,
+     "totalWireKB": 1215.1,
+     "selectedWidths": {
+      "1200w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1466.2,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1466.2,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 63.4,
+     "totalWireKB": 804.6,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 100.9,
+     "totalWireKB": 898.2,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 100.9,
+     "totalWireKB": 898.2,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 62.6,
+     "totalWireKB": 900.1,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 270.1,
+     "totalWireKB": 1190.6,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 270.1,
+     "totalWireKB": 1190.6,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 120.6,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1200w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 187.8,
+     "totalWireKB": 1046.4,
+     "selectedWidths": {
+      "1200w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 187.8,
+     "totalWireKB": 1046.4,
+     "selectedWidths": {
+      "1200w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 371.1,
+     "totalWireKB": 1118.2,
+     "selectedWidths": {
+      "1200w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1369.3,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1390,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 452,
+     "totalWireKB": 1296,
+     "selectedWidths": {
+      "1200w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1466.2,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1466.2,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 63.4,
+     "totalWireKB": 804.6,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 100.9,
+     "totalWireKB": 898.2,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 100.9,
+     "totalWireKB": 898.2,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 62.6,
+     "totalWireKB": 900.1,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 270.1,
+     "totalWireKB": 1190.6,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 270.1,
+     "totalWireKB": 1190.6,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 159.8,
+     "totalWireKB": 956,
+     "selectedWidths": {
+      "1440w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1101.6,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1101.6,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 580.6,
+     "totalWireKB": 1327.8,
+     "selectedWidths": {
+      "1440w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1549.5,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1549.5,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 580.6,
+     "totalWireKB": 1424.6,
+     "selectedWidths": {
+      "1440w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1646.4,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1646.4,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 821.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 923.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 126.4,
+     "totalWireKB": 923.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 919.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1270.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 350.1,
+     "totalWireKB": 1270.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   }
+  ]
+ },
+ "final": {
+  "note": "Final committed build: round 2 plus prefetch={false} on the detail-page prev/next links. Same harness and profiles as round2.",
+  "rows": [
+   {
+    "profile": "desktop-1920@1",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 879.2,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 884.6,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 919.6,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1920@1",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 986.3,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 988.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 988.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1920@1",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 1069.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 1070.6,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 1070.6,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1920@1",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 878.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 879.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 879.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1920@1",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 957.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 959.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 959.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 879.2,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 941.7,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 941.7,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 986.3,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 988.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 988.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 1069.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 1072.4,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 1072.4,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 878.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 879.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 879.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@1",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 957.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 959.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 958.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 923.4,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 985.9,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 946.2,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1127,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1127,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1128.7,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1210.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1210.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1210.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 878.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 879.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 878.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1536@1.25",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 957.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 959.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 959.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 923.4,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 985.9,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 985.9,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1127,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1129.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1129.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1210.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1213.1,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1213.1,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 878.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 879.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 879.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "laptop-1280@1.5",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 957.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 959.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 959.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 968.6,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 1031.2,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 1031.2,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1285.9,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1288.5,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1288.5,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1369.4,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1372,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1372,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 878.2,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 879.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 879.9,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "desktop-1440@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 957.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 959.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 957.8,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 932.6,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 995.2,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 995.2,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1198.4,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1198.4,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1198.4,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1295.3,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1296.1,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1333,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 821.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 858.1,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 858.1,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "tablet-768@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 919.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 959.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 959.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 30.3,
+     "totalWireKB": 826.5,
+     "selectedWidths": {
+      "480w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 905.8,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 47,
+     "totalWireKB": 905.8,
+     "selectedWidths": {
+      "480w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 90.6,
+     "totalWireKB": 837.8,
+     "selectedWidths": {
+      "480w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 898.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 898.8,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 109.6,
+     "totalWireKB": 953.6,
+     "selectedWidths": {
+      "480w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 995.6,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 151.6,
+     "totalWireKB": 995.6,
+     "selectedWidths": {
+      "480w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 16.4,
+     "totalWireKB": 757.6,
+     "selectedWidths": {
+      "480w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 16.4,
+     "totalWireKB": 794.1,
+     "selectedWidths": {
+      "480w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 16.4,
+     "totalWireKB": 794.1,
+     "selectedWidths": {
+      "480w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@1",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 16,
+     "totalWireKB": 853.5,
+     "selectedWidths": {
+      "480w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 16,
+     "totalWireKB": 893.4,
+     "selectedWidths": {
+      "480w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 16,
+     "totalWireKB": 893.4,
+     "selectedWidths": {
+      "480w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 60,
+     "totalWireKB": 856.2,
+     "selectedWidths": {
+      "720w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 950,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 91.2,
+     "totalWireKB": 930.7,
+     "selectedWidths": {
+      "720w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 173.1,
+     "totalWireKB": 920.3,
+     "selectedWidths": {
+      "720w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1039.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1039.5,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 173.1,
+     "totalWireKB": 1017.1,
+     "selectedWidths": {
+      "720w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1136.3,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 292.3,
+     "totalWireKB": 1136.3,
+     "selectedWidths": {
+      "720w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 31.5,
+     "totalWireKB": 772.8,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 31.5,
+     "totalWireKB": 809.2,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 31.5,
+     "totalWireKB": 809.2,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@1.5",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 29.4,
+     "totalWireKB": 867,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 29.4,
+     "totalWireKB": 906.8,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 29.4,
+     "totalWireKB": 906.8,
+     "selectedWidths": {
+      "720w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 87.5,
+     "totalWireKB": 786.9,
+     "selectedWidths": {
+      "960w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 995.2,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 995.2,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 269.1,
+     "totalWireKB": 1016.2,
+     "selectedWidths": {
+      "960w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1198.4,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1198.4,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 269.1,
+     "totalWireKB": 1113.1,
+     "selectedWidths": {
+      "960w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1295.3,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1296.1,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 46.3,
+     "totalWireKB": 787.5,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 46.3,
+     "totalWireKB": 824,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 46.3,
+     "totalWireKB": 824,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-375@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 45.6,
+     "totalWireKB": 883.2,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 45.6,
+     "totalWireKB": 923,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 45.6,
+     "totalWireKB": 923,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 87.5,
+     "totalWireKB": 883.7,
+     "selectedWidths": {
+      "960w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 995.2,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 136.5,
+     "totalWireKB": 995.2,
+     "selectedWidths": {
+      "960w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 269.1,
+     "totalWireKB": 1016.2,
+     "selectedWidths": {
+      "960w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1198.4,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1200.2,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 328.3,
+     "totalWireKB": 1172.3,
+     "selectedWidths": {
+      "960w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1295.3,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 451.3,
+     "totalWireKB": 1295.3,
+     "selectedWidths": {
+      "960w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 46.3,
+     "totalWireKB": 787.5,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 46.3,
+     "totalWireKB": 824,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 46.3,
+     "totalWireKB": 824,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@2",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 45.6,
+     "totalWireKB": 883.2,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 45.6,
+     "totalWireKB": 923,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 45.6,
+     "totalWireKB": 923,
+     "selectedWidths": {
+      "960w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 120.6,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1200w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 187.8,
+     "totalWireKB": 1046.5,
+     "selectedWidths": {
+      "1200w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 187.8,
+     "totalWireKB": 1046.5,
+     "selectedWidths": {
+      "1200w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 452,
+     "totalWireKB": 1199.2,
+     "selectedWidths": {
+      "1200w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1369.3,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1369.3,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 452,
+     "totalWireKB": 1296,
+     "selectedWidths": {
+      "1200w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1466.2,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1466.2,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 63.4,
+     "totalWireKB": 804.6,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 63.4,
+     "totalWireKB": 841.1,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 63.4,
+     "totalWireKB": 841.1,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-412@2.625",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 62.6,
+     "totalWireKB": 900.1,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 62.6,
+     "totalWireKB": 940,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 62.6,
+     "totalWireKB": 940,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 120.6,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1200w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 187.8,
+     "totalWireKB": 1046.5,
+     "selectedWidths": {
+      "1200w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 187.8,
+     "totalWireKB": 1046.5,
+     "selectedWidths": {
+      "1200w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 371.1,
+     "totalWireKB": 1118.2,
+     "selectedWidths": {
+      "1200w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1369.3,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1369.3,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 371.1,
+     "totalWireKB": 1215.1,
+     "selectedWidths": {
+      "1200w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1502.2,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1467,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 63.4,
+     "totalWireKB": 804.6,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 63.4,
+     "totalWireKB": 841.1,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 63.4,
+     "totalWireKB": 841.1,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-360@3",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 62.6,
+     "totalWireKB": 900.1,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 62.6,
+     "totalWireKB": 940,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 62.6,
+     "totalWireKB": 940,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 120.6,
+     "totalWireKB": 916.8,
+     "selectedWidths": {
+      "1200w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 187.8,
+     "totalWireKB": 1046.5,
+     "selectedWidths": {
+      "1200w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 187.8,
+     "totalWireKB": 1046.5,
+     "selectedWidths": {
+      "1200w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 5,
+     "mediaFromCache": 0,
+     "mediaKB": 371.1,
+     "totalWireKB": 1118.2,
+     "selectedWidths": {
+      "1200w": 5
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1370.2,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1390.9,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 452,
+     "totalWireKB": 1296,
+     "selectedWidths": {
+      "1200w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1466.2,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 622.1,
+     "totalWireKB": 1466.2,
+     "selectedWidths": {
+      "1200w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 63.4,
+     "totalWireKB": 804.6,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 63.4,
+     "totalWireKB": 841.1,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 63.4,
+     "totalWireKB": 841.1,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-390@3",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 62.6,
+     "totalWireKB": 900.1,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 62.6,
+     "totalWireKB": 940,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 62.6,
+     "totalWireKB": 940,
+     "selectedWidths": {
+      "1200w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/en/",
+    "coldViewport": {
+     "mediaRequests": 2,
+     "mediaFromCache": 0,
+     "mediaKB": 159.8,
+     "totalWireKB": 956,
+     "selectedWidths": {
+      "1440w": 2
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1101.7,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 3,
+     "mediaFromCache": 0,
+     "mediaKB": 242.9,
+     "totalWireKB": 1101.7,
+     "selectedWidths": {
+      "1440w": 3
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/en/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 580.6,
+     "totalWireKB": 1327.8,
+     "selectedWidths": {
+      "1440w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1549.5,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1549.5,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/ar/showcase/",
+    "coldViewport": {
+     "mediaRequests": 6,
+     "mediaFromCache": 0,
+     "mediaKB": 580.6,
+     "totalWireKB": 1424.6,
+     "selectedWidths": {
+      "1440w": 6
+     },
+     "allDecoded": false
+    },
+    "coldFull": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1646.4,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 9,
+     "mediaFromCache": 0,
+     "mediaKB": 802.4,
+     "totalWireKB": 1646.4,
+     "selectedWidths": {
+      "1440w": 9
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/en/showcase/ilvane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 821.6,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 858.1,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 80.4,
+     "totalWireKB": 858.1,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   },
+   {
+    "profile": "phone-430@3",
+    "path": "/ar/showcase/nerivane/",
+    "coldViewport": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 919.7,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "coldFull": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 959.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    },
+    "warmRevisit": {
+     "mediaRequests": 1,
+     "mediaFromCache": 0,
+     "mediaKB": 82.1,
+     "totalWireKB": 959.5,
+     "selectedWidths": {
+      "1440w": 1
+     },
+     "allDecoded": true
+    }
+   }
+  ]
+ }
+}

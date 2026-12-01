@@ -1,0 +1,374 @@
+{
+  "addendum": "Demo Center media addendum: D04/D06 final approval and responsive thumbnail variants",
+  "date": "2026-12-01",
+  "branch": "worktree-content-integration",
+  "base_head": "33e353aca498c5ac9dd22dded9e22f702a5b2ce4",
+  "extends_manifest": {
+    "path": "/media/chehab/Data/Projects/iyc-demos/iyc-release-preparation-20261201-003620/demo-center-media-handoff/MEDIA_MANIFEST.json",
+    "sha256": "0fa296f8af8a8ed399951525412d253256ea4dc37e87c031cc4d5225811df7fe"
+  },
+  "owner_decisions": [
+    "D04 and D06 existing thumbnails approved as final for internal (owner-review) preview use. Public release remains unauthorized.",
+    "Generation of optimized 960w thumbnail variants from the verified existing assets authorized; additional responsive sizes only if measurements justify them.",
+    "Automatic prefetch disabled on showcase project card links only."
+  ],
+  "public_release": "NOT AUTHORIZED",
+  "d04_d06_final": [
+    {
+      "code": "D04",
+      "project": "NERIVANE",
+      "repository": "iyc-demo-luxury-watch",
+      "approved_commit": "e9395d7f6fc098ca3de97115cfdcf89c9ad4ff19",
+      "fix_head": "00143523dd6b31ae72f139c1d9e5254f64a33c5d",
+      "fix_head_tree": "42573ca9fa264ddd9e31937f88c7a2b9e8e40aaa",
+      "source_path": "screenshots/image-integration/01-desktop-1440-home-en-hero.png",
+      "source_blob": "af3a0ac432313d9bba29810d01133b45469a8b6b",
+      "source_sha256_at_approved_commit": "4eedb652009a875c44726cc3274dd2e7baede9968a33b57448b0d6c9216020e1",
+      "source_sha256_at_fix_head": "4eedb652009a875c44726cc3274dd2e7baede9968a33b57448b0d6c9216020e1",
+      "handoff_original": {
+        "file": "originals/D04-nerivane-thumbnail.png",
+        "sha256": "4eedb652009a875c44726cc3274dd2e7baede9968a33b57448b0d6c9216020e1",
+        "width": 1440,
+        "height": 900
+      },
+      "verification": "git --no-optional-locks cat-file blob <commit>:<path> | sha256sum at both commits equals the handoff original; blob id identical at both commits; fix-head tree equals the tested tree in iyc-final-corrections-20261201-183731/LOCAL_INTEGRATION_PLAN.md",
+      "demo_center_files_unchanged": [
+        {
+          "path": "public/media/showcase/nerivane/thumbnail-1440w.webp",
+          "sha256": "c4af598a61f049f7d5661d42ec33f0e5971280f8f00c64c8db11dd2030c820f6"
+        },
+        {
+          "path": "public/media/showcase/nerivane/thumbnail-720w.webp",
+          "sha256": "e5506bee60371b8134d9ddd00f51ea25aa3b15d8aa3dc366793719288884558f"
+        }
+      ]
+    },
+    {
+      "code": "D06",
+      "project": "AELVORA",
+      "repository": "iyc-demo-hospitality",
+      "approved_commit": "5b25844cf7c19385acf482b447f734140e18c462",
+      "fix_head": "2096e32c3c4eca31804db09e4bba71fd7d0f475a",
+      "fix_head_tree": "de0d6935a5e7114f3d48fa7501761e62bdb8fd54",
+      "source_path": "docs/screenshots/image-integration/01-en-desktop-home-hero-ai-day.png",
+      "source_blob": "2732ca1b98be0060897ecf77791fd5cd83923d13",
+      "source_sha256_at_approved_commit": "90f3d8bc341852ac04df2492d4af53cb4298b79906e8c353d92a2f0cd277623b",
+      "source_sha256_at_fix_head": "90f3d8bc341852ac04df2492d4af53cb4298b79906e8c353d92a2f0cd277623b",
+      "handoff_original": {
+        "file": "originals/D06-aelvora-thumbnail.png",
+        "sha256": "90f3d8bc341852ac04df2492d4af53cb4298b79906e8c353d92a2f0cd277623b",
+        "width": 1440,
+        "height": 900
+      },
+      "verification": "git --no-optional-locks cat-file blob <commit>:<path> | sha256sum at both commits equals the handoff original; blob id identical at both commits; fix-head tree equals the tested tree in iyc-final-corrections-20261201-183731/LOCAL_INTEGRATION_PLAN.md",
+      "demo_center_files_unchanged": [
+        {
+          "path": "public/media/showcase/aelvora/thumbnail-1440w.webp",
+          "sha256": "5e5de1a821b28667c43b59b3497b42f7200cf0c8cd5cbc89d57a37a7419f653b"
+        },
+        {
+          "path": "public/media/showcase/aelvora/thumbnail-720w.webp",
+          "sha256": "a1d87c098eed6dfd9baa69f7052d3d1f21eec5a165d57b811cb85c3b66d0defd"
+        }
+      ]
+    }
+  ],
+  "derivation": {
+    "tool": "Pillow 12.1.1 with libwebp 1.5.0 (system python3; no project dependency added)",
+    "recipe": "verify original SHA-256 against MEDIA_MANIFEST.json; Image.convert('RGB'); D07 only: crop to top 1440x900; resize to (w, w*10/16) with Image.Resampling.LANCZOS; save WEBP quality=82 method=6; no metadata",
+    "parity_check": "The same recipe reproduces all 18 existing handoff derivatives (1440w and 720w, D01-D09) byte-for-byte.",
+    "deterministic": "Two independent runs produced identical bytes for every new file."
+  },
+  "size_evaluation": {
+    "rule": "Add a width only if Chromium selects it on a representative profile AND it cuts that profile's fully scrolled showcase thumbnail bytes by at least 20%.",
+    "candidates_KB_for_9_thumbnails": {
+      "480": 149.3,
+      "720": 290.0,
+      "960": 448.9,
+      "1080": 534.2,
+      "1200": 619.8,
+      "1440": 799.9
+    },
+    "accepted": {
+      "960w": "DPR 2 (1440@2 desktop, 768@2 tablet, 375/390@2 phones): 799.9 -> 448.9 KB (-44%)",
+      "1200w": "DPR 2.625-3 phones (360@3, 390@3, 412@2.625): 799.9 -> 619.8 KB (-22.5%)",
+      "480w": "DPR 1 desktop cards (1440, 1920) and DPR 1 phones: 290.0 -> 149.3 KB (-49%)"
+    },
+    "rejected": {
+      "1080w": "only 360@3 would select it over 1200w: -14%, below the threshold"
+    },
+    "quality": "PSNR at the displayed size against a LANCZOS reference: new widths within 0.8-3.2 dB of the width they replace, all >= 31.9 dB; visual spot check D03 480w@400px, D08 1200w@1170px."
+  },
+  "new_files": [
+    {
+      "code": "D01",
+      "path": "public/media/showcase/ilvane/thumbnail-480w.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 16508,
+      "sha256": "fab6d926dd50dbf7b795f8bb869d2810cd0957e55b237e343ceea49908026c86",
+      "derived_from": "originals/D01-ilvane-thumbnail.png",
+      "derived_from_sha256": "2334ff3910885c0ce79fa13412ab8d04a950238f256f95fb993b552506459bf8"
+    },
+    {
+      "code": "D01",
+      "path": "public/media/showcase/ilvane/thumbnail-960w.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 47128,
+      "sha256": "91628a839ac2a21318a218602ff8e87621bf7a1568742f77fe5b9544f7a8aa89",
+      "derived_from": "originals/D01-ilvane-thumbnail.png",
+      "derived_from_sha256": "2334ff3910885c0ce79fa13412ab8d04a950238f256f95fb993b552506459bf8"
+    },
+    {
+      "code": "D01",
+      "path": "public/media/showcase/ilvane/thumbnail-1200w.webp",
+      "width": 1200,
+      "height": 750,
+      "bytes": 64634,
+      "sha256": "d69fecbc3f6a31eb7a63096a57957ca7f690cb12b593a017db45888c053fa9ab",
+      "derived_from": "originals/D01-ilvane-thumbnail.png",
+      "derived_from_sha256": "2334ff3910885c0ce79fa13412ab8d04a950238f256f95fb993b552506459bf8"
+    },
+    {
+      "code": "D02",
+      "path": "public/media/showcase/ostrel/thumbnail-480w.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 11510,
+      "sha256": "84535e500e6c74a7493532ae045475be9dfc4d2cd0b470651a1caa5986c8f438",
+      "derived_from": "originals/D02-ostrel-thumbnail.jpg",
+      "derived_from_sha256": "a5a42ab7a6ded390e18cef77d87ae45febd310e963b4b5c76fafe02e47f1a3ab"
+    },
+    {
+      "code": "D02",
+      "path": "public/media/showcase/ostrel/thumbnail-960w.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 29002,
+      "sha256": "be580e302c301e45ae5bc70b49b990b7a0fb444f6d2c43eccb2ba89216da3169",
+      "derived_from": "originals/D02-ostrel-thumbnail.jpg",
+      "derived_from_sha256": "a5a42ab7a6ded390e18cef77d87ae45febd310e963b4b5c76fafe02e47f1a3ab"
+    },
+    {
+      "code": "D02",
+      "path": "public/media/showcase/ostrel/thumbnail-1200w.webp",
+      "width": 1200,
+      "height": 750,
+      "bytes": 38206,
+      "sha256": "2d9e1dab125bf5cad01e275f4076fb7ab4b5346c45cc1a757803268289b77f21",
+      "derived_from": "originals/D02-ostrel-thumbnail.jpg",
+      "derived_from_sha256": "a5a42ab7a6ded390e18cef77d87ae45febd310e963b4b5c76fafe02e47f1a3ab"
+    },
+    {
+      "code": "D03",
+      "path": "public/media/showcase/nawra/thumbnail-480w.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 25038,
+      "sha256": "44906b39a7cda035276c38f1022bc286c2a6ea26219efc9a5410d763acb56a1e",
+      "derived_from": "originals/D03-nawra-thumbnail.jpg",
+      "derived_from_sha256": "40a0b7ecff6ee4fcdc4789fdeccd6477720685df38ffdd370caca891a498308d"
+    },
+    {
+      "code": "D03",
+      "path": "public/media/showcase/nawra/thumbnail-960w.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 74018,
+      "sha256": "ff904e4f939a45782e3cd5513b9a26269af8693c46bbfd82fb8dda37cb3e2c25",
+      "derived_from": "originals/D03-nawra-thumbnail.jpg",
+      "derived_from_sha256": "40a0b7ecff6ee4fcdc4789fdeccd6477720685df38ffdd370caca891a498308d"
+    },
+    {
+      "code": "D03",
+      "path": "public/media/showcase/nawra/thumbnail-1200w.webp",
+      "width": 1200,
+      "height": 750,
+      "bytes": 101702,
+      "sha256": "e632d73671fe47b284a59554d1d34393cad78d1e2118f047547b8e9e9ec06be6",
+      "derived_from": "originals/D03-nawra-thumbnail.jpg",
+      "derived_from_sha256": "40a0b7ecff6ee4fcdc4789fdeccd6477720685df38ffdd370caca891a498308d"
+    },
+    {
+      "code": "D04",
+      "path": "public/media/showcase/nerivane/thumbnail-480w.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 16078,
+      "sha256": "795e0b0dcbbfe7f70998125a08ce3576df23ade1c86920ed4d6be2da7fc29ff5",
+      "derived_from": "originals/D04-nerivane-thumbnail.png",
+      "derived_from_sha256": "4eedb652009a875c44726cc3274dd2e7baede9968a33b57448b0d6c9216020e1"
+    },
+    {
+      "code": "D04",
+      "path": "public/media/showcase/nerivane/thumbnail-960w.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 46426,
+      "sha256": "749774e8d1f620a7fd085be6daa2a3df4a6db3a810a8951600770fd32fc32f6e",
+      "derived_from": "originals/D04-nerivane-thumbnail.png",
+      "derived_from_sha256": "4eedb652009a875c44726cc3274dd2e7baede9968a33b57448b0d6c9216020e1"
+    },
+    {
+      "code": "D04",
+      "path": "public/media/showcase/nerivane/thumbnail-1200w.webp",
+      "width": 1200,
+      "height": 750,
+      "bytes": 63818,
+      "sha256": "35f640ce91f94952eccdd00a0c2e26900f24d7cbf4941563e102f93ef1ed1e89",
+      "derived_from": "originals/D04-nerivane-thumbnail.png",
+      "derived_from_sha256": "4eedb652009a875c44726cc3274dd2e7baede9968a33b57448b0d6c9216020e1"
+    },
+    {
+      "code": "D05",
+      "path": "public/media/showcase/sahn/thumbnail-480w.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 22294,
+      "sha256": "f1bb086e2fbcf50bf26ae5ef8547237e3a073c343d3d454a09018c352c7f05a1",
+      "derived_from": "originals/D05-sahn-thumbnail.jpg",
+      "derived_from_sha256": "f3bf48b3469008fe95fe304b6e72e9731ce2e5e1ab124e2c171f2c09ad630bb2"
+    },
+    {
+      "code": "D05",
+      "path": "public/media/showcase/sahn/thumbnail-960w.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 77590,
+      "sha256": "beac8eb94171717735c1023239733f3f44abec3f6c8a58dcdc5f404a11f60690",
+      "derived_from": "originals/D05-sahn-thumbnail.jpg",
+      "derived_from_sha256": "f3bf48b3469008fe95fe304b6e72e9731ce2e5e1ab124e2c171f2c09ad630bb2"
+    },
+    {
+      "code": "D05",
+      "path": "public/media/showcase/sahn/thumbnail-1200w.webp",
+      "width": 1200,
+      "height": 750,
+      "bytes": 110264,
+      "sha256": "f60c402dbc67baba0c5ca898946e2d83ce26bc5f23eb1ef297c8faba6854035f",
+      "derived_from": "originals/D05-sahn-thumbnail.jpg",
+      "derived_from_sha256": "f3bf48b3469008fe95fe304b6e72e9731ce2e5e1ab124e2c171f2c09ad630bb2"
+    },
+    {
+      "code": "D06",
+      "path": "public/media/showcase/aelvora/thumbnail-480w.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 19168,
+      "sha256": "73cf592fc7f2b176ae36cb249dd907638ab6f962074e5d021e76475c958816ee",
+      "derived_from": "originals/D06-aelvora-thumbnail.png",
+      "derived_from_sha256": "90f3d8bc341852ac04df2492d4af53cb4298b79906e8c353d92a2f0cd277623b"
+    },
+    {
+      "code": "D06",
+      "path": "public/media/showcase/aelvora/thumbnail-960w.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 60406,
+      "sha256": "a611de1c0dc9f6b64a9b99ca9cc86b1202f3467c94248c6566cda81b660642f2",
+      "derived_from": "originals/D06-aelvora-thumbnail.png",
+      "derived_from_sha256": "90f3d8bc341852ac04df2492d4af53cb4298b79906e8c353d92a2f0cd277623b"
+    },
+    {
+      "code": "D06",
+      "path": "public/media/showcase/aelvora/thumbnail-1200w.webp",
+      "width": 1200,
+      "height": 750,
+      "bytes": 82648,
+      "sha256": "8bead2569235f385d26fff430ec2ea45354c0def375f297323b6f4c5d368e112",
+      "derived_from": "originals/D06-aelvora-thumbnail.png",
+      "derived_from_sha256": "90f3d8bc341852ac04df2492d4af53cb4298b79906e8c353d92a2f0cd277623b"
+    },
+    {
+      "code": "D07",
+      "path": "public/media/showcase/tessaline/thumbnail-480w.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 14008,
+      "sha256": "56835462853a964aac99bfa4e45ba6c292e36de87ef62214b15ebbc3c66fdc56",
+      "derived_from": "originals/D07-tessaline-thumbnail.jpg",
+      "derived_from_sha256": "3b3f210f885e3bedc362653dc25a8c126020e85dba451cd9a1235373d9c794ac"
+    },
+    {
+      "code": "D07",
+      "path": "public/media/showcase/tessaline/thumbnail-960w.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 41986,
+      "sha256": "9da12742f7fb88a51ceaee9b353eec59e3ab73abf04ec65dfb1e8341dbbd3603",
+      "derived_from": "originals/D07-tessaline-thumbnail.jpg",
+      "derived_from_sha256": "3b3f210f885e3bedc362653dc25a8c126020e85dba451cd9a1235373d9c794ac"
+    },
+    {
+      "code": "D07",
+      "path": "public/media/showcase/tessaline/thumbnail-1200w.webp",
+      "width": 1200,
+      "height": 750,
+      "bytes": 58320,
+      "sha256": "5dbc4bf31853c13e07410da17a9e2b64d864ba7d7558ec45923478472b5d5b04",
+      "derived_from": "originals/D07-tessaline-thumbnail.jpg",
+      "derived_from_sha256": "3b3f210f885e3bedc362653dc25a8c126020e85dba451cd9a1235373d9c794ac"
+    },
+    {
+      "code": "D08",
+      "path": "public/media/showcase/orrery/thumbnail-480w.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 16858,
+      "sha256": "9e87a0db40f020494379c70e517de09487643b81b225daeeb1358579de5a7030",
+      "derived_from": "originals/D08-orrery-thumbnail.png",
+      "derived_from_sha256": "3f33b513eaa8214f08e32c6de6f384e780bc8936d9955c6afd67966107476600"
+    },
+    {
+      "code": "D08",
+      "path": "public/media/showcase/orrery/thumbnail-960w.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 49818,
+      "sha256": "7bc39e90249cef2f0974f4eeff97828f96d3b8b840b300ebe80f61394b833987",
+      "derived_from": "originals/D08-orrery-thumbnail.png",
+      "derived_from_sha256": "3f33b513eaa8214f08e32c6de6f384e780bc8936d9955c6afd67966107476600"
+    },
+    {
+      "code": "D08",
+      "path": "public/media/showcase/orrery/thumbnail-1200w.webp",
+      "width": 1200,
+      "height": 750,
+      "bytes": 68508,
+      "sha256": "583354555616a2710819a3a7f554ad1486ad9469cbf49dec231660d27654a0cb",
+      "derived_from": "originals/D08-orrery-thumbnail.png",
+      "derived_from_sha256": "3f33b513eaa8214f08e32c6de6f384e780bc8936d9955c6afd67966107476600"
+    },
+    {
+      "code": "D09",
+      "path": "public/media/showcase/halation/thumbnail-480w.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 11404,
+      "sha256": "cfa4bc4014e27368b187907e66468480cec7d8dc85281b7d1b2b275e58fa9c75",
+      "derived_from": "originals/D09-halation-thumbnail.png",
+      "derived_from_sha256": "9d49fdafe0519d77a7bfc31c4b16b1ce4f991426d2d238c51ebd7bd4dca0438f"
+    },
+    {
+      "code": "D09",
+      "path": "public/media/showcase/halation/thumbnail-960w.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 33314,
+      "sha256": "9ab91972c152e1a0ad0c309198a22d3e040a7d05dfd2426fa55423b9bb420e62",
+      "derived_from": "originals/D09-halation-thumbnail.png",
+      "derived_from_sha256": "9d49fdafe0519d77a7bfc31c4b16b1ce4f991426d2d238c51ebd7bd4dca0438f"
+    },
+    {
+      "code": "D09",
+      "path": "public/media/showcase/halation/thumbnail-1200w.webp",
+      "width": 1200,
+      "height": 750,
+      "bytes": 46550,
+      "sha256": "771ffb9e261d2f32d30281a27253bf4ad37ebc72bcfa9b2e29874f9945847b5c",
+      "derived_from": "originals/D09-halation-thumbnail.png",
+      "derived_from_sha256": "9d49fdafe0519d77a7bfc31c4b16b1ce4f991426d2d238c51ebd7bd4dca0438f"
+    }
+  ]
+}

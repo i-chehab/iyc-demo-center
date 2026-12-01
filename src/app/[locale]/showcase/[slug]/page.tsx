@@ -161,9 +161,10 @@ export default async function ProjectPage({ params }: { params: Params }) {
         </aside>
       </div>
 
+        {/* Prev/next do not prefetch: each detail route's RSC payload preloads its full-width hero image. */}
         <nav className="pager" aria-label={dict.nav.showcase}>
         {prev ? (
-          <Link href={href(locale, 'showcase', prev.slug)} className="pager__link pager__link--prev" rel="prev">
+          <Link href={href(locale, 'showcase', prev.slug)} className="pager__link pager__link--prev" rel="prev" prefetch={false}>
             <span className="pager__label">{dict.detail.previous}</span>
             <span className="pager__name">
               <bdi>{prev.name[locale]}</bdi>
@@ -176,7 +177,7 @@ export default async function ProjectPage({ params }: { params: Params }) {
           {dict.detail.backToShowcase}
         </Link>
         {next ? (
-          <Link href={href(locale, 'showcase', next.slug)} className="pager__link pager__link--next" rel="next">
+          <Link href={href(locale, 'showcase', next.slug)} className="pager__link pager__link--next" rel="next" prefetch={false}>
             <span className="pager__label">{dict.detail.next}</span>
             <span className="pager__name">
               <bdi>{next.name[locale]}</bdi>

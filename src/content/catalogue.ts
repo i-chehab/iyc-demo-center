@@ -35,7 +35,7 @@ const MEDIA_APPROVAL =
   'Owner instruction 2026-12-01 (Demo Center content integration): show in the owner-review preview. Public release remains gated; see docs/MEDIA_PROVENANCE.json.';
 
 /**
- * A 16:10 thumbnail at /media/showcase/<slug>/thumbnail-{1440w,720w}.webp.
+ * A 16:10 thumbnail at /media/showcase/<slug>/thumbnail-{480w,720w,960w,1200w,1440w}.webp.
  * `provisional`: a pending correction to that demo may supersede the image.
  */
 function thumbnail(slug: string, disclosure: MediaDisclosure, alt: Localized, provisional = false): PreviewMedia {
@@ -43,7 +43,7 @@ function thumbnail(slug: string, disclosure: MediaDisclosure, alt: Localized, pr
     src: `/media/showcase/${slug}/thumbnail-1440w.webp`,
     width: 1440,
     height: 900,
-    variants: [{ src: `/media/showcase/${slug}/thumbnail-720w.webp`, width: 720 }],
+    variants: [480, 720, 960, 1200].map((width) => ({ src: `/media/showcase/${slug}/thumbnail-${width}w.webp`, width })),
     alt,
     disclosure,
     provisional,
@@ -299,7 +299,6 @@ export const CATALOGUE: readonly CatalogueItem[] = [
         en: "NERIVANE concept watch website, home page: a rose-gold watch on a tan leather strap against dark stone, labelled as an AI-generated concept image, with the headline \"Time, drawn as an arc.\"",
         ar: "الصفحة الرئيسية لموقع الساعات المفاهيمي NERIVANE: ساعة بلون الذهب الوردي بسوار جلدي بنّي على حجر داكن، موسومة كصورة مفاهيمية مولّدة بالذكاء الاصطناعي، مع العنوان الإنجليزي \"Time, drawn as an arc.\"",
       },
-      true,
     ),
     launch: LAUNCH_NOT_RELEASED,
   },
@@ -402,7 +401,6 @@ export const CATALOGUE: readonly CatalogueItem[] = [
         en: "Aelvora concept hotel website, home page: a cliffside terrace and infinity pool above the sea, labelled as an AI-generated concept image, with the headline \"Where the terrace ends, the sea begins.\" and a simulated booking bar.",
         ar: "الصفحة الرئيسية لموقع الفندق المفاهيمي Aelvora: شرفة على جرف ومسبح لا متناهٍ فوق البحر، موسومة كصورة مفاهيمية مولّدة بالذكاء الاصطناعي، مع العنوان الإنجليزي \"Where the terrace ends, the sea begins.\" وشريط حجز محاكى.",
       },
-      true,
     ),
     launch: LAUNCH_NOT_RELEASED,
   },

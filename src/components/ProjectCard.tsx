@@ -46,7 +46,8 @@ export function ProjectCard({
         <span className="project-card__sector">{item.sector}</span>
       </p>
       <h3 className="project-card__name entry__name">
-        <Link href={item.href} className="stretched-link">
+        {/* No prefetch: each detail route's RSC payload preloads its full-width hero image. */}
+        <Link href={item.href} className="stretched-link" prefetch={false}>
           <bdi>{item.name}</bdi>
         </Link>
       </h3>
