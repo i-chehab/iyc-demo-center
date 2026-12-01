@@ -2,7 +2,7 @@
  * Structural validation for the catalogue. Pure and dependency-free so it can
  * run in `node --test` and in the pre-build script (scripts/validate-catalogue.ts).
  */
-import type { CatalogueItem } from '../content/types.ts';
+import { MEDIA_DISCLOSURES, type CatalogueItem } from '../content/types.ts';
 import { resolveLaunch } from './launch.ts';
 
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -12,6 +12,7 @@ const MEDIA_RE = /^\/media\/showcase\/([a-z0-9-]+)\/[a-z0-9][a-z0-9._-]*\.(?:web
 
 const CATEGORIES = new Set(['premium-websites', 'interactive-experiences', 'business-systems']);
 const STATUSES = new Set(['demo-edition', 'in-preparation']);
+const DISCLOSURES = new Set<string>(MEDIA_DISCLOSURES);
 
 export interface ValidationOptions {
   readonly approvedHosts: readonly string[];
@@ -67,6 +68,14 @@ export function validateCatalogue(items: readonly CatalogueItem[], options: Vali
       if (!p.alt.en.trim() || !p.alt.ar.trim()) errors.push(`${at}: preview.alt.en and preview.alt.ar are required when src is set`);
       if (!(p.width > 0 && p.height > 0)) errors.push(`${at}: preview width/height must be positive`);
       if (options.fileExists && !options.fileExists(p.src)) errors.push(`${at}: preview file not found at public${p.src}`);
+      for (const v of p.variants ?? []) {
+        const vm = MEDIA_RE.exec(v.src);
+        if (!vm || vm[1] !== item.slug) errors.push(`${at}: preview variant ${v.src} must be under /media/showcase/${item.slug}/`);
+        if (!(v.width > 0 && v.width < p.width)) errors.push(`${at}: preview variant ${v.src} must be narrower than the main image`);
+        if (options.fileExists && !options.fileExists(v.src)) errors.push(`${at}: preview file not found at public${v.src}`);
+      }
+      if (!p.disclosure || !DISCLOSURES.has(p.disclosure)) errors.push(`${at}: preview.disclosure is required when src is set`);
+      if (p.approved && !p.approvalReference?.trim()) errors.push(`${at}: preview.approvalReference is required when approved`);
     } else if (p.approved) {
       errors.push(`${at}: preview.approved is true but preview.src is null`);
     }

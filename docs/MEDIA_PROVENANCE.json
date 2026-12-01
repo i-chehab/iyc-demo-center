@@ -1,0 +1,777 @@
+{
+  "generated": "2026-12-01",
+  "task": "Demo Center catalogue and media integration (local, isolated branch)",
+  "base_commit": "c0027d833ac8d7c882d92710fd20bb761d697af3",
+  "handoff": {
+    "path": "/media/chehab/Data/Projects/iyc-demos/iyc-release-preparation-20261201-003620/demo-center-media-handoff",
+    "manifest": "MEDIA_MANIFEST.json",
+    "manifest_sha256": "0fa296f8af8a8ed399951525412d253256ea4dc37e87c031cc4d5225811df7fe",
+    "verification": {
+      "files_listed": 54,
+      "files_on_disk": 54,
+      "unlisted_files": 0,
+      "sha256_bytes_dimensions": "all 54 match the manifest",
+      "source_blobs": "17 of 17 committed sources match at commit:path; 1 fresh capture (D06 detail) has no committed source and was not imported"
+    }
+  },
+  "policy": [
+    "Every imported file is a screenshot of a self-initiated concept demo; none is client work and none is an AI-generated asset in its own right.",
+    "D01, D03, D04, D05, D06 screenshots contain an AI-generated editorial image that the demo site labels; the Demo Center caption says so and that it is not an exact product model.",
+    "No image was generated, edited, cropped or re-encoded in this task.",
+    "P01-P03 keep the placeholder; no media exists for them.",
+    "Launch gates stay closed: no URLs, no approved hosts, indexing off."
+  ],
+  "imported": [
+    {
+      "code": "D01",
+      "project": "ILVANE",
+      "slug": "ilvane",
+      "role": "catalogue thumbnail (card and detail page)",
+      "media_kind": "website_screenshot",
+      "depicts_ai_generated_imagery": true,
+      "disclosure": "ai-editorial",
+      "provisional": false,
+      "provisional_reason": null,
+      "source": {
+        "repository": "i-chehab/iyc-demo-luxury-commerce",
+        "commit": "f5f51196d6066f67f51b6a231c7905f8b102b929",
+        "path": "screenshots/v3/visual-closure/desktop-en-1440x900-hero.png",
+        "verification": "blob at commit:path read directly from the local repository object store (read-only) and compared by SHA-256 to the handoff original: MATCH"
+      },
+      "original": {
+        "file": "originals/D01-ilvane-thumbnail.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 1044798,
+        "sha256": "2334ff3910885c0ce79fa13412ab8d04a950238f256f95fb993b552506459bf8",
+        "note": "Not imported into this repository; kept in the handoff."
+      },
+      "files": [
+        {
+          "path": "public/media/showcase/ilvane/thumbnail-1440w.webp",
+          "public_url_path": "/media/showcase/ilvane/thumbnail-1440w.webp",
+          "bytes": 82022,
+          "sha256": "dbe5939a4c495dd5c607c740acba31019807189a034904f3368682e86381ac48",
+          "width": 1440,
+          "height": 900,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D01-ilvane-thumbnail-1440w.webp",
+          "handoff_sha256": "dbe5939a4c495dd5c607c740acba31019807189a034904f3368682e86381ac48",
+          "byte_identical_to_handoff": true
+        },
+        {
+          "path": "public/media/showcase/ilvane/thumbnail-720w.webp",
+          "public_url_path": "/media/showcase/ilvane/thumbnail-720w.webp",
+          "bytes": 32040,
+          "sha256": "4631ce237e6eb4fa677fa22e07b89a2833749a7ae0c7470c51caf6c2cf3788bf",
+          "width": 720,
+          "height": 450,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D01-ilvane-thumbnail-720w.webp",
+          "handoff_sha256": "4631ce237e6eb4fa677fa22e07b89a2833749a7ae0c7470c51caf6c2cf3788bf",
+          "byte_identical_to_handoff": true
+        }
+      ],
+      "optimisation": "None. Handoff WebP derivatives (quality 82, downscale only) imported byte-identical; derived hash = handoff hash.",
+      "alt": {
+        "source": "catalogue.ts (preview.alt)",
+        "note": "Alt text adapted from the handoff: adds that the bottles are an AI-generated editorial image."
+      },
+      "handoff_limitations": [
+        "Depicts an AI-generated editorial concept image inside the website (labelled on the page as AI-generated). This file itself is a website screenshot, not an AI asset.",
+        "Bottles in the AI image are an interpretation, not the exact ILVANE vessel (identity mismatch disclosed in docs/IMAGE_INTEGRATION_REPORT.md 11.1).",
+        "Final visual-closure state; captured before a prefetch-only change that alters no pixels (per repo docs)."
+      ],
+      "approval": {
+        "demo_center_display": "Owner instruction 2026-12-01 (content-integration task); owner-review preview only",
+        "public_publication": "NOT APPROVED (handoff status: ready_for_owner_review, catalogue_publication NOT_APPROVED)",
+        "open_items": [
+          "Native Arabic review of alt text",
+          "Rights/terms of depicted AI imagery (D01, D03-D06)"
+        ]
+      },
+      "live_url": null
+    },
+    {
+      "code": "D02",
+      "project": "OSTREL",
+      "slug": "ostrel",
+      "role": "catalogue thumbnail (card and detail page)",
+      "media_kind": "website_screenshot",
+      "depicts_ai_generated_imagery": false,
+      "disclosure": "concept-screenshot",
+      "provisional": false,
+      "provisional_reason": null,
+      "source": {
+        "repository": "i-chehab/iyc-demo-automotive",
+        "commit": "a397aea757fbed1c20d6605390dd641f84dce37e",
+        "path": "screenshots/site/image-integration/closure-01-en-home-cover-model-render-desktop.jpg",
+        "verification": "blob at commit:path read directly from the local repository object store (read-only) and compared by SHA-256 to the handoff original: MATCH"
+      },
+      "original": {
+        "file": "originals/D02-ostrel-thumbnail.jpg",
+        "width": 2880,
+        "height": 1800,
+        "bytes": 223595,
+        "sha256": "a5a42ab7a6ded390e18cef77d87ae45febd310e963b4b5c76fafe02e47f1a3ab",
+        "note": "Not imported into this repository; kept in the handoff."
+      },
+      "files": [
+        {
+          "path": "public/media/showcase/ostrel/thumbnail-1440w.webp",
+          "public_url_path": "/media/showcase/ostrel/thumbnail-1440w.webp",
+          "bytes": 46900,
+          "sha256": "68f2aa68f9d469820a7a4f2777bf6526c8e6e20127a5b9cb996df5e9957347a3",
+          "width": 1440,
+          "height": 900,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D02-ostrel-thumbnail-1440w.webp",
+          "handoff_sha256": "68f2aa68f9d469820a7a4f2777bf6526c8e6e20127a5b9cb996df5e9957347a3",
+          "byte_identical_to_handoff": true
+        },
+        {
+          "path": "public/media/showcase/ostrel/thumbnail-720w.webp",
+          "public_url_path": "/media/showcase/ostrel/thumbnail-720w.webp",
+          "bytes": 20052,
+          "sha256": "93c486380e9d84d38a8a718876977b6687d8e7ed4132ee8fe92416111ad6a3f4",
+          "width": 720,
+          "height": 450,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D02-ostrel-thumbnail-720w.webp",
+          "handoff_sha256": "93c486380e9d84d38a8a718876977b6687d8e7ed4132ee8fe92416111ad6a3f4",
+          "byte_identical_to_handoff": true
+        }
+      ],
+      "optimisation": "None. Handoff WebP derivatives (quality 82, downscale only) imported byte-identical; derived hash = handoff hash.",
+      "alt": {
+        "source": "catalogue.ts (preview.alt)",
+        "note": "Verbatim from MEDIA_MANIFEST.json."
+      },
+      "handoff_limitations": [
+        "Model render of the ARC-01 digital study model (not AI). Final closure state: AI campaign images are in a separate captioned section, not on the cover.",
+        "Original is 2x (2880x1800); 1440w derivative is a downscale."
+      ],
+      "approval": {
+        "demo_center_display": "Owner instruction 2026-12-01 (content-integration task); owner-review preview only",
+        "public_publication": "NOT APPROVED (handoff status: ready_for_owner_review, catalogue_publication NOT_APPROVED)",
+        "open_items": [
+          "Native Arabic review of alt text",
+          "Trademark clearance of concept names"
+        ]
+      },
+      "live_url": null
+    },
+    {
+      "code": "D03",
+      "project": "NAWRA",
+      "slug": "nawra",
+      "role": "catalogue thumbnail (card and detail page)",
+      "media_kind": "website_screenshot",
+      "depicts_ai_generated_imagery": true,
+      "disclosure": "ai-editorial",
+      "provisional": false,
+      "provisional_reason": null,
+      "source": {
+        "repository": "i-chehab/iyc-demo-architecture",
+        "commit": "d6b639f00d87a664833aac303182f0b595e08ffc",
+        "path": "screenshots/final/image-integration/desktop-en-home-hero.jpg",
+        "verification": "blob at commit:path read directly from the local repository object store (read-only) and compared by SHA-256 to the handoff original: MATCH"
+      },
+      "original": {
+        "file": "originals/D03-nawra-thumbnail.jpg",
+        "width": 1440,
+        "height": 900,
+        "bytes": 260577,
+        "sha256": "40a0b7ecff6ee4fcdc4789fdeccd6477720685df38ffdd370caca891a498308d",
+        "note": "Not imported into this repository; kept in the handoff."
+      },
+      "files": [
+        {
+          "path": "public/media/showcase/nawra/thumbnail-1440w.webp",
+          "public_url_path": "/media/showcase/nawra/thumbnail-1440w.webp",
+          "bytes": 130594,
+          "sha256": "63ecfdabb728a4f806cd0f8a32cb721e338b3f1dfd8389e65c95df73904ceaac",
+          "width": 1440,
+          "height": 900,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D03-nawra-thumbnail-1440w.webp",
+          "handoff_sha256": "63ecfdabb728a4f806cd0f8a32cb721e338b3f1dfd8389e65c95df73904ceaac",
+          "byte_identical_to_handoff": true
+        },
+        {
+          "path": "public/media/showcase/nawra/thumbnail-720w.webp",
+          "public_url_path": "/media/showcase/nawra/thumbnail-720w.webp",
+          "bytes": 47524,
+          "sha256": "d6779fa2224abf887aba4e37d9c299fa0f3653a708105b5d1507873ac7150587",
+          "width": 720,
+          "height": 450,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D03-nawra-thumbnail-720w.webp",
+          "handoff_sha256": "d6779fa2224abf887aba4e37d9c299fa0f3653a708105b5d1507873ac7150587",
+          "byte_identical_to_handoff": true
+        }
+      ],
+      "optimisation": "None. Handoff WebP derivatives (quality 82, downscale only) imported byte-identical; derived hash = handoff hash.",
+      "alt": {
+        "source": "catalogue.ts (preview.alt)",
+        "note": "Verbatim from MEDIA_MANIFEST.json."
+      },
+      "handoff_limitations": [
+        "Depicts an AI-generated editorial concept image inside the website (labelled on the page as AI-generated). This file itself is a website screenshot, not an AI asset.",
+        "AI image is an impression, not a model-exact view (disclosed)."
+      ],
+      "approval": {
+        "demo_center_display": "Owner instruction 2026-12-01 (content-integration task); owner-review preview only",
+        "public_publication": "NOT APPROVED (handoff status: ready_for_owner_review, catalogue_publication NOT_APPROVED)",
+        "open_items": [
+          "Native Arabic review of alt text",
+          "Rights/terms of depicted AI imagery (D01, D03-D06)"
+        ]
+      },
+      "live_url": null
+    },
+    {
+      "code": "D04",
+      "project": "NERIVANE",
+      "slug": "nerivane",
+      "role": "catalogue thumbnail (card and detail page)",
+      "media_kind": "website_screenshot",
+      "depicts_ai_generated_imagery": true,
+      "disclosure": "ai-editorial",
+      "provisional": true,
+      "provisional_reason": "Final corrections workstream (2026-12-01) is fixing the D04 901-1000 px home-hero text overlap; the home hero shown in this thumbnail may change.",
+      "source": {
+        "repository": "i-chehab/iyc-demo-luxury-watch",
+        "commit": "e9395d7f6fc098ca3de97115cfdcf89c9ad4ff19",
+        "path": "screenshots/image-integration/01-desktop-1440-home-en-hero.png",
+        "verification": "blob at commit:path read directly from the local repository object store (read-only) and compared by SHA-256 to the handoff original: MATCH"
+      },
+      "original": {
+        "file": "originals/D04-nerivane-thumbnail.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 305656,
+        "sha256": "4eedb652009a875c44726cc3274dd2e7baede9968a33b57448b0d6c9216020e1",
+        "note": "Not imported into this repository; kept in the handoff."
+      },
+      "files": [
+        {
+          "path": "public/media/showcase/nerivane/thumbnail-1440w.webp",
+          "public_url_path": "/media/showcase/nerivane/thumbnail-1440w.webp",
+          "bytes": 83816,
+          "sha256": "c4af598a61f049f7d5661d42ec33f0e5971280f8f00c64c8db11dd2030c820f6",
+          "width": 1440,
+          "height": 900,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D04-nerivane-thumbnail-1440w.webp",
+          "handoff_sha256": "c4af598a61f049f7d5661d42ec33f0e5971280f8f00c64c8db11dd2030c820f6",
+          "byte_identical_to_handoff": true
+        },
+        {
+          "path": "public/media/showcase/nerivane/thumbnail-720w.webp",
+          "public_url_path": "/media/showcase/nerivane/thumbnail-720w.webp",
+          "bytes": 29846,
+          "sha256": "e5506bee60371b8134d9ddd00f51ea25aa3b15d8aa3dc366793719288884558f",
+          "width": 720,
+          "height": 450,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D04-nerivane-thumbnail-720w.webp",
+          "handoff_sha256": "e5506bee60371b8134d9ddd00f51ea25aa3b15d8aa3dc366793719288884558f",
+          "byte_identical_to_handoff": true
+        }
+      ],
+      "optimisation": "None. Handoff WebP derivatives (quality 82, downscale only) imported byte-identical; derived hash = handoff hash.",
+      "alt": {
+        "source": "catalogue.ts (preview.alt)",
+        "note": "Verbatim from MEDIA_MANIFEST.json."
+      },
+      "handoff_limitations": [
+        "Depicts an AI-generated editorial concept image inside the website (labelled on the page as AI-generated). This file itself is a website screenshot, not an AI asset.",
+        "Lugs, hands and arc mark in the AI image differ from the 3D model (disclosed)."
+      ],
+      "approval": {
+        "demo_center_display": "Owner instruction 2026-12-01 (content-integration task); owner-review preview only",
+        "public_publication": "NOT APPROVED (handoff status: ready_for_owner_review, catalogue_publication NOT_APPROVED)",
+        "open_items": [
+          "Native Arabic review of alt text",
+          "Rights/terms of depicted AI imagery (D01, D03-D06)"
+        ]
+      },
+      "live_url": null
+    },
+    {
+      "code": "D05",
+      "project": "SAHN",
+      "slug": "sahn",
+      "role": "catalogue thumbnail (card and detail page)",
+      "media_kind": "website_screenshot",
+      "depicts_ai_generated_imagery": true,
+      "disclosure": "ai-editorial",
+      "provisional": false,
+      "provisional_reason": null,
+      "source": {
+        "repository": "i-chehab/iyc-demo-furniture",
+        "commit": "0677af926f8cda83577179f6906a853e49d3466d",
+        "path": "docs/screenshots/image-integration/01-desktop-en-home-hero.jpg",
+        "verification": "blob at commit:path read directly from the local repository object store (read-only) and compared by SHA-256 to the handoff original: MATCH"
+      },
+      "original": {
+        "file": "originals/D05-sahn-thumbnail.jpg",
+        "width": 2880,
+        "height": 1800,
+        "bytes": 549178,
+        "sha256": "f3bf48b3469008fe95fe304b6e72e9731ce2e5e1ab124e2c171f2c09ad630bb2",
+        "note": "Not imported into this repository; kept in the handoff."
+      },
+      "files": [
+        {
+          "path": "public/media/showcase/sahn/thumbnail-1440w.webp",
+          "public_url_path": "/media/showcase/sahn/thumbnail-1440w.webp",
+          "bytes": 143230,
+          "sha256": "f2541a0ddea236ad76eca5684a73be299658fedfae4e2303e799f681819027dd",
+          "width": 1440,
+          "height": 900,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D05-sahn-thumbnail-1440w.webp",
+          "handoff_sha256": "f2541a0ddea236ad76eca5684a73be299658fedfae4e2303e799f681819027dd",
+          "byte_identical_to_handoff": true
+        },
+        {
+          "path": "public/media/showcase/sahn/thumbnail-720w.webp",
+          "public_url_path": "/media/showcase/sahn/thumbnail-720w.webp",
+          "bytes": 46482,
+          "sha256": "80063142b3d972a1b8f4b85247a4595487ec656656edb5eb6caf8c9d8f92efc3",
+          "width": 720,
+          "height": 450,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D05-sahn-thumbnail-720w.webp",
+          "handoff_sha256": "80063142b3d972a1b8f4b85247a4595487ec656656edb5eb6caf8c9d8f92efc3",
+          "byte_identical_to_handoff": true
+        }
+      ],
+      "optimisation": "None. Handoff WebP derivatives (quality 82, downscale only) imported byte-identical; derived hash = handoff hash.",
+      "alt": {
+        "source": "catalogue.ts (preview.alt)",
+        "note": "Verbatim from MEDIA_MANIFEST.json."
+      },
+      "handoff_limitations": [
+        "Depicts an AI-generated editorial concept image inside the website (labelled on the page as AI-generated). This file itself is a website screenshot, not an AI asset.",
+        "Original is 2x (2880x1800)."
+      ],
+      "approval": {
+        "demo_center_display": "Owner instruction 2026-12-01 (content-integration task); owner-review preview only",
+        "public_publication": "NOT APPROVED (handoff status: ready_for_owner_review, catalogue_publication NOT_APPROVED)",
+        "open_items": [
+          "Native Arabic review of alt text",
+          "Rights/terms of depicted AI imagery (D01, D03-D06)"
+        ]
+      },
+      "live_url": null
+    },
+    {
+      "code": "D06",
+      "project": "AELVORA",
+      "slug": "aelvora",
+      "role": "catalogue thumbnail (card and detail page)",
+      "media_kind": "website_screenshot",
+      "depicts_ai_generated_imagery": true,
+      "disclosure": "ai-editorial",
+      "provisional": true,
+      "provisional_reason": "Final corrections workstream (2026-12-01) is fixing D06 visual defects (375 px hero layout shift, /explore/ header contrast); D06 media may be superseded.",
+      "source": {
+        "repository": "i-chehab/iyc-demo-hospitality",
+        "commit": "5b25844cf7c19385acf482b447f734140e18c462",
+        "path": "docs/screenshots/image-integration/01-en-desktop-home-hero-ai-day.png",
+        "verification": "blob at commit:path read directly from the local repository object store (read-only) and compared by SHA-256 to the handoff original: MATCH"
+      },
+      "original": {
+        "file": "originals/D06-aelvora-thumbnail.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 1233939,
+        "sha256": "90f3d8bc341852ac04df2492d4af53cb4298b79906e8c353d92a2f0cd277623b",
+        "note": "Not imported into this repository; kept in the handoff."
+      },
+      "files": [
+        {
+          "path": "public/media/showcase/aelvora/thumbnail-1440w.webp",
+          "public_url_path": "/media/showcase/aelvora/thumbnail-1440w.webp",
+          "bytes": 106300,
+          "sha256": "5e5de1a821b28667c43b59b3497b42f7200cf0c8cd5cbc89d57a37a7419f653b",
+          "width": 1440,
+          "height": 900,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D06-aelvora-thumbnail-1440w.webp",
+          "handoff_sha256": "5e5de1a821b28667c43b59b3497b42f7200cf0c8cd5cbc89d57a37a7419f653b",
+          "byte_identical_to_handoff": true
+        },
+        {
+          "path": "public/media/showcase/aelvora/thumbnail-720w.webp",
+          "public_url_path": "/media/showcase/aelvora/thumbnail-720w.webp",
+          "bytes": 38846,
+          "sha256": "a1d87c098eed6dfd9baa69f7052d3d1f21eec5a165d57b811cb85c3b66d0defd",
+          "width": 720,
+          "height": 450,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D06-aelvora-thumbnail-720w.webp",
+          "handoff_sha256": "a1d87c098eed6dfd9baa69f7052d3d1f21eec5a165d57b811cb85c3b66d0defd",
+          "byte_identical_to_handoff": true
+        }
+      ],
+      "optimisation": "None. Handoff WebP derivatives (quality 82, downscale only) imported byte-identical; derived hash = handoff hash.",
+      "alt": {
+        "source": "catalogue.ts (preview.alt)",
+        "note": "Verbatim from MEDIA_MANIFEST.json."
+      },
+      "handoff_limitations": [
+        "Depicts an AI-generated editorial concept image inside the website (labelled on the page as AI-generated). This file itself is a website screenshot, not an AI asset."
+      ],
+      "approval": {
+        "demo_center_display": "Owner instruction 2026-12-01 (content-integration task); owner-review preview only",
+        "public_publication": "NOT APPROVED (handoff status: ready_for_owner_review, catalogue_publication NOT_APPROVED)",
+        "open_items": [
+          "Native Arabic review of alt text",
+          "Rights/terms of depicted AI imagery (D01, D03-D06)"
+        ]
+      },
+      "live_url": null
+    },
+    {
+      "code": "D07",
+      "project": "TESSALINE",
+      "slug": "tessaline",
+      "role": "catalogue thumbnail (card and detail page)",
+      "media_kind": "website_screenshot",
+      "depicts_ai_generated_imagery": false,
+      "disclosure": "simulated-telemetry",
+      "provisional": false,
+      "provisional_reason": null,
+      "source": {
+        "repository": "i-chehab/iyc-demo-digital-twin",
+        "commit": "ecf371227134e828e8bf65cdc3faa6c352e15ad5",
+        "path": "docs/screenshots/commercial-v2/01-desktop-en-home.jpg",
+        "verification": "blob at commit:path read directly from the local repository object store (read-only) and compared by SHA-256 to the handoff original: MATCH"
+      },
+      "original": {
+        "file": "originals/D07-tessaline-thumbnail.jpg",
+        "width": 1440,
+        "height": 5086,
+        "bytes": 779809,
+        "sha256": "3b3f210f885e3bedc362653dc25a8c126020e85dba451cd9a1235373d9c794ac",
+        "note": "Not imported into this repository; kept in the handoff."
+      },
+      "files": [
+        {
+          "path": "public/media/showcase/tessaline/thumbnail-1440w.webp",
+          "public_url_path": "/media/showcase/tessaline/thumbnail-1440w.webp",
+          "bytes": 81032,
+          "sha256": "d83a1192969a477662695d72dc3e2ac42f9b46967de47d51999d0a0ed116704f",
+          "width": 1440,
+          "height": 900,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D07-tessaline-thumbnail-1440w.webp",
+          "handoff_sha256": "d83a1192969a477662695d72dc3e2ac42f9b46967de47d51999d0a0ed116704f",
+          "byte_identical_to_handoff": true
+        },
+        {
+          "path": "public/media/showcase/tessaline/thumbnail-720w.webp",
+          "public_url_path": "/media/showcase/tessaline/thumbnail-720w.webp",
+          "bytes": 28840,
+          "sha256": "00f0b91dead31ae194898778562675ff3ddbb0121c6ffeef3337448519e01a97",
+          "width": 720,
+          "height": 450,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D07-tessaline-thumbnail-720w.webp",
+          "handoff_sha256": "00f0b91dead31ae194898778562675ff3ddbb0121c6ffeef3337448519e01a97",
+          "byte_identical_to_handoff": true
+        }
+      ],
+      "optimisation": "None. Handoff WebP derivatives (quality 82, downscale only) imported byte-identical; derived hash = handoff hash.",
+      "alt": {
+        "source": "catalogue.ts (preview.alt)",
+        "note": "Verbatim from MEDIA_MANIFEST.json."
+      },
+      "handoff_limitations": [
+        "Original is a full-page capture (1440x5086); WebP derivatives are the top 1440x900 viewport region (no other crop or scaling)."
+      ],
+      "approval": {
+        "demo_center_display": "Owner instruction 2026-12-01 (content-integration task); owner-review preview only",
+        "public_publication": "NOT APPROVED (handoff status: ready_for_owner_review, catalogue_publication NOT_APPROVED)",
+        "open_items": [
+          "Native Arabic review of alt text",
+          "Trademark clearance of concept names"
+        ]
+      },
+      "live_url": null
+    },
+    {
+      "code": "D08",
+      "project": "ORRERY",
+      "slug": "orrery",
+      "role": "catalogue thumbnail (card and detail page)",
+      "media_kind": "website_screenshot",
+      "depicts_ai_generated_imagery": false,
+      "disclosure": "local-retrieval",
+      "provisional": false,
+      "provisional_reason": null,
+      "source": {
+        "repository": "i-chehab/iyc-demo-ai-experience",
+        "commit": "3204029758ca5bbd0b5457c8db3e5bcd4409601d",
+        "path": "docs/screenshots/commercial-v2/01-en-desktop-home-hero.png",
+        "verification": "blob at commit:path read directly from the local repository object store (read-only) and compared by SHA-256 to the handoff original: MATCH"
+      },
+      "original": {
+        "file": "originals/D08-orrery-thumbnail.png",
+        "width": 2880,
+        "height": 1800,
+        "bytes": 485275,
+        "sha256": "3f33b513eaa8214f08e32c6de6f384e780bc8936d9955c6afd67966107476600",
+        "note": "Not imported into this repository; kept in the handoff."
+      },
+      "files": [
+        {
+          "path": "public/media/showcase/orrery/thumbnail-1440w.webp",
+          "public_url_path": "/media/showcase/orrery/thumbnail-1440w.webp",
+          "bytes": 84874,
+          "sha256": "3ec918626b407bebdd7f1da702a74cfb75c579b480d1f4ac5c9c395a5564ed1c",
+          "width": 1440,
+          "height": 900,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D08-orrery-thumbnail-1440w.webp",
+          "handoff_sha256": "3ec918626b407bebdd7f1da702a74cfb75c579b480d1f4ac5c9c395a5564ed1c",
+          "byte_identical_to_handoff": true
+        },
+        {
+          "path": "public/media/showcase/orrery/thumbnail-720w.webp",
+          "public_url_path": "/media/showcase/orrery/thumbnail-720w.webp",
+          "bytes": 31724,
+          "sha256": "751dc5fcc8f292171cd14ffd4cfefce9723f169f351b80f026177ed0f52f803d",
+          "width": 720,
+          "height": 450,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D08-orrery-thumbnail-720w.webp",
+          "handoff_sha256": "751dc5fcc8f292171cd14ffd4cfefce9723f169f351b80f026177ed0f52f803d",
+          "byte_identical_to_handoff": true
+        }
+      ],
+      "optimisation": "None. Handoff WebP derivatives (quality 82, downscale only) imported byte-identical; derived hash = handoff hash.",
+      "alt": {
+        "source": "catalogue.ts (preview.alt)",
+        "note": "Verbatim from MEDIA_MANIFEST.json."
+      },
+      "handoff_limitations": [
+        "Original is 2x (2880x1800)."
+      ],
+      "approval": {
+        "demo_center_display": "Owner instruction 2026-12-01 (content-integration task); owner-review preview only",
+        "public_publication": "NOT APPROVED (handoff status: ready_for_owner_review, catalogue_publication NOT_APPROVED)",
+        "open_items": [
+          "Native Arabic review of alt text",
+          "Trademark clearance of concept names"
+        ]
+      },
+      "live_url": null
+    },
+    {
+      "code": "D09",
+      "project": "HALATION",
+      "slug": "halation",
+      "role": "catalogue thumbnail (card and detail page)",
+      "media_kind": "website_screenshot",
+      "depicts_ai_generated_imagery": false,
+      "disclosure": "original-art",
+      "provisional": false,
+      "provisional_reason": null,
+      "source": {
+        "repository": "i-chehab/iyc-demo-experimental",
+        "commit": "e822c6073104753e1a29c83c671c3bfc1739512d",
+        "path": "docs/screenshots/commercial-v2/01-desktop-en-home.png",
+        "verification": "blob at commit:path read directly from the local repository object store (read-only) and compared by SHA-256 to the handoff original: MATCH"
+      },
+      "original": {
+        "file": "originals/D09-halation-thumbnail.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 203461,
+        "sha256": "9d49fdafe0519d77a7bfc31c4b16b1ce4f991426d2d238c51ebd7bd4dca0438f",
+        "note": "Not imported into this repository; kept in the handoff."
+      },
+      "files": [
+        {
+          "path": "public/media/showcase/halation/thumbnail-1440w.webp",
+          "public_url_path": "/media/showcase/halation/thumbnail-1440w.webp",
+          "bytes": 60380,
+          "sha256": "19aae3d08b0bfbafda76876a7fe8f7b13434b894ee7a7c1653c11cda40bdc43e",
+          "width": 1440,
+          "height": 900,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D09-halation-thumbnail-1440w.webp",
+          "handoff_sha256": "19aae3d08b0bfbafda76876a7fe8f7b13434b894ee7a7c1653c11cda40bdc43e",
+          "byte_identical_to_handoff": true
+        },
+        {
+          "path": "public/media/showcase/halation/thumbnail-720w.webp",
+          "public_url_path": "/media/showcase/halation/thumbnail-720w.webp",
+          "bytes": 21594,
+          "sha256": "e5c264d8a48082e8b9f83bb1066e34df005ff7d64e3d87cd7a79afa050bfa99d",
+          "width": 720,
+          "height": 450,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D09-halation-thumbnail-720w.webp",
+          "handoff_sha256": "e5c264d8a48082e8b9f83bb1066e34df005ff7d64e3d87cd7a79afa050bfa99d",
+          "byte_identical_to_handoff": true
+        }
+      ],
+      "optimisation": "None. Handoff WebP derivatives (quality 82, downscale only) imported byte-identical; derived hash = handoff hash.",
+      "alt": {
+        "source": "catalogue.ts (preview.alt)",
+        "note": "Verbatim from MEDIA_MANIFEST.json."
+      },
+      "handoff_limitations": [],
+      "approval": {
+        "demo_center_display": "Owner instruction 2026-12-01 (content-integration task); owner-review preview only",
+        "public_publication": "NOT APPROVED (handoff status: ready_for_owner_review, catalogue_publication NOT_APPROVED)",
+        "open_items": [
+          "Native Arabic review of alt text",
+          "Trademark clearance of concept names"
+        ]
+      },
+      "live_url": null
+    }
+  ],
+  "not_imported": [
+    {
+      "code": "D01",
+      "role": "detail",
+      "handoff_original": "originals/D01-ilvane-detail.png",
+      "original_sha256": "83f47aedeedf6483f080e34dcac53cb64ee5026eb071174eeeb6b739835b0de3",
+      "source": {
+        "type": "committed_website_screenshot",
+        "repository": "i-chehab/iyc-demo-luxury-commerce",
+        "commit": "f5f51196d6066f67f51b6a231c7905f8b102b929",
+        "path": "screenshots/v3/visual-closure/desktop-en-studio-3d-untouched.png"
+      },
+      "reason": "Detail images are outside this integration (thumbnails only). Detail pages show the thumbnail."
+    },
+    {
+      "code": "D02",
+      "role": "detail",
+      "handoff_original": "originals/D02-ostrel-detail.jpg",
+      "original_sha256": "95c4dc2f1eb7fe1607940e976d447367984f37dff02b36dde19f73a9c1104d87",
+      "source": {
+        "type": "committed_website_screenshot",
+        "repository": "i-chehab/iyc-demo-automotive",
+        "commit": "a397aea757fbed1c20d6605390dd641f84dce37e",
+        "path": "screenshots/site/image-integration/closure-05-en-configurator-3d-untouched-desktop.jpg"
+      },
+      "reason": "Detail images are outside this integration (thumbnails only). Detail pages show the thumbnail."
+    },
+    {
+      "code": "D03",
+      "role": "detail",
+      "handoff_original": "originals/D03-nawra-detail.jpg",
+      "original_sha256": "f2f72c348a5e426659008a6b3efc73238544efa8186f16fe11b553597676eaee",
+      "source": {
+        "type": "committed_website_screenshot",
+        "repository": "i-chehab/iyc-demo-architecture",
+        "commit": "d6b639f00d87a664833aac303182f0b595e08ffc",
+        "path": "screenshots/final/image-integration/desktop-en-villa-rawda-3d-explorer-untouched.jpg"
+      },
+      "reason": "Detail images are outside this integration (thumbnails only). Detail pages show the thumbnail."
+    },
+    {
+      "code": "D04",
+      "role": "detail",
+      "handoff_original": "originals/D04-nerivane-detail.png",
+      "original_sha256": "9fa6a315e16996498e5b26a550242fcabc0e17ebd2e60ab7861ec6729276da09",
+      "source": {
+        "type": "committed_website_screenshot",
+        "repository": "i-chehab/iyc-demo-luxury-watch",
+        "commit": "e9395d7f6fc098ca3de97115cfdcf89c9ad4ff19",
+        "path": "screenshots/image-integration/13-desktop-configurator-untouched-en.png"
+      },
+      "reason": "Detail images are outside this integration (thumbnails only). Detail pages show the thumbnail."
+    },
+    {
+      "code": "D05",
+      "role": "detail",
+      "handoff_original": "originals/D05-sahn-detail.jpg",
+      "original_sha256": "c8619caa5ca0655af700ba24968805b16ede924cfc568ff040840f67bd1bdff9",
+      "source": {
+        "type": "committed_website_screenshot",
+        "repository": "i-chehab/iyc-demo-furniture",
+        "commit": "0677af926f8cda83577179f6906a853e49d3466d",
+        "path": "docs/screenshots/image-integration/15-desktop-en-planner-unchanged.jpg"
+      },
+      "reason": "Detail images are outside this integration (thumbnails only). Detail pages show the thumbnail."
+    },
+    {
+      "code": "D06",
+      "role": "detail",
+      "handoff_original": "originals/D06-aelvora-detail.png",
+      "original_sha256": "9c024256a051f066d3ba4d098f45d911577d739c8a5aa230f8a669e0c3c319aa",
+      "source": {
+        "type": "fresh_website_screenshot_this_task",
+        "repository": "i-chehab/iyc-demo-hospitality",
+        "commit": "5b25844cf7c19385acf482b447f734140e18c462",
+        "route": "/en/stay/?in=2027-05-12&out=2027-05-15&a=2&c=0&step=2",
+        "browser": "Google Chrome 158.0.8127.88 (headless, Playwright)",
+        "viewport": "1440x900@1x",
+        "captured": "2026-12-01"
+      },
+      "reason": "Detail images are outside this integration (thumbnails only). Detail pages show the thumbnail."
+    },
+    {
+      "code": "D07",
+      "role": "detail",
+      "handoff_original": "originals/D07-tessaline-detail.jpg",
+      "original_sha256": "09cad1d75db0d9710dfa264efa11bed723fe7d1f7d69d036159189b8ba32fa92",
+      "source": {
+        "type": "committed_website_screenshot",
+        "repository": "i-chehab/iyc-demo-digital-twin",
+        "commit": "ecf371227134e828e8bf65cdc3faa6c352e15ad5",
+        "path": "docs/screenshots/commercial-v2/09-desktop-en-demo-alarm.jpg"
+      },
+      "reason": "Detail images are outside this integration (thumbnails only). Detail pages show the thumbnail."
+    },
+    {
+      "code": "D08",
+      "role": "detail",
+      "handoff_original": "originals/D08-orrery-detail.png",
+      "original_sha256": "ca582139d7086daeabb9adcef105eca24b2bde1ddc7914a2c1bec04e4776e849",
+      "source": {
+        "type": "committed_website_screenshot",
+        "repository": "i-chehab/iyc-demo-ai-experience",
+        "commit": "3204029758ca5bbd0b5457c8db3e5bcd4409601d",
+        "path": "docs/screenshots/commercial-v2/09-en-desktop-demo-answer-sources.png"
+      },
+      "reason": "Detail images are outside this integration (thumbnails only). Detail pages show the thumbnail."
+    },
+    {
+      "code": "D09",
+      "role": "detail",
+      "handoff_original": "originals/D09-halation-detail.png",
+      "original_sha256": "60a187438811bb4ae159e57c7d53ab57852521a3c6751220eb5ff5823f1aaeff",
+      "source": {
+        "type": "committed_website_screenshot",
+        "repository": "i-chehab/iyc-demo-experimental",
+        "commit": "e822c6073104753e1a29c83c671c3bfc1739512d",
+        "path": "docs/screenshots/commercial-v2/13-desktop-en-exhibition-hero.png"
+      },
+      "reason": "Detail images are outside this integration (thumbnails only). Detail pages show the thumbnail."
+    }
+  ],
+  "refresh_instructions": {
+    "applies_to": [
+      "D04",
+      "D06"
+    ],
+    "steps": [
+      "Wait for the final-corrections workstream to publish a new handoff (manifest with source commit, path, SHA-256 and EN/AR alt). Do not take files from its worktrees directly.",
+      "Verify the new manifest: SHA-256, bytes and dimensions of every file, and the source blob at commit:path.",
+      "Copy the new 1440w and 720w WebP over public/media/showcase/<slug>/thumbnail-{1440w,720w}.webp (keep 16:10, 1440x900 and 720x450).",
+      "Update alt text in src/content/catalogue.ts if the picture changed; drop the `true` (provisional) argument only when the owner confirms the corrected image is final.",
+      "Update the matching `imported[].files` entries here (bytes, sha256, handoff file/hash) and `source`; tests/unit/media.test.ts fails until public files and this record agree. Then run: npm run validate:catalogue && npm run test:unit && npm run build && npm run test:e2e."
+    ]
+  }
+}

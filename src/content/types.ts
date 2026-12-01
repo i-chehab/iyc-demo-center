@@ -21,6 +21,25 @@ export type StatusId = (typeof STATUS_IDS)[number];
 
 export type ItemCode = `${'D' | 'P'}${string}`;
 
+/**
+ * What a preview image shows, so the page can say so next to it. Every image
+ * is a screenshot of a self-initiated concept demo, never client delivery.
+ * - `concept-screenshot`: product renders / interface only.
+ * - `ai-editorial`: the screenshot contains an AI-generated editorial image
+ *   (labelled on the demo site); not an exact product model.
+ * - `simulated-telemetry`: synthetic telemetry, no real equipment.
+ * - `local-retrieval`: in-browser retrieval simulation, no live model.
+ * - `original-art`: original procedural digital art made for the concept.
+ */
+export const MEDIA_DISCLOSURES = [
+  'concept-screenshot',
+  'ai-editorial',
+  'simulated-telemetry',
+  'local-retrieval',
+  'original-art',
+] as const;
+export type MediaDisclosure = (typeof MEDIA_DISCLOSURES)[number];
+
 export interface PreviewMedia {
   /**
    * Public path of an owner-approved image inside /public, e.g.
@@ -31,10 +50,22 @@ export interface PreviewMedia {
   /** Intrinsic pixel size of the image file (used to prevent layout shift). */
   readonly width: number;
   readonly height: number;
+  /** Smaller encodes of the same image (same folder and aspect), offered via srcset. */
+  readonly variants?: readonly { readonly src: string; readonly width: number }[];
   /** Required for both locales whenever `src` is set. */
   readonly alt: Localized;
-  /** Owner approval for showing this image publicly. Default false. */
+  /** Required whenever `src` is set; drives the visible caption. */
+  readonly disclosure?: MediaDisclosure;
+  /** Asset may be superseded by a pending correction; see docs/MEDIA_PROVENANCE.json. */
+  readonly provisional?: boolean;
+  /**
+   * Owner approval for showing this image in the Demo Center. Default false.
+   * It does not release the hub: indexing, hosting access control and launch
+   * gates are separate (docs/RELEASE_GATE_CHECKLIST.md).
+   */
   readonly approved: boolean;
+  /** Pointer to the owner approval record. Required when `approved` is true. */
+  readonly approvalReference?: string;
 }
 
 export interface CatalogueItem {

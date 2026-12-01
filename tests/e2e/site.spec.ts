@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { CATALOGUE } from '../../src/content/catalogue.ts';
-import { allRoutes, horizontalOverflow, LOCALES, trackExternalRequests } from './helpers.ts';
+import { allRoutes, horizontalOverflow, loadAllImages, LOCALES, trackExternalRequests } from './helpers.ts';
 
 const OFFICIAL = 'https://iyc.global/';
 
@@ -35,7 +35,8 @@ test.describe('routes, metadata and assets', () => {
         }).length,
       );
       expect(badLinks).toBe(0);
-      // Images, if any, decoded.
+      // Images, if any, decoded (lazy thumbnails are scrolled into view first).
+      await loadAllImages(page);
       const brokenImages = await page.$$eval('img', (imgs) => imgs.filter((i) => !i.complete || i.naturalWidth === 0).length);
       expect(brokenImages).toBe(0);
 
@@ -209,7 +210,13 @@ test.describe('launch gate (production defaults)', () => {
       await expect(panel).toHaveAttribute('data-launch', 'unavailable');
       await expect(panel.locator('a, button')).toHaveCount(0);
       await expect(panel).toContainText(item.status === 'in-preparation' ? 'Demo in preparation' : 'Live demo not yet released');
-      await expect(page.locator('[data-preview="unavailable"]').first()).toContainText('Preview unavailable');
+      // Only the owner-instructed D01–D09 thumbnails render; P items keep the placeholder.
+      if (item.preview.src && item.preview.approved) {
+        await expect(page.locator('.project__media [data-preview="image"] img')).toHaveAttribute('src', item.preview.src);
+        await expect(page.locator('.project__media [data-preview="unavailable"]')).toHaveCount(0);
+      } else {
+        await expect(page.locator('.project__media [data-preview="unavailable"]')).toContainText('Preview unavailable');
+      }
     });
   }
 });

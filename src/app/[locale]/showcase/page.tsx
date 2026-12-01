@@ -25,7 +25,8 @@ export default async function ShowcasePage({ params }: { params: Promise<{ local
     summary: item.summary[locale],
     category: item.category,
     status: item.status,
-    preview: item.preview,
+    // The approval note is an internal record; keep it out of the client payload.
+    preview: { ...item.preview, approvalReference: undefined },
     searchText: [
       item.code,
       item.name.en,

@@ -20,12 +20,21 @@ test('catalogue contains the authoritative 12 items in order', () => {
   assert.ok(CATALOGUE.filter((i) => i.code.startsWith('D')).every((i) => i.status === 'demo-edition'));
 });
 
-test('release defaults: no launch URLs, no approvals, no images, no indexing', () => {
+/** Owner-instructed thumbnails (2026-12-01). Any other item showing an image is a regression. */
+const APPROVED_MEDIA = ['D01', 'D02', 'D03', 'D04', 'D05', 'D06', 'D07', 'D08', 'D09'];
+
+test('release defaults: no launch URLs, no launch approvals, images only for named items, no indexing', () => {
   for (const item of CATALOGUE) {
     assert.equal(item.launch.url, null, `${item.code} launch.url`);
     assert.equal(item.launch.publicLaunchApproved, false, `${item.code} approval`);
-    assert.equal(item.preview.src, null, `${item.code} preview.src`);
-    assert.equal(item.preview.approved, false, `${item.code} preview.approved`);
+    if (APPROVED_MEDIA.includes(item.code)) {
+      assert.match(item.preview.src ?? '', new RegExp(`^/media/showcase/${item.slug}/`), `${item.code} preview.src`);
+      assert.equal(item.preview.approved, true, `${item.code} preview.approved`);
+      assert.ok(item.preview.approvalReference?.trim(), `${item.code} preview.approvalReference`);
+    } else {
+      assert.equal(item.preview.src, null, `${item.code} preview.src`);
+      assert.equal(item.preview.approved, false, `${item.code} preview.approved`);
+    }
   }
   assert.equal(APPROVED_LAUNCH_HOSTS.length, 0);
   assert.equal(INDEXING_APPROVED, false);
@@ -57,6 +66,32 @@ test('validator requires bilingual alt text and slug-scoped path when an image i
   assert.ok(errs.some((e) => e.includes('folder must be the item slug')));
   assert.ok(errs.some((e) => e.includes('alt')));
   assert.ok(errs.some((e) => e.includes('file not found')));
+});
+
+test('validator rejects stray variants, a missing disclosure and approval without a reference', () => {
+  const errs = validateCatalogue(
+    [
+      fixture({
+        preview: {
+          src: '/media/showcase/ilvane/a.webp',
+          width: 1440,
+          height: 900,
+          variants: [
+            { src: '/media/showcase/other/a-720w.webp', width: 720 },
+            { src: '/media/showcase/ilvane/a-big.webp', width: 2000 },
+          ],
+          alt: { en: 'x', ar: 'س' },
+          approved: true,
+        },
+      }),
+    ],
+    { approvedHosts: [], fileExists: (p) => p === '/media/showcase/ilvane/a.webp' },
+  );
+  assert.ok(errs.some((e) => e.includes('must be under /media/showcase/ilvane/')));
+  assert.ok(errs.some((e) => e.includes('narrower than the main image')));
+  assert.ok(errs.some((e) => e.includes('file not found at public/media/showcase/ilvane/a-big.webp')));
+  assert.ok(errs.some((e) => e.includes('disclosure is required')));
+  assert.ok(errs.some((e) => e.includes('approvalReference is required')));
 });
 
 test('validator rejects an approved launch with an unapproved host (synthetic fixture)', () => {

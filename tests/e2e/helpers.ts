@@ -33,3 +33,17 @@ export async function trackExternalRequests(page: Page, origin: string): Promise
 export async function horizontalOverflow(page: Page): Promise<number> {
   return page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 }
+
+/**
+ * Brings every lazily loaded image into view and waits until each has loaded
+ * and decoded (or failed), so "all images decoded" checks cover the whole page.
+ */
+export async function loadAllImages(page: Page): Promise<void> {
+  await page.evaluate(async () => {
+    for (const img of Array.from(document.images)) {
+      img.scrollIntoView({ block: 'center' });
+      await img.decode().catch(() => undefined);
+    }
+    window.scrollTo(0, 0);
+  });
+}

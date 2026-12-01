@@ -8,6 +8,8 @@ src/content/catalogue.ts
 
 Pages, filters, detail routes, home features and service cross-links are all generated from it. You add an approved image or a launch link by editing **one item's `preview` or `launch` block**, plus the site-wide host allowlist for launches. You never edit page code for this.
 
+Current state: D01–D09 show thumbnails (screenshots of the concept demos; `docs/MEDIA_PROVENANCE.json`), D04 and D06 marked provisional; P01–P03 keep the placeholder. No launch URL is set anywhere.
+
 Nothing here makes a demo public by default. Every item starts with:
 
 ```ts
@@ -56,15 +58,28 @@ launch:  LAUNCH_NOT_RELEASED,    // url: null, publicLaunchApproved: false
        en: 'ILVANE collection page showing three fragrance bottles on a stone plinth',
        ar: 'صفحة مجموعة ILVANE تعرض ثلاث قوارير عطر على قاعدة حجرية',
      },
-     approved: true,                              // owner approval for public display
+     approved: true,                              // owner approval for display
    },
    ```
+
+   The D01–D09 thumbnails use the `thumbnail(slug, disclosure, alt, provisional?)` helper in `catalogue.ts`, which fills these fields:
+
+   | Field | Meaning |
+   |---|---|
+   | `variants` | Smaller encodes of the same image, same folder (`[{ src, width }]`), offered via `srcset`. Must be narrower than `src`. |
+   | `disclosure` | Required with `src`. `concept-screenshot`, `ai-editorial`, `simulated-telemetry`, `local-retrieval` or `original-art`; drives the visible caption (short on cards and phones, with a note on wider detail pages). Use `ai-editorial` whenever the screenshot contains AI-generated imagery. |
+   | `provisional` | The image may be superseded by a pending correction. Rendered as `data-provisional`, not shown to visitors. |
+   | `approvalReference` | Required with `approved: true`. Pointer to the owner's instruction. Kept out of the client payload. |
+
+   Record every imported file in `docs/MEDIA_PROVENANCE.json` (source commit/path, original and file SHA-256, dimensions). `tests/unit/media.test.ts` fails if a file in `public/media/` has no record or its hash differs.
 4. Run `npm run build`. The pre-build validator (`scripts/validate-catalogue.ts`) **fails the build** if any of these is true:
    - `src` doesn't match `/media/showcase/<slug>/<file>.(webp|avif|jpg|jpeg|png)`
    - the folder isn't this item's slug
    - the file doesn't exist under `public/`
    - `alt.en` or `alt.ar` is empty
    - `approved: true` is set but `src` is `null`
+   - a variant is outside the slug folder, missing, or not narrower than `src`
+   - `disclosure` is missing, or `approvalReference` is missing on an approved image
 
 An image only appears when `src` is set **and** `approved: true`. With `approved: false` the placeholder stays, so you can stage a file before approval.
 
@@ -125,7 +140,7 @@ npm run test:e2e
 
 Two tests are expected to fail once you approve real images or URLs, because they assert the current release defaults:
 
-- `tests/unit/catalogue.test.ts` → *"release defaults: no launch URLs, no approvals, no images, no indexing"*
+- `tests/unit/catalogue.test.ts` → *"release defaults: no launch URLs, no launch approvals, images only for named items, no indexing"* (names D01–D09 in `APPROVED_MEDIA`)
 - `tests/e2e/site.spec.ts` → *"launch gate (production defaults)"*
 
 They exist so that an approval can't happen by accident. When the owner approves an item, update those tests in the same change to name the approved items explicitly. Don't delete or loosen them.

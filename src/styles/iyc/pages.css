@@ -315,6 +315,17 @@ main {
   border-color: var(--iyc-border-strong);
   aspect-ratio: 16 / 9;
 }
+/* Real screenshots keep their 16:10 frame; only placeholders use the shallower one. */
+.media--wide.media--image {
+  aspect-ratio: 16 / 10;
+}
+/* On phones the long note would cover the screenshot; the short title stays and
+   the full statement is repeated in the page's limitations list. */
+@media (max-width: 639px) {
+  .media--image .media__caption-note {
+    display: none;
+  }
+}
 .media__img,
 .preview-art {
   inline-size: 100%;

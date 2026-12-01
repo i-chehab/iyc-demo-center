@@ -41,8 +41,21 @@ Ownership: these are IYC's own brand assets used on an IYC-owned property. The h
 | Home hero illustration, category glyphs, iso grid (`src/components/HeroOrnament.tsx`, `Iso.tsx`) | Original inline SVG. The projection maths and face-lighting convention are adapted from the IYC website's own `IsoKit` (handoff `references/snippets/site-chrome/IsoKit.tsx`, IYC-authored). | Part of this repository / IYC-authored |
 | Arrow, lock, menu and status icons | Original inline SVG / CSS (1.5px stroke, `currentColor`, per the IYC icon convention) | Part of this repository |
 
+## Showcase thumbnails (D01–D09)
+
+18 WebP files under `public/media/showcase/<slug>/thumbnail-{1440w,720w}.webp`, one pair per concept demo. Each is a **screenshot of IYC's own concept demo website**, imported byte-identical from the release-preparation media handoff (2026-12-01). No image was generated, edited or re-encoded here. Per-file source commit and path, original and derived SHA-256, dimensions and status: `docs/MEDIA_PROVENANCE.json`.
+
+| Items | What the screenshot contains | Open rights item |
+|---|---|---|
+| D01, D03, D04, D05, D06 | An AI-generated editorial image, labelled on the demo site (owner-supplied; generator and terms owner-reported, unreviewed). Captioned in the Demo Center as AI imagery, not an exact product model. | Confirm AI generator terms and provenance before public release. |
+| D02 | CGI render of the ARC-01 study model (not AI). | Trademark clearance of concept names. |
+| D07, D08 | Interface with simulated telemetry / local retrieval simulation. | D07 fictional-vendor framing review. |
+| D09 | Original procedural digital art (code-generated; no third-party artwork). | None beyond names. |
+
+D04 and D06 are **provisional**: pending visual corrections to those demos may supersede them (refresh steps in `docs/MEDIA_PROVENANCE.json`). Arabic alt text needs native review. Display in the Demo Center was owner-instructed on 2026-12-01; public publication is not approved.
+
 ## Not included
 
-- No photographs, screenshots, stock images, icon libraries or AI-generated images.
-- No assets scraped or copied from any IYC demo or other website.
-- Approved demo screenshots will be added later under `public/media/showcase/<slug>/` (see `docs/CATALOGUE.md`). Record each one's source and approval in this file when it's added.
+- No photographs, stock images or icon libraries. No standalone AI-generated image files (the AI imagery above appears only inside website screenshots).
+- No assets scraped or copied from any third-party website.
+- P01–P03 have no media; they keep the placeholder artwork.

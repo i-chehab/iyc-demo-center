@@ -6,6 +6,7 @@ import type { CatalogueItem, CategoryId, Locale, StatusId } from '@/content/type
 import { CATEGORY_IDS, STATUS_IDS } from '@/content/types';
 import { MAX_QUERY_LENGTH, matchesQuery } from '@/lib/search';
 import { ProjectCard } from './ProjectCard';
+import type { MediaLabels } from './PreviewMedia';
 
 export interface ExplorerItem {
   code: CatalogueItem['code'];
@@ -36,7 +37,7 @@ export interface ExplorerLabels {
   filtersHint: string;
   categories: Record<CategoryId, { label: string; short: string; blurb: string }>;
   statuses: Record<StatusId, string>;
-  media: { unavailable: string; pending: string };
+  media: MediaLabels;
 }
 
 interface FilterState {

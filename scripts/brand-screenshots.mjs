@@ -44,6 +44,17 @@ const pages = [
   ['about', 'about/'],
 ];
 const fullPages = new Set(['home', 'showcase', 'detail']);
+/** Extra detail pages (viewport only): provisional media, simulations, original art, a planned item. */
+const extraDetails = ['nerivane', 'aelvora', 'tessaline', 'orrery', 'halation', 'store-pos'];
+/** Lazy thumbnails must be loaded before a capture, or full-page shots show empty frames. */
+const loadImages = (page) =>
+  page.evaluate(async () => {
+    for (const img of Array.from(document.images)) {
+      img.scrollIntoView({ block: 'center' });
+      await img.decode().catch(() => undefined);
+    }
+    window.scrollTo(0, 0);
+  });
 
 try {
   await waitForServer();
@@ -56,10 +67,23 @@ try {
         const id = `${name}-${locale}-${device}`;
         await page.goto(`${BASE}/${locale}/${path}`, { waitUntil: 'networkidle' });
         await page.evaluate(() => document.fonts.ready);
+        await loadImages(page);
         await page.screenshot({ path: `${OUT}/${id}.png` });
         if (fullPages.has(name)) {
-          await page.screenshot({ path: `${OUT}/${id}-full.jpg`, fullPage: true, type: 'jpeg', quality: 72 });
+          // Grow the viewport to the page instead of `fullPage`, so async-decoded images are painted.
+          const height = await page.evaluate(() => document.documentElement.scrollHeight);
+          await page.setViewportSize({ width: opts.viewport.width, height });
+          await loadImages(page);
+          await page.waitForTimeout(400);
+          await page.screenshot({ path: `${OUT}/${id}-full.jpg`, type: 'jpeg', quality: 72 });
+          await page.setViewportSize(opts.viewport);
         }
+      }
+      for (const slug of extraDetails) {
+        await page.goto(`${BASE}/${locale}/showcase/${slug}/`, { waitUntil: 'networkidle' });
+        await page.evaluate(() => document.fonts.ready);
+        await loadImages(page);
+        await page.screenshot({ path: `${OUT}/detail-${slug}-${locale}-${device}.png` });
       }
     }
     if (device === 'mobile') {

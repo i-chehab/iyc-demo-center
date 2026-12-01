@@ -2,7 +2,7 @@
  * Interface copy for both locales. Catalogue entries live in catalogue.ts.
  * Keep claims factual: no clients, metrics, awards or availability promises.
  */
-import type { CategoryId, Locale, StatusId } from './types.ts';
+import type { CategoryId, Locale, MediaDisclosure, StatusId } from './types.ts';
 
 export interface ServiceCopy {
   readonly title: string;
@@ -112,6 +112,7 @@ export interface Dictionary {
   readonly media: {
     readonly unavailable: string;
     readonly pending: string;
+    readonly disclosures: Record<MediaDisclosure, { readonly title: string; readonly note: string }>;
   };
   readonly services: {
     readonly metaTitle: string;
@@ -274,6 +275,28 @@ const en: Dictionary = {
   media: {
     unavailable: 'Preview unavailable',
     pending: 'Approved screenshots will be added later.',
+    disclosures: {
+      'concept-screenshot': {
+        title: 'Concept demo · screenshot',
+        note: 'Screenshot of a self-initiated IYC concept demo, not client work. Products shown are illustrative renders.',
+      },
+      'ai-editorial': {
+        title: 'Concept demo · AI imagery',
+        note: 'Screenshot of a self-initiated IYC concept demo. Its hero image is AI-generated editorial imagery, labelled on the site; it is not an exact product model.',
+      },
+      'simulated-telemetry': {
+        title: 'Concept demo · simulated telemetry',
+        note: 'Screenshot of a self-initiated IYC concept demo. The facility is fictional and all telemetry is simulated; nothing connects to real equipment.',
+      },
+      'local-retrieval': {
+        title: 'Concept demo · local retrieval simulation',
+        note: 'Screenshot of a self-initiated IYC concept demo. Answers come from in-browser retrieval over fictional documents; no live AI model is used.',
+      },
+      'original-art': {
+        title: 'Concept demo · original digital art',
+        note: 'Screenshot of a self-initiated IYC concept demo. The works are original procedural digital art made for the concept; nothing is for sale.',
+      },
+    },
   },
   services: {
     metaTitle: 'Services',
@@ -465,6 +488,28 @@ const ar: Dictionary = {
   media: {
     unavailable: 'المعاينة غير متاحة',
     pending: 'ستُضاف الصور المعتمدة لاحقًا.',
+    disclosures: {
+      'concept-screenshot': {
+        title: 'عرض مفاهيمي · لقطة شاشة',
+        note: 'لقطة شاشة من عرض مفاهيمي أعدّته IYC بمبادرة منها، وليس عملًا لعميل. المنتجات المعروضة تصاميم حاسوبية توضيحية.',
+      },
+      'ai-editorial': {
+        title: 'عرض مفاهيمي · صور بالذكاء الاصطناعي',
+        note: 'لقطة شاشة من عرض مفاهيمي أعدّته IYC بمبادرة منها. الصورة الرئيسية فيها صورة تحريرية مولَّدة بالذكاء الاصطناعي وموسومة على الموقع، وليست نموذجًا مطابقًا للمنتج.',
+      },
+      'simulated-telemetry': {
+        title: 'عرض مفاهيمي · بيانات قياس محاكاة',
+        note: 'لقطة شاشة من عرض مفاهيمي أعدّته IYC بمبادرة منها. المنشأة خيالية وجميع بيانات القياس محاكاة، ولا اتصال بأي معدات حقيقية.',
+      },
+      'local-retrieval': {
+        title: 'عرض مفاهيمي · محاكاة استرجاع محلي',
+        note: 'لقطة شاشة من عرض مفاهيمي أعدّته IYC بمبادرة منها. تأتي الإجابات من استرجاع داخل المتصفح على مستندات خيالية، ولا يُستخدم أي نموذج ذكاء اصطناعي مباشر.',
+      },
+      'original-art': {
+        title: 'عرض مفاهيمي · فن رقمي أصلي',
+        note: 'لقطة شاشة من عرض مفاهيمي أعدّته IYC بمبادرة منها. الأعمال فن رقمي إجرائي أصلي أُنجز لهذا المفهوم، ولا شيء معروض للبيع.',
+      },
+    },
   },
   services: {
     metaTitle: 'الخدمات',

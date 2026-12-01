@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import type { CatalogueItem, Locale } from '@/content/types';
 import { Arrow } from './Arrow';
-import { PreviewMedia } from './PreviewMedia';
+import { PreviewMedia, type MediaLabels } from './PreviewMedia';
 import { StatusBadge } from './StatusBadge';
 
 export interface ProjectCardItem {
@@ -33,7 +33,7 @@ export function ProjectCard({
   locale: Locale;
   statusLabel: string;
   viewDetails: string;
-  media: { unavailable: string; pending: string };
+  media: MediaLabels;
   className?: string;
 }) {
   return (
