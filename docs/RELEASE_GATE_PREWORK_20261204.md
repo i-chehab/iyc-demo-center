@@ -104,7 +104,7 @@ Web search and .com/.ae DNS/whois only. USPTO via mirrors; EUIPO/TMview, WIPO, U
 
 Counsel priority: ORRERY, HALATION, AELVORA; then confirm who registered ilvane.com, nerivane.com and tessaline.com. ORRERY alternatives with no exact web match (registry check still needed; all .com taken by third parties): QUIRELL, VELTRACE, SENNARY.
 
-Owner decision 2026-12-04: D08 renamed **QUIRELL** in the Demo Center (copy, slug `/showcase/quirell/`). The Orrery thumbnail was withdrawn and D08 shows the placeholder. Open: registry check on QUIRELL (nearest web hits: Quire, Quirence; quirell.com is held by a third party), and the rename plus a new screenshot in `i-chehab/iyc-demo-ai-experience`.
+Owner decision 2026-12-04: D08 renamed **QUIRELL** in the Demo Center (copy, slug `/showcase/quirell/`). The D08 site (`i-chehab/iyc-demo-ai-experience`, `main` at `5a2de9d`) is renamed Quirell in English and Arabic (the Arabic brand «مدار» is replaced by the Latin name), and the thumbnail is recaptured from it. Open: registry check on QUIRELL (nearest web hits: Quire, Quirence; quirell.com is held by a third party).
 
 ## 4. D07 framing
 

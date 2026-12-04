@@ -8,13 +8,13 @@ State on branch `worktree-content-integration` with the content closure committe
 - [x] No launch URL on any item (`url: null`, `publicLaunchApproved: false` on all 12), `APPROVED_LAUNCH_HOSTS` empty, every detail page shows a non-clickable status.
 - [x] No canonical/hreflang (no `SITE_URL`), no external requests, only off-site link is `https://iyc.global/`.
 - [x] P01–P03 cannot be approved for launch (`in-preparation`).
-- [x] P01–P03 and D08 keep the placeholder; only D01–D07 and D09 show images (named in tests).
+- [x] P01–P03 keep the placeholder; only D01–D09 show images (named in tests).
 
 ## Open: owner decisions before any public release
 
 Each item is a separate decision. Clearing one says nothing about the others.
 
-- [ ] **Owner public-release approval.** Nothing on this branch is approved for public release. That covers the hub, the catalogue copy and the D01–D07 and D09 thumbnails. Showing the thumbnails in the owner-review preview is all that was authorized, and preview approval is not publication approval.
+- [ ] **Owner public-release approval.** Nothing on this branch is approved for public release. That covers the hub, the catalogue copy and the D01–D09 thumbnails. Showing the thumbnails in the owner-review preview is all that was authorized, and preview approval is not publication approval.
 - [ ] **Access control on the host.** `noindex` is not access control. Decided 2026-12-04: Cloudflare Access in front of Cloudflare Pages. Not configured yet. It must cover `demos.iyc.global`, the project's `*.pages.dev` production hostname and every preview deployment **before the first deploy**.
 - [ ] **Hosting, domain and `NEXT_PUBLIC_SITE_URL`.** Decided 2026-12-04: Cloudflare Pages, `https://demos.iyc.global` (the `iyc.global` zone is already on Cloudflare). `NEXT_PUBLIC_SITE_URL` goes in as a Pages build variable (`.env.example`). `public/_headers` sends `X-Robots-Tag: noindex, nofollow`. Pages project, custom domain and DNS record not created yet.
 - [ ] **AI imagery rights: D01, D03, D04, D05, D06.** The thumbnails show AI-generated editorial images. Generator terms and provenance are owner-reported and unreviewed. First-pass review 2026-12-04: all five recorded as ChatGPT image generation, verdict conditional on the evidence listed in `docs/RELEASE_GATE_PREWORK_20261204.md` §1. D02's own site also carries AI images; add D02 here before any D02 launch URL.
@@ -24,7 +24,7 @@ Each item is a separate decision. Clearing one says nothing about the others.
   - The model and place names in the copy and alt text: ARC-01, Arc 39, Villa Rawda.
   - Norvale Components / Plant N4 (fictional plant operator, visible in the D07 thumbnail).
   - Preliminary web knockout 2026-12-04 (not clearance): ORRERY high risk, so D08 was renamed QUIRELL (owner decision 2026-12-04); QUIRELL still needs a registry check. HALATION and AELVORA medium (`docs/RELEASE_GATE_PREWORK_20261204.md` §3).
-  - The D08 demo site (`i-chehab/iyc-demo-ai-experience`) still uses ORRERY; rename it and supply a QUIRELL screenshot before D08 gets a thumbnail or launch URL.
+  - The D08 demo site (`i-chehab/iyc-demo-ai-experience`, `main` at `5a2de9d`) is renamed Quirell, including the Arabic brand (was «مدار»); the D08 thumbnail is recaptured from it.
   - P01–P03 use generic descriptors.
 - [ ] **D07 fictional-vendor framing review.** The plant, the vendor and the telemetry are fictional or simulated. Copy updated 2026-12-04 so the card, hero, caption, alt text and caveats all name the vendor as fictional (`docs/RELEASE_GATE_PREWORK_20261204.md` §4); owner to confirm.
 - [ ] **Launch URLs.** Per item: `url`, `publicLaunchApproved`, `approvalReference`, plus the host in `APPROVED_LAUNCH_HOSTS` (`docs/CATALOGUE.md` §3).

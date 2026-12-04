@@ -10,10 +10,10 @@
  *   preview.src = null, preview.approved = false
  *   launch.url  = null, launch.publicLaunchApproved = false
  *
- * D01–D07 and D09 show owner-instructed thumbnails (screenshots of the concept
- * demo sites, imported byte-identical from the verified media handoff;
- * provenance and hashes in docs/MEDIA_PROVENANCE.json). D08 (renamed
- * ORRERY → QUIRELL) and P01–P03 keep the placeholder.
+ * D01–D09 show owner-instructed thumbnails (screenshots of the concept demo
+ * sites; provenance and hashes in docs/MEDIA_PROVENANCE.json). D08 was
+ * recaptured on 2026-12-04 after the ORRERY → QUIRELL rename. P01–P03 keep
+ * the placeholder.
  * Every launch gate stays closed.
  *
  * All entries are self-initiated concepts or demo editions by IYC, not client
@@ -515,9 +515,15 @@ export const CATALOGUE: readonly CatalogueItem[] = [
       en: ['AI', 'assistant', 'knowledge base', 'search', 'RAG', 'chatbot', 'documents', 'workflow'],
       ar: ['ذكاء اصطناعي', 'مساعد', 'قاعدة معرفة', 'بحث', 'مستندات', 'سير عمل', 'روبوت محادثة'],
     },
-    // Thumbnail withdrawn 2026-12-04: the screenshot shows the former name (Orrery).
-    // Placeholder until a QUIRELL screenshot is supplied (docs/MEDIA_PROVENANCE.json, not_imported).
-    preview: PREVIEW_PENDING,
+    // Recaptured 2026-12-04 after the ORRERY → QUIRELL rename (the Orrery thumbnail is under not_imported).
+    preview: {
+      ...thumbnail('quirell', 'local-retrieval', {
+        en: 'Quirell concept knowledge desk website, home page: the headline "From approved knowledge to accountable action" beside a simulated conversation quoting a library passage.',
+        ar: 'الصفحة الرئيسية لموقع مكتب المعرفة المفاهيمي Quirell: العنوان الإنجليزي "From approved knowledge to accountable action" بجانب محادثة محاكاة تقتبس مقطعًا من المكتبة.',
+      }),
+      approvalReference:
+        'Owner instruction 2026-12-04 (rename ORRERY to QUIRELL and recapture): show in the owner-review preview. Public release remains gated; see docs/MEDIA_PROVENANCE.json.',
+    },
     launch: LAUNCH_NOT_RELEASED,
   },
   {

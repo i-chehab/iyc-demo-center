@@ -41,7 +41,7 @@ Ownership: these are IYC's own brand assets used on an IYC-owned property. The h
 | Home hero illustration, category glyphs, iso grid (`src/components/HeroOrnament.tsx`, `Iso.tsx`) | Original inline SVG. The projection maths and face-lighting convention are adapted from the IYC website's own `IsoKit` (handoff `references/snippets/site-chrome/IsoKit.tsx`, IYC-authored). | Part of this repository / IYC-authored |
 | Arrow, lock, menu and status icons | Original inline SVG / CSS (1.5px stroke, `currentColor`, per the IYC icon convention) | Part of this repository |
 
-## Showcase thumbnails (D01–D07, D09)
+## Showcase thumbnails (D01–D09)
 
 18 WebP files under `public/media/showcase/<slug>/thumbnail-{1440w,720w}.webp`, one pair per concept demo. Each is a **screenshot of IYC's own concept demo website**, imported byte-identical from the release-preparation media handoff (2026-12-01). No image was generated, edited or re-encoded here. Per-file source commit and path, original and derived SHA-256, dimensions and status: `docs/MEDIA_PROVENANCE.json`.
 
@@ -49,10 +49,10 @@ Ownership: these are IYC's own brand assets used on an IYC-owned property. The h
 |---|---|---|
 | D01, D03, D04, D05, D06 | An AI-generated editorial image, labelled on the demo site (owner-supplied; generator and terms owner-reported, unreviewed). Captioned in the Demo Center as AI imagery, not an exact product model. | Confirm AI generator terms and provenance before public release. |
 | D02 | CGI render of the ARC-01 study model (not AI). | Trademark clearance of concept names. |
-| D07 | Interface with simulated telemetry. | D07 fictional-vendor framing review. |
+| D07, D08 | Interface with simulated telemetry / local retrieval simulation. | D07 fictional-vendor framing review; QUIRELL registry check. |
 | D09 | Original procedural digital art (code-generated; no third-party artwork). | None beyond names. |
 
-D04 and D06 are final for internal preview use (owner decision 2026-12-01, `docs/MEDIA_ADDENDUM_20261201.json`). D01 and D03–D06 show images the owner reports as generated with ChatGPT image generation (OpenAI) on 2026-11-30; rights are unreviewed (`docs/RELEASE_GATE_PREWORK_20261204.md` §1). D08's thumbnail was withdrawn on 2026-12-04 after ORRERY was renamed QUIRELL, because the screenshot shows the Orrery name (record kept under `not_imported` in `docs/MEDIA_PROVENANCE.json`). Arabic alt text needs native review. Display in the Demo Center was owner-instructed on 2026-12-01; public publication is not approved.
+D04 and D06 are final for internal preview use (owner decision 2026-12-01, `docs/MEDIA_ADDENDUM_20261201.json`). D01 and D03–D06 show images the owner reports as generated with ChatGPT image generation (OpenAI) on 2026-11-30; rights are unreviewed (`docs/RELEASE_GATE_PREWORK_20261204.md` §1). D08 was renamed ORRERY → QUIRELL on 2026-12-04; its thumbnail was recaptured from `i-chehab/iyc-demo-ai-experience` at `5a2de9d` and derived here with the addendum recipe (the Orrery record stays under `not_imported` in `docs/MEDIA_PROVENANCE.json`). Arabic alt text needs native review. Display in the Demo Center was owner-instructed on 2026-12-01; public publication is not approved.
 
 ## Not included
 

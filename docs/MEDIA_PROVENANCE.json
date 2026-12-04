@@ -832,6 +832,118 @@
       "live_url": null
     },
     {
+      "code": "D08",
+      "project": "QUIRELL",
+      "slug": "quirell",
+      "role": "thumbnail",
+      "media_kind": "website_screenshot",
+      "depicts_ai_generated_imagery": false,
+      "disclosure": "local-retrieval",
+      "provisional": false,
+      "provisional_reason": null,
+      "source": {
+        "repository": "i-chehab/iyc-demo-ai-experience",
+        "commit": "5a2de9dfbdc40fe67575d791d18ceab40f31aceb",
+        "path": "docs/screenshots/commercial-v2/01-en-desktop-home-hero.png",
+        "verification": "blob at commit:path read from the local repository object store; SHA-256 below"
+      },
+      "original": {
+        "file": "5a2de9d:docs/screenshots/commercial-v2/01-en-desktop-home-hero.png",
+        "width": 2880,
+        "height": 1800,
+        "bytes": 368074,
+        "sha256": "f89d3a508ffb0d24e6f7daa4a7845d151213e0c65e0fe0936a8e63015bb29b6d",
+        "note": "Not imported into this repository; captured by tests/screenshots-v2.spec.ts in the D08 repository after the rename."
+      },
+      "files": [
+        {
+          "path": "public/media/showcase/quirell/thumbnail-480w.webp",
+          "public_url_path": "/media/showcase/quirell/thumbnail-480w.webp",
+          "bytes": 16752,
+          "sha256": "7e93f89e36a27516cfbb9774f15af6c3b07ab5d07fe5cabe9be4d00e5de47726",
+          "width": 480,
+          "height": 300,
+          "format": "WEBP",
+          "derived_from_source_original": "5a2de9d:docs/screenshots/commercial-v2/01-en-desktop-home-hero.png",
+          "original_sha256": "f89d3a508ffb0d24e6f7daa4a7845d151213e0c65e0fe0936a8e63015bb29b6d",
+          "generated": "recapture 2026-12-04, owner-authorized (ORRERY renamed QUIRELL); recipe in docs/MEDIA_ADDENDUM_20261201.json, re-verified the same day by reproducing the withdrawn Orrery derivatives byte-for-byte",
+          "byte_identical_to_handoff": false,
+          "handoff_sha256": null
+        },
+        {
+          "path": "public/media/showcase/quirell/thumbnail-720w.webp",
+          "public_url_path": "/media/showcase/quirell/thumbnail-720w.webp",
+          "bytes": 31494,
+          "sha256": "9b57416b04b038119b27f5519eb91ef38e2224ced04b2c35b4a3085384da300f",
+          "width": 720,
+          "height": 450,
+          "format": "WEBP",
+          "derived_from_source_original": "5a2de9d:docs/screenshots/commercial-v2/01-en-desktop-home-hero.png",
+          "original_sha256": "f89d3a508ffb0d24e6f7daa4a7845d151213e0c65e0fe0936a8e63015bb29b6d",
+          "generated": "recapture 2026-12-04, owner-authorized (ORRERY renamed QUIRELL); recipe in docs/MEDIA_ADDENDUM_20261201.json, re-verified the same day by reproducing the withdrawn Orrery derivatives byte-for-byte",
+          "byte_identical_to_handoff": false,
+          "handoff_sha256": null
+        },
+        {
+          "path": "public/media/showcase/quirell/thumbnail-960w.webp",
+          "public_url_path": "/media/showcase/quirell/thumbnail-960w.webp",
+          "bytes": 50122,
+          "sha256": "c1b907b603360be8bf4f4f1b5146ca8bc043aa8439cdbf25c996d45bddcd396d",
+          "width": 960,
+          "height": 600,
+          "format": "WEBP",
+          "derived_from_source_original": "5a2de9d:docs/screenshots/commercial-v2/01-en-desktop-home-hero.png",
+          "original_sha256": "f89d3a508ffb0d24e6f7daa4a7845d151213e0c65e0fe0936a8e63015bb29b6d",
+          "generated": "recapture 2026-12-04, owner-authorized (ORRERY renamed QUIRELL); recipe in docs/MEDIA_ADDENDUM_20261201.json, re-verified the same day by reproducing the withdrawn Orrery derivatives byte-for-byte",
+          "byte_identical_to_handoff": false,
+          "handoff_sha256": null
+        },
+        {
+          "path": "public/media/showcase/quirell/thumbnail-1200w.webp",
+          "public_url_path": "/media/showcase/quirell/thumbnail-1200w.webp",
+          "bytes": 69298,
+          "sha256": "9774dcde2cd556d6c2c3b11b1b6e2c1aa2f3f62e0b8acb5e9eab0b407bbced5a",
+          "width": 1200,
+          "height": 750,
+          "format": "WEBP",
+          "derived_from_source_original": "5a2de9d:docs/screenshots/commercial-v2/01-en-desktop-home-hero.png",
+          "original_sha256": "f89d3a508ffb0d24e6f7daa4a7845d151213e0c65e0fe0936a8e63015bb29b6d",
+          "generated": "recapture 2026-12-04, owner-authorized (ORRERY renamed QUIRELL); recipe in docs/MEDIA_ADDENDUM_20261201.json, re-verified the same day by reproducing the withdrawn Orrery derivatives byte-for-byte",
+          "byte_identical_to_handoff": false,
+          "handoff_sha256": null
+        },
+        {
+          "path": "public/media/showcase/quirell/thumbnail-1440w.webp",
+          "public_url_path": "/media/showcase/quirell/thumbnail-1440w.webp",
+          "bytes": 87474,
+          "sha256": "78219badeb75133ffb5c038143548d34408fe1468bd1d38e70463b68de83ab1c",
+          "width": 1440,
+          "height": 900,
+          "format": "WEBP",
+          "derived_from_source_original": "5a2de9d:docs/screenshots/commercial-v2/01-en-desktop-home-hero.png",
+          "original_sha256": "f89d3a508ffb0d24e6f7daa4a7845d151213e0c65e0fe0936a8e63015bb29b6d",
+          "generated": "recapture 2026-12-04, owner-authorized (ORRERY renamed QUIRELL); recipe in docs/MEDIA_ADDENDUM_20261201.json, re-verified the same day by reproducing the withdrawn Orrery derivatives byte-for-byte",
+          "byte_identical_to_handoff": false,
+          "handoff_sha256": null
+        }
+      ],
+      "optimisation": "All five widths derived from the source original with the addendum recipe (WebP q82, method 6, LANCZOS).",
+      "alt": {
+        "source": "catalogue.ts (preview.alt)",
+        "note": "Written for the recapture; native Arabic review pending."
+      },
+      "replaces": "Withdrawn ORRERY thumbnail (not_imported, withdrawn 2026-12-04).",
+      "approval": {
+        "demo_center_display": "Owner instruction 2026-12-04 (rename and recapture); owner-review preview only",
+        "public_publication": "NOT APPROVED",
+        "open_items": [
+          "Native Arabic review of alt text",
+          "Trademark registry check of QUIRELL"
+        ]
+      },
+      "live_url": null
+    },
+    {
       "code": "D09",
       "project": "HALATION",
       "slug": "halation",
