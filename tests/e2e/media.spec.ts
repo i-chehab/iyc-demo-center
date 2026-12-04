@@ -12,7 +12,7 @@ const CAPTION = {
 
 test.describe('catalogue thumbnails', () => {
   for (const locale of LOCALES) {
-    test(`showcase (${locale}) loads nine local thumbnails with disclosures and keeps three placeholders`, async ({ page, baseURL }) => {
+    test(`showcase (${locale}) loads ${WITH_IMAGE.length} local thumbnails with disclosures and keeps ${WITHOUT_IMAGE.length} placeholders`, async ({ page, baseURL }) => {
       const external = await trackExternalRequests(page, baseURL!);
       await page.goto(`/${locale}/showcase/`, { waitUntil: 'networkidle' });
       await expect(page.locator('.entry [data-preview="image"]')).toHaveCount(WITH_IMAGE.length);
@@ -41,7 +41,7 @@ test.describe('catalogue thumbnails', () => {
 
   test('no thumbnail is flagged provisional in the markup', async ({ page }) => {
     await page.goto('/en/showcase/');
-    await expect(page.locator('.entry [data-preview="image"]')).toHaveCount(9);
+    await expect(page.locator('.entry [data-preview="image"]')).toHaveCount(WITH_IMAGE.length);
     await expect(page.locator('[data-provisional]')).toHaveCount(0);
   });
 
@@ -57,7 +57,7 @@ test.describe('catalogue thumbnails', () => {
       await page.goto(c.path);
       await loadAllImages(page);
       const srcs = await page.$$eval('.entries--featured img.media__img', (imgs) => imgs.map((i) => (i as HTMLImageElement).currentSrc));
-      expect(srcs.length, c.name).toBe(3);
+      expect(srcs.length, c.name).toBe(WITH_IMAGE.filter((i) => i.featured).length);
       for (const s of srcs) expect(s, c.name).toMatch(new RegExp(`thumbnail-${c.want}\\.webp$`));
       await ctx.close();
     }
@@ -83,7 +83,7 @@ test.describe('catalogue thumbnails', () => {
     await loadAllImages(page);
     await page.waitForLoadState('networkidle');
     expect(detailFetches).toEqual([]);
-    expect(media.length).toBe(9);
+    expect(media.length).toBe(WITH_IMAGE.length);
     for (const m of media) expect(m).toMatch(/thumbnail-480w\.webp$/);
 
     await page.locator('.entry[data-code="D04"] .stretched-link').click();
@@ -165,8 +165,9 @@ test.describe('catalogue thumbnails', () => {
 
   test('filters and search keep thumbnails in sync with the URL state', async ({ page }) => {
     await page.goto('/en/showcase/?category=interactive-experiences');
-    await expect(page.locator('.entry')).toHaveCount(3);
-    await expect(page.locator('.entry [data-preview="image"]')).toHaveCount(3);
+    const interactive = CATALOGUE.filter((i) => i.category === 'interactive-experiences');
+    await expect(page.locator('.entry')).toHaveCount(interactive.length);
+    await expect(page.locator('.entry [data-preview="image"]')).toHaveCount(interactive.filter((i) => WITH_IMAGE.includes(i)).length);
     await page.goto('/ar/showcase/?category=business-systems');
     await expect(page.locator('.entry [data-preview="unavailable"]')).toHaveCount(3);
     await expect(page.locator('.entry img')).toHaveCount(0);

@@ -832,116 +832,6 @@
       "live_url": null
     },
     {
-      "code": "D08",
-      "project": "ORRERY",
-      "slug": "orrery",
-      "role": "catalogue thumbnail (card and detail page)",
-      "media_kind": "website_screenshot",
-      "depicts_ai_generated_imagery": false,
-      "disclosure": "local-retrieval",
-      "provisional": false,
-      "provisional_reason": null,
-      "source": {
-        "repository": "i-chehab/iyc-demo-ai-experience",
-        "commit": "3204029758ca5bbd0b5457c8db3e5bcd4409601d",
-        "path": "docs/screenshots/commercial-v2/01-en-desktop-home-hero.png",
-        "verification": "blob at commit:path read directly from the local repository object store (read-only) and compared by SHA-256 to the handoff original: MATCH"
-      },
-      "original": {
-        "file": "originals/D08-orrery-thumbnail.png",
-        "width": 2880,
-        "height": 1800,
-        "bytes": 485275,
-        "sha256": "3f33b513eaa8214f08e32c6de6f384e780bc8936d9955c6afd67966107476600",
-        "note": "Not imported into this repository; kept in the handoff."
-      },
-      "files": [
-        {
-          "path": "public/media/showcase/orrery/thumbnail-480w.webp",
-          "public_url_path": "/media/showcase/orrery/thumbnail-480w.webp",
-          "bytes": 16858,
-          "sha256": "9e87a0db40f020494379c70e517de09487643b81b225daeeb1358579de5a7030",
-          "width": 480,
-          "height": 300,
-          "format": "WEBP",
-          "derived_from_handoff_original": "originals/D08-orrery-thumbnail.png",
-          "original_sha256": "3f33b513eaa8214f08e32c6de6f384e780bc8936d9955c6afd67966107476600",
-          "generated": "content closure 2026-12-01, owner-authorized; recipe in docs/MEDIA_ADDENDUM_20261201.json",
-          "byte_identical_to_handoff": false,
-          "handoff_sha256": null
-        },
-        {
-          "path": "public/media/showcase/orrery/thumbnail-720w.webp",
-          "public_url_path": "/media/showcase/orrery/thumbnail-720w.webp",
-          "bytes": 31724,
-          "sha256": "751dc5fcc8f292171cd14ffd4cfefce9723f169f351b80f026177ed0f52f803d",
-          "width": 720,
-          "height": 450,
-          "format": "WEBP",
-          "derived_from_handoff_file": "webp/D08-orrery-thumbnail-720w.webp",
-          "handoff_sha256": "751dc5fcc8f292171cd14ffd4cfefce9723f169f351b80f026177ed0f52f803d",
-          "byte_identical_to_handoff": true
-        },
-        {
-          "path": "public/media/showcase/orrery/thumbnail-960w.webp",
-          "public_url_path": "/media/showcase/orrery/thumbnail-960w.webp",
-          "bytes": 49818,
-          "sha256": "7bc39e90249cef2f0974f4eeff97828f96d3b8b840b300ebe80f61394b833987",
-          "width": 960,
-          "height": 600,
-          "format": "WEBP",
-          "derived_from_handoff_original": "originals/D08-orrery-thumbnail.png",
-          "original_sha256": "3f33b513eaa8214f08e32c6de6f384e780bc8936d9955c6afd67966107476600",
-          "generated": "content closure 2026-12-01, owner-authorized; recipe in docs/MEDIA_ADDENDUM_20261201.json",
-          "byte_identical_to_handoff": false,
-          "handoff_sha256": null
-        },
-        {
-          "path": "public/media/showcase/orrery/thumbnail-1200w.webp",
-          "public_url_path": "/media/showcase/orrery/thumbnail-1200w.webp",
-          "bytes": 68508,
-          "sha256": "583354555616a2710819a3a7f554ad1486ad9469cbf49dec231660d27654a0cb",
-          "width": 1200,
-          "height": 750,
-          "format": "WEBP",
-          "derived_from_handoff_original": "originals/D08-orrery-thumbnail.png",
-          "original_sha256": "3f33b513eaa8214f08e32c6de6f384e780bc8936d9955c6afd67966107476600",
-          "generated": "content closure 2026-12-01, owner-authorized; recipe in docs/MEDIA_ADDENDUM_20261201.json",
-          "byte_identical_to_handoff": false,
-          "handoff_sha256": null
-        },
-        {
-          "path": "public/media/showcase/orrery/thumbnail-1440w.webp",
-          "public_url_path": "/media/showcase/orrery/thumbnail-1440w.webp",
-          "bytes": 84874,
-          "sha256": "3ec918626b407bebdd7f1da702a74cfb75c579b480d1f4ac5c9c395a5564ed1c",
-          "width": 1440,
-          "height": 900,
-          "format": "WEBP",
-          "derived_from_handoff_file": "webp/D08-orrery-thumbnail-1440w.webp",
-          "handoff_sha256": "3ec918626b407bebdd7f1da702a74cfb75c579b480d1f4ac5c9c395a5564ed1c",
-          "byte_identical_to_handoff": true
-        }
-      ],
-      "optimisation": "1440w and 720w: handoff WebP derivatives imported byte-identical. 480w, 960w, 1200w: derived from the verified handoff original (WebP q82, method 6, LANCZOS; recipe reproduces the handoff derivatives byte-for-byte).",
-      "alt": {
-        "source": "catalogue.ts (preview.alt)",
-        "note": "Verbatim from MEDIA_MANIFEST.json."
-      },
-      "handoff_limitations": [
-        "Original is 2x (2880x1800)."
-      ],
-      "approval": {
-        "demo_center_display": "Owner instruction 2026-12-01 (content-integration task); owner-review preview only",
-        "public_publication": "NOT APPROVED (handoff status: ready_for_owner_review, catalogue_publication NOT_APPROVED)",
-        "open_items": [
-          "Native Arabic review of alt text",
-          "Trademark clearance of concept names"
-        ]
-      },
-      "live_url": null
-    },
-    {
       "code": "D09",
       "project": "HALATION",
       "slug": "halation",
@@ -1170,6 +1060,121 @@
         "path": "docs/screenshots/commercial-v2/13-desktop-en-exhibition-hero.png"
       },
       "reason": "Detail images are outside this integration (thumbnails only). Detail pages show the thumbnail."
+    },
+    {
+      "code": "D08",
+      "project": "ORRERY",
+      "slug": "orrery",
+      "role": "thumbnail",
+      "media_kind": "website_screenshot",
+      "depicts_ai_generated_imagery": false,
+      "disclosure": "local-retrieval",
+      "provisional": false,
+      "provisional_reason": null,
+      "source": {
+        "repository": "i-chehab/iyc-demo-ai-experience",
+        "commit": "3204029758ca5bbd0b5457c8db3e5bcd4409601d",
+        "path": "docs/screenshots/commercial-v2/01-en-desktop-home-hero.png",
+        "verification": "blob at commit:path read directly from the local repository object store (read-only) and compared by SHA-256 to the handoff original: MATCH"
+      },
+      "original": {
+        "file": "originals/D08-orrery-thumbnail.png",
+        "width": 2880,
+        "height": 1800,
+        "bytes": 485275,
+        "sha256": "3f33b513eaa8214f08e32c6de6f384e780bc8936d9955c6afd67966107476600",
+        "note": "Not imported into this repository; kept in the handoff."
+      },
+      "files": [
+        {
+          "path": "public/media/showcase/orrery/thumbnail-480w.webp",
+          "public_url_path": "/media/showcase/orrery/thumbnail-480w.webp",
+          "bytes": 16858,
+          "sha256": "9e87a0db40f020494379c70e517de09487643b81b225daeeb1358579de5a7030",
+          "width": 480,
+          "height": 300,
+          "format": "WEBP",
+          "derived_from_handoff_original": "originals/D08-orrery-thumbnail.png",
+          "original_sha256": "3f33b513eaa8214f08e32c6de6f384e780bc8936d9955c6afd67966107476600",
+          "generated": "content closure 2026-12-01, owner-authorized; recipe in docs/MEDIA_ADDENDUM_20261201.json",
+          "byte_identical_to_handoff": false,
+          "handoff_sha256": null
+        },
+        {
+          "path": "public/media/showcase/orrery/thumbnail-720w.webp",
+          "public_url_path": "/media/showcase/orrery/thumbnail-720w.webp",
+          "bytes": 31724,
+          "sha256": "751dc5fcc8f292171cd14ffd4cfefce9723f169f351b80f026177ed0f52f803d",
+          "width": 720,
+          "height": 450,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D08-orrery-thumbnail-720w.webp",
+          "handoff_sha256": "751dc5fcc8f292171cd14ffd4cfefce9723f169f351b80f026177ed0f52f803d",
+          "byte_identical_to_handoff": true
+        },
+        {
+          "path": "public/media/showcase/orrery/thumbnail-960w.webp",
+          "public_url_path": "/media/showcase/orrery/thumbnail-960w.webp",
+          "bytes": 49818,
+          "sha256": "7bc39e90249cef2f0974f4eeff97828f96d3b8b840b300ebe80f61394b833987",
+          "width": 960,
+          "height": 600,
+          "format": "WEBP",
+          "derived_from_handoff_original": "originals/D08-orrery-thumbnail.png",
+          "original_sha256": "3f33b513eaa8214f08e32c6de6f384e780bc8936d9955c6afd67966107476600",
+          "generated": "content closure 2026-12-01, owner-authorized; recipe in docs/MEDIA_ADDENDUM_20261201.json",
+          "byte_identical_to_handoff": false,
+          "handoff_sha256": null
+        },
+        {
+          "path": "public/media/showcase/orrery/thumbnail-1200w.webp",
+          "public_url_path": "/media/showcase/orrery/thumbnail-1200w.webp",
+          "bytes": 68508,
+          "sha256": "583354555616a2710819a3a7f554ad1486ad9469cbf49dec231660d27654a0cb",
+          "width": 1200,
+          "height": 750,
+          "format": "WEBP",
+          "derived_from_handoff_original": "originals/D08-orrery-thumbnail.png",
+          "original_sha256": "3f33b513eaa8214f08e32c6de6f384e780bc8936d9955c6afd67966107476600",
+          "generated": "content closure 2026-12-01, owner-authorized; recipe in docs/MEDIA_ADDENDUM_20261201.json",
+          "byte_identical_to_handoff": false,
+          "handoff_sha256": null
+        },
+        {
+          "path": "public/media/showcase/orrery/thumbnail-1440w.webp",
+          "public_url_path": "/media/showcase/orrery/thumbnail-1440w.webp",
+          "bytes": 84874,
+          "sha256": "3ec918626b407bebdd7f1da702a74cfb75c579b480d1f4ac5c9c395a5564ed1c",
+          "width": 1440,
+          "height": 900,
+          "format": "WEBP",
+          "derived_from_handoff_file": "webp/D08-orrery-thumbnail-1440w.webp",
+          "handoff_sha256": "3ec918626b407bebdd7f1da702a74cfb75c579b480d1f4ac5c9c395a5564ed1c",
+          "byte_identical_to_handoff": true
+        }
+      ],
+      "optimisation": "1440w and 720w: handoff WebP derivatives imported byte-identical. 480w, 960w, 1200w: derived from the verified handoff original (WebP q82, method 6, LANCZOS; recipe reproduces the handoff derivatives byte-for-byte).",
+      "alt": {
+        "source": "catalogue.ts (preview.alt)",
+        "note": "Verbatim from MEDIA_MANIFEST.json."
+      },
+      "handoff_limitations": [
+        "Original is 2x (2880x1800)."
+      ],
+      "approval": {
+        "demo_center_display": "Owner instruction 2026-12-01 (content-integration task); owner-review preview only",
+        "public_publication": "NOT APPROVED (handoff status: ready_for_owner_review, catalogue_publication NOT_APPROVED)",
+        "open_items": [
+          "Native Arabic review of alt text",
+          "Trademark clearance of concept names"
+        ]
+      },
+      "live_url": null,
+      "withdrawn": {
+        "date": "2026-12-04",
+        "reason": "Owner decision 2026-12-04: ORRERY renamed to QUIRELL after a preliminary trademark knockout (docs/RELEASE_GATE_PREWORK_20261204.md §3). The screenshot shows the Orrery name and logo, so the thumbnail was removed and D08 shows the placeholder until a QUIRELL screenshot is supplied.",
+        "removed_from": "public/media/showcase/orrery/"
+      }
     }
   ],
   "refresh_instructions": {

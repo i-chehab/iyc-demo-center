@@ -20,8 +20,8 @@ test('catalogue contains the authoritative 12 items in order', () => {
   assert.ok(CATALOGUE.filter((i) => i.code.startsWith('D')).every((i) => i.status === 'demo-edition'));
 });
 
-/** Owner-instructed thumbnails (2026-12-01). Any other item showing an image is a regression. */
-const APPROVED_MEDIA = ['D01', 'D02', 'D03', 'D04', 'D05', 'D06', 'D07', 'D08', 'D09'];
+/** Owner-instructed thumbnails (2026-12-01; D08 withdrawn 2026-12-04 after the QUIRELL rename). Any other item showing an image is a regression. */
+const APPROVED_MEDIA = ['D01', 'D02', 'D03', 'D04', 'D05', 'D06', 'D07', 'D09'];
 
 test('release defaults: no launch URLs, no launch approvals, images only for named items, no indexing', () => {
   for (const item of CATALOGUE) {

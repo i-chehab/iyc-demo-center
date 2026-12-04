@@ -45,7 +45,7 @@ const pages = [
 ];
 const fullPages = new Set(['home', 'showcase', 'detail']);
 /** Extra detail pages (viewport only): provisional media, simulations, original art, a planned item. */
-const extraDetails = ['nerivane', 'aelvora', 'tessaline', 'orrery', 'halation', 'store-pos'];
+const extraDetails = ['nerivane', 'aelvora', 'tessaline', 'quirell', 'halation', 'store-pos'];
 /** Lazy thumbnails must be loaded before a capture, or full-page shots show empty frames. */
 const loadImages = (page) =>
   page.evaluate(async () => {

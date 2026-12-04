@@ -182,12 +182,12 @@ test.describe('showcase search and filters', () => {
 
 test.describe('language switching', () => {
   test('preserves the detail page', async ({ page }) => {
-    await page.goto('/en/showcase/orrery/');
+    await page.goto('/en/showcase/quirell/');
     await page.getByRole('link', { name: 'اقرأ هذه الصفحة بالعربية' }).click();
-    await expect(page).toHaveURL(/\/ar\/showcase\/orrery\/$/);
+    await expect(page).toHaveURL(/\/ar\/showcase\/quirell\/$/);
     await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
     await page.getByRole('link', { name: 'Read this page in English' }).click();
-    await expect(page).toHaveURL(/\/en\/showcase\/orrery\/$/);
+    await expect(page).toHaveURL(/\/en\/showcase\/quirell\/$/);
   });
 
   test('preserves showcase filters', async ({ page }) => {

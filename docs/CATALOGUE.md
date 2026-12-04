@@ -8,7 +8,7 @@ src/content/catalogue.ts
 
 Pages, filters, detail routes, home features and service cross-links are all generated from it. You add an approved image or a launch link by editing **one item's `preview` or `launch` block**, plus the site-wide host allowlist for launches. You never edit page code for this.
 
-Current state: D01–D09 show thumbnails (screenshots of the concept demos; `docs/MEDIA_PROVENANCE.json`), D04 and D06 final for internal preview since 2026-12-01; P01–P03 keep the placeholder. No launch URL is set anywhere.
+Current state: D01–D07 and D09 show thumbnails (screenshots of the concept demos; `docs/MEDIA_PROVENANCE.json`), D04 and D06 final for internal preview since 2026-12-01. D08 (renamed ORRERY → QUIRELL on 2026-12-04) and P01–P03 keep the placeholder until a QUIRELL screenshot is supplied. No launch URL is set anywhere.
 
 Nothing here makes a demo public by default. Every item starts with:
 
@@ -62,7 +62,7 @@ launch:  LAUNCH_NOT_RELEASED,    // url: null, publicLaunchApproved: false
    },
    ```
 
-   The D01–D09 thumbnails use the `thumbnail(slug, disclosure, alt, provisional?)` helper in `catalogue.ts`, which fills these fields:
+   The thumbnails use the `thumbnail(slug, disclosure, alt, provisional?)` helper in `catalogue.ts`, which fills these fields:
 
    | Field | Meaning |
    |---|---|
@@ -140,7 +140,7 @@ npm run test:e2e
 
 Two tests are expected to fail once you approve real images or URLs, because they assert the current release defaults:
 
-- `tests/unit/catalogue.test.ts` → *"release defaults: no launch URLs, no launch approvals, images only for named items, no indexing"* (names D01–D09 in `APPROVED_MEDIA`)
+- `tests/unit/catalogue.test.ts` → *"release defaults: no launch URLs, no launch approvals, images only for named items, no indexing"* (names D01–D07 and D09 in `APPROVED_MEDIA`)
 - `tests/e2e/site.spec.ts` → *"launch gate (production defaults)"*
 
 They exist so that an approval can't happen by accident. When the owner approves an item, update those tests in the same change to name the approved items explicitly. Don't delete or loosen them.

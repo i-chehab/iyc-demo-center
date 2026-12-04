@@ -2,7 +2,7 @@
 
 A bilingual (English / Arabic, full RTL) static showcase hub for **Innovate Your Code (IYC)** concept and demo editions.
 
-> **Status: private preview for owner review.** It is not indexed, not deployed and not approved for public release. All launch links are disabled. D01–D09 show owner-instructed screenshots of the concept demos (provenance in `docs/MEDIA_PROVENANCE.json`); P01–P03 keep placeholders.
+> **Status: private preview for owner review.** It is not indexed, not deployed and not approved for public release. All launch links are disabled. D01–D07 and D09 show owner-instructed screenshots of the concept demos (provenance in `docs/MEDIA_PROVENANCE.json`); D08 (QUIRELL, renamed from ORRERY) and P01–P03 keep placeholders.
 
 - Proposed repository: `iyc-demo-center`
 - Proposed future hostname: `demos.iyc.global` (not configured; no DNS or hosting changes have been made)
@@ -90,6 +90,6 @@ docs/                         ← DESIGN, CATALOGUE, REPORT, BRAND_ALIGNMENT_REP
 | Canonical / hreflang | Omitted unless `NEXT_PUBLIC_SITE_URL` is a valid `https` origin | build env |
 | Launch hosts | `APPROVED_LAUNCH_HOSTS = []` | `src/config/site.ts` |
 | Per-item launch | `url: null`, `publicLaunchApproved: false` | `src/content/catalogue.ts` |
-| Per-item image | D01–D09 thumbnails approved for the preview; P01–P03 `src: null`, `approved: false` | `src/content/catalogue.ts` |
+| Per-item image | D01–D07 and D09 thumbnails approved for the preview; D08 and P01–P03 `src: null`, `approved: false` | `src/content/catalogue.ts` |
 
 **`noindex` and `robots.txt` are not access control.** They ask well-behaved crawlers not to index the site, but anyone with the URL can still open it. A private preview needs access restrictions on the hosting platform (for example password, SSO or an IP allowlist). Nothing in this static build provides that.

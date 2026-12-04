@@ -44,7 +44,7 @@ Gold is **never used as text on white or ivory** (it would fail contrast). The s
 - The fonts are self-hosted via `next/font/local` from `@fontsource` packages, with no requests to third-party font services.
 - The Arabic faces carry a `unicode-range`, so English pages don't download them unless Arabic glyphs are rendered (for example the "العربية" switch label).
 - On `:lang(ar)` the font stacks put the Arabic face first. Line-height rises to 1.8 for body text and about 1.35–1.45 for headings. Uppercase transforms and letter-spacing are switched off.
-- Concept brand names (ILVANE, ORRERY…) stay in Latin script inside Arabic text and are wrapped in `<bdi>` for correct bidirectional ordering.
+- Concept brand names (ILVANE, QUIRELL…) stay in Latin script inside Arabic text and are wrapped in `<bdi>` for correct bidirectional ordering.
 
 ## Layout and RTL
 

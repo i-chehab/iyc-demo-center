@@ -10,9 +10,10 @@
  *   preview.src = null, preview.approved = false
  *   launch.url  = null, launch.publicLaunchApproved = false
  *
- * D01–D09 show owner-instructed thumbnails (screenshots of the concept demo
- * sites, imported byte-identical from the verified media handoff; provenance
- * and hashes in docs/MEDIA_PROVENANCE.json). P01–P03 keep the placeholder.
+ * D01–D07 and D09 show owner-instructed thumbnails (screenshots of the concept
+ * demo sites, imported byte-identical from the verified media handoff;
+ * provenance and hashes in docs/MEDIA_PROVENANCE.json). D08 (renamed
+ * ORRERY → QUIRELL) and P01–P03 keep the placeholder.
  * Every launch gate stays closed.
  *
  * All entries are self-initiated concepts or demo editions by IYC, not client
@@ -466,8 +467,8 @@ export const CATALOGUE: readonly CatalogueItem[] = [
   },
   {
     code: 'D08',
-    slug: 'orrery',
-    name: { en: 'ORRERY', ar: 'ORRERY' },
+    slug: 'quirell',
+    name: { en: 'QUIRELL', ar: 'QUIRELL' },
     category: 'interactive-experiences',
     status: 'demo-edition',
     featured: true,
@@ -477,8 +478,8 @@ export const CATALOGUE: readonly CatalogueItem[] = [
       ar: 'مفهوم لمساعد معرفي مؤسسي يسترجع الإجابات من مجموعة محلية من المستندات التجريبية، ويعرض معاينات لسير العمل المرتبط بها.',
     },
     context: {
-      en: 'Knowledge in large organisations is scattered across documents nobody has time to read. ORRERY explores how an assistant could surface the right passage and the next step, using a safe, synthetic document set instead of real company data.',
-      ar: 'تتوزع المعرفة في المؤسسات الكبيرة على مستندات لا يجد أحد وقتًا لقراءتها. يستكشف ORRERY كيف يمكن لمساعد أن يُبرز المقطع المناسب والخطوة التالية، باستخدام مجموعة مستندات تجريبية آمنة بدلًا من بيانات حقيقية.',
+      en: 'Knowledge in large organisations is scattered across documents nobody has time to read. QUIRELL explores how an assistant could surface the right passage and the next step, using a safe, synthetic document set instead of real company data.',
+      ar: 'تتوزع المعرفة في المؤسسات الكبيرة على مستندات لا يجد أحد وقتًا لقراءتها. يستكشف QUIRELL كيف يمكن لمساعد أن يُبرز المقطع المناسب والخطوة التالية، باستخدام مجموعة مستندات تجريبية آمنة بدلًا من بيانات حقيقية.',
     },
     features: {
       en: [
@@ -498,13 +499,13 @@ export const CATALOGUE: readonly CatalogueItem[] = [
     },
     caveats: {
       en: [
-        'ORRERY is a concept; its document library and the organisation behind it are fictional.',
+        'QUIRELL is a concept; its document library and the organisation behind it are fictional.',
         'This is a local retrieval simulation: no live AI model, RAG service or external API is used.',
         'There are no integrations with external systems; workflow previews are illustrative.',
         'Do not enter real or confidential information.',
       ],
       ar: [
-        'ORRERY مفهوم توضيحي، ومكتبة المستندات والمؤسسة التي تقف وراءها خياليتان.',
+        'QUIRELL مفهوم توضيحي، ومكتبة المستندات والمؤسسة التي تقف وراءها خياليتان.',
         'هذه محاكاة استرجاع محلي: لا يُستخدم أي نموذج ذكاء اصطناعي فعلي ولا خدمة RAG ولا واجهة برمجية خارجية.',
         'لا توجد تكاملات مع أنظمة خارجية، ومعاينات سير العمل توضيحية.',
         'لا تُدخل أي معلومات حقيقية أو سرية.',
@@ -514,14 +515,9 @@ export const CATALOGUE: readonly CatalogueItem[] = [
       en: ['AI', 'assistant', 'knowledge base', 'search', 'RAG', 'chatbot', 'documents', 'workflow'],
       ar: ['ذكاء اصطناعي', 'مساعد', 'قاعدة معرفة', 'بحث', 'مستندات', 'سير عمل', 'روبوت محادثة'],
     },
-    preview: thumbnail(
-      'orrery',
-      'local-retrieval',
-      {
-        en: "Orrery concept knowledge desk website, home page: the headline \"From approved knowledge to accountable action.\" beside a simulated conversation quoting a library passage.",
-        ar: "الصفحة الرئيسية لموقع مكتب المعرفة المفاهيمي Orrery: العنوان الإنجليزي \"From approved knowledge to accountable action.\" بجانب محادثة محاكاة تقتبس مقطعًا من المكتبة.",
-      },
-    ),
+    // Thumbnail withdrawn 2026-12-04: the screenshot shows the former name (Orrery).
+    // Placeholder until a QUIRELL screenshot is supplied (docs/MEDIA_PROVENANCE.json, not_imported).
+    preview: PREVIEW_PENDING,
     launch: LAUNCH_NOT_RELEASED,
   },
   {

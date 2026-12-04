@@ -93,7 +93,7 @@ Web search and .com/.ae DNS/whois only. USPTO via mirrors; EUIPO/TMview, WIPO, U
 
 | Name | Sector | Finding | Risk |
 |---|---|---|---|
-| ORRERY (D08) | enterprise AI assistant | active software studio ORRERY (orreryco.com, India) sells AI integration, RAG and MCP work: same name, same services | **high: rename** |
+| ORRERY (D08) | enterprise AI assistant | active software studio ORRERY (orreryco.com, India) sells AI integration, RAG and MCP work: same name, same services | **high: renamed QUIRELL 2026-12-04** |
 | HALATION (D09) | procedural-art exhibition | "Halation" exhibition, The Midway SF 2018; post-production and art-direction studios; descriptive word | medium |
 | AELVORA (D06) | resort | several ELVORA users, incl. hotel amenities supply and a Dubai trading firm; aelvora.com for sale | medium-low |
 | ILVANE (D01) | fragrance | no brand; ilvane.com registered 2026-01-11, points to Shopify | low (medium if not IYC's domain) |
@@ -103,6 +103,8 @@ Web search and .com/.ae DNS/whois only. USPTO via mirrors; EUIPO/TMview, WIPO, U
 | OSTREL, SAHN, NAWRA, ARC-01, Arc 39, Villa Rawda | | nothing close in the same field (Rawda is a common district name; Arc is crowded in watches) | low |
 
 Counsel priority: ORRERY, HALATION, AELVORA; then confirm who registered ilvane.com, nerivane.com and tessaline.com. ORRERY alternatives with no exact web match (registry check still needed; all .com taken by third parties): QUIRELL, VELTRACE, SENNARY.
+
+Owner decision 2026-12-04: D08 renamed **QUIRELL** in the Demo Center (copy, slug `/showcase/quirell/`). The Orrery thumbnail was withdrawn and D08 shows the placeholder. Open: registry check on QUIRELL (nearest web hits: Quire, Quirence; quirell.com is held by a third party), and the rename plus a new screenshot in `i-chehab/iyc-demo-ai-experience`.
 
 ## 4. D07 framing
 
