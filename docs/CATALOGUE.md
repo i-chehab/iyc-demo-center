@@ -8,7 +8,7 @@ src/content/catalogue.ts
 
 Pages, filters, detail routes, home features and service cross-links are all generated from it. You add an approved image or a launch link by editing **one item's `preview` or `launch` block**, plus the site-wide host allowlist for launches. You never edit page code for this.
 
-Current state: D01–D09 show thumbnails (screenshots of the concept demos; `docs/MEDIA_PROVENANCE.json`), D04 and D06 marked provisional; P01–P03 keep the placeholder. No launch URL is set anywhere.
+Current state: D01–D09 show thumbnails (screenshots of the concept demos; `docs/MEDIA_PROVENANCE.json`), D04 and D06 final for internal preview since 2026-12-01; P01–P03 keep the placeholder. No launch URL is set anywhere.
 
 Nothing here makes a demo public by default. Every item starts with:
 

@@ -337,7 +337,7 @@ export const CATALOGUE: readonly CatalogueItem[] = [
         'SAHN علامة مفاهيمية.',
         'لا يمكن طلب أي منتج أو توصيله.',
         'أداة تخطيط الغرفة استرشادية وليست أداة قياس.',
-        'صور الغرف الموسومة على الموقع بأنها تصوّر بالذكاء الاصطناعي مولَّدة آليًا، ولا تُظهر القطع أو التشطيبات بدقة.',
+        'صور الغرف التي تحمل على الموقع وسم "AI concept" مولَّدة بالذكاء الاصطناعي، ولا تُظهر القطع أو التشطيبات الفعلية.',
       ],
     },
     keywords: {
@@ -413,12 +413,12 @@ export const CATALOGUE: readonly CatalogueItem[] = [
     featured: true,
     sector: { en: 'Industrial technology', ar: 'التقنيات الصناعية' },
     summary: {
-      en: 'A digital twin concept of a fictional plant, with simulated telemetry, alarms and an equipment register — for exploration only, with no control of equipment.',
-      ar: 'مفهوم توأم رقمي لمصنع خيالي، مع بيانات قياس ومنبّهات محاكاة وسجل للمعدات — للاستكشاف فقط ومن دون أي تحكم بالمعدات.',
+      en: 'An IYC digital twin concept presented under TESSALINE, a fictional technology vendor. The plant is fictional, with simulated telemetry, alarms and an equipment register — for exploration only, with no control of equipment.',
+      ar: 'مفهوم توأم رقمي من إعداد IYC يُقدَّم باسم TESSALINE، وهو مورّد تقني خيالي. المصنع خيالي، مع بيانات قياس وإنذارات محاكاة وسجل للمعدات — للاستكشاف فقط ومن دون أي تحكم بالمعدات.',
     },
     context: {
       en: 'Industrial teams need to see the state of complex equipment at a glance. TESSALINE shows how a digital twin can turn sensor-style data into a clear spatial picture that operators and decision-makers can share.',
-      ar: 'تحتاج الفرق الصناعية إلى رؤية حالة المعدات المعقدة بنظرة واحدة. يوضح TESSALINE كيف يحوّل التوأم الرقمي بيانات الاستشعار إلى صورة مكانية واضحة يتشاركها المشغّلون وصنّاع القرار.',
+      ar: 'تحتاج الفرق الصناعية إلى رؤية حالة المعدات المعقدة بنظرة واحدة. يوضح TESSALINE كيف يمكن للتوأم الرقمي أن يحوّل بيانات شبيهة ببيانات الاستشعار إلى صورة مكانية واضحة يتشاركها المشغّلون وصنّاع القرار.',
     },
     features: {
       en: [
@@ -442,12 +442,12 @@ export const CATALOGUE: readonly CatalogueItem[] = [
       en: [
         'The plant and all its telemetry are fictional and simulated.',
         'There is no connection to, or control of, real equipment.',
-        'TESSALINE is presented as a fictional technology vendor: a concept, not an operational monitoring product, with no real customer or deployment.',
+        'TESSALINE (Tessaline Twin) and Norvale Components (Plant N4) are fictional names created for this concept. It is not an operational monitoring product and has no real customer or deployment.',
       ],
       ar: [
         'المصنع وجميع بيانات القياس الخاصة به خيالية ومحاكاة.',
         'لا يوجد أي اتصال بمعدات حقيقية ولا تحكم بها.',
-        'يُقدَّم TESSALINE كمورّد تقني خيالي: مفهوم توضيحي وليس منتجًا تشغيليًا للمراقبة، ولا عميل ولا تشغيل حقيقي وراءه.',
+        'الأسماء TESSALINE وTessaline Twin وNorvale Components ‏(Plant N4) خيالية أُنشئت لهذا المفهوم. وهو ليس منتجًا تشغيليًا للمراقبة، ولا يوجد عميل حقيقي أو تشغيل فعلي وراءه.',
       ],
     },
     keywords: {
@@ -458,8 +458,8 @@ export const CATALOGUE: readonly CatalogueItem[] = [
       'tessaline',
       'simulated-telemetry',
       {
-        en: "Tessaline Twin concept industrial platform website, home page: a 3D overview of a fictional plant beside the headline \"See the floor the way the work happens.\"",
-        ar: "الصفحة الرئيسية لموقع المنصّة الصناعية المفاهيمية Tessaline Twin: منظر ثلاثي الأبعاد لمصنع خيالي بجانب العنوان الإنجليزي \"See the floor the way the work happens.\"",
+        en: "Tessaline Twin concept website by a fictional vendor, home page, under the demo's banner \"IYC concept demo. Fictional facility, synthetic telemetry\": a 3D overview of the fictional Plant N4 beside the headline \"See the floor the way the work happens\"",
+        ar: "الصفحة الرئيسية لموقع Tessaline Twin المفاهيمي لمورّد خيالي، وأعلاها شريط العرض \"IYC concept demo. Fictional facility, synthetic telemetry\"، وإلى جانب العنوان الإنجليزي \"See the floor the way the work happens\" منظر ثلاثي الأبعاد للمصنع الخيالي Plant N4.",
       },
     ),
     launch: LAUNCH_NOT_RELEASED,
@@ -505,7 +505,7 @@ export const CATALOGUE: readonly CatalogueItem[] = [
       ],
       ar: [
         'ORRERY مفهوم توضيحي، ومكتبة المستندات والمؤسسة التي تقف وراءها خياليتان.',
-        'هذا محاكاة استرجاع محلي: لا يُستخدم أي نموذج ذكاء اصطناعي مباشر ولا خدمة RAG ولا واجهة برمجية خارجية.',
+        'هذه محاكاة استرجاع محلي: لا يُستخدم أي نموذج ذكاء اصطناعي فعلي ولا خدمة RAG ولا واجهة برمجية خارجية.',
         'لا توجد تكاملات مع أنظمة خارجية، ومعاينات سير العمل توضيحية.',
         'لا تُدخل أي معلومات حقيقية أو سرية.',
       ],

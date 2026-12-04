@@ -285,8 +285,8 @@ const en: Dictionary = {
         note: 'Screenshot of a self-initiated IYC concept demo. Its hero image is AI-generated editorial imagery, labelled on the site; it is not an exact product model.',
       },
       'simulated-telemetry': {
-        title: 'Concept demo · simulated telemetry',
-        note: 'Screenshot of a self-initiated IYC concept demo. The facility is fictional and all telemetry is simulated; nothing connects to real equipment.',
+        title: 'Concept demo · fictional vendor · simulated telemetry',
+        note: 'Screenshot of a self-initiated IYC concept demo. Tessaline Twin is a fictional vendor, the facility is fictional and all telemetry is simulated; nothing connects to real equipment.',
       },
       'local-retrieval': {
         title: 'Concept demo · local retrieval simulation',
@@ -346,7 +346,7 @@ const en: Dictionary = {
     whatTitle: 'What you are looking at',
     whatBody: [
       'Every project in this showcase is a self-initiated concept or demo edition. None of them is a client engagement, and the brand names are concept brands.',
-      'Some demos are complete as demo editions but have not been released publicly. Others are still in preparation. Screenshots are placeholders until approved images are added.',
+      'Some demos are complete as demo editions but have not been released publicly. Others are still in preparation and show a placeholder instead of a screenshot.',
       'This hub is a static preview. It does not collect personal data, take enquiries or make bookings.',
     ],
     readingTitle: 'How to read a project status',
@@ -435,7 +435,7 @@ const ar: Dictionary = {
     viewAll: 'عرض المشاريع الاثني عشر',
     statusEyebrow: 'كيف تقرأ المعرض',
     statusTitle: 'حالة واضحة وصادقة لكل مشروع.',
-    statusLead: 'يوضح كل مشروع موقعه بدقة. لا يُقدَّم أي شيء على أنه متاح أو مُباع أو مُطلق ما لم يكن كذلك فعلًا.',
+    statusLead: 'يوضح كل مشروع وضعه الحالي بدقة. لا يُقدَّم أي مشروع على أنه متاح فعليًا أو مُباع أو مُطبَّق لدى عميل ما لم يكن كذلك فعلًا.',
     closingTitle: 'لديك مشروع في ذهنك؟',
     closingLead: 'لا يستقبل مركز المعاينة هذا أي استفسارات. للتواصل مع IYC، تفضّل بزيارة الموقع الرسمي.',
   },
@@ -498,12 +498,12 @@ const ar: Dictionary = {
         note: 'لقطة شاشة من عرض مفاهيمي أعدّته IYC بمبادرة منها. الصورة الرئيسية فيها صورة تحريرية مولَّدة بالذكاء الاصطناعي وموسومة على الموقع، وليست نموذجًا مطابقًا للمنتج.',
       },
       'simulated-telemetry': {
-        title: 'عرض مفاهيمي · بيانات قياس محاكاة',
-        note: 'لقطة شاشة من عرض مفاهيمي أعدّته IYC بمبادرة منها. المنشأة خيالية وجميع بيانات القياس محاكاة، ولا اتصال بأي معدات حقيقية.',
+        title: 'عرض مفاهيمي · مورّد خيالي · بيانات قياس محاكاة',
+        note: 'لقطة شاشة من عرض مفاهيمي أعدّته IYC بمبادرة منها. المورّد Tessaline Twin والمنشأة خياليان، وجميع بيانات القياس محاكاة، ولا اتصال بأي معدات حقيقية.',
       },
       'local-retrieval': {
         title: 'عرض مفاهيمي · محاكاة استرجاع محلي',
-        note: 'لقطة شاشة من عرض مفاهيمي أعدّته IYC بمبادرة منها. تأتي الإجابات من استرجاع داخل المتصفح على مستندات خيالية، ولا يُستخدم أي نموذج ذكاء اصطناعي مباشر.',
+        note: 'لقطة شاشة من عرض مفاهيمي أعدّته IYC بمبادرة منها. تأتي الإجابات من استرجاع داخل المتصفح على مستندات خيالية، ولا يُستخدم أي نموذج ذكاء اصطناعي فعلي.',
       },
       'original-art': {
         title: 'عرض مفاهيمي · فن رقمي أصلي',
@@ -559,7 +559,7 @@ const ar: Dictionary = {
     whatTitle: 'ما الذي تشاهده',
     whatBody: [
       'كل مشروع في هذا المعرض مفهوم أو نسخة عرض أعدّتها IYC بمبادرة منها. لا يمثّل أيٌّ منها عملًا لعميل، والأسماء التجارية المعروضة علامات مفاهيمية.',
-      'بعض العروض مكتمل كنسخة عرض لكنه لم يُطلَق للعموم، وبعضها لا يزال قيد الإعداد. والصور الحالية مؤقتة إلى أن تُضاف الصور المعتمدة.',
+      'بعض العروض مكتمل كنسخة عرض لكنه لم يُطلَق للعموم، وبعضها لا يزال قيد الإعداد وتظهر له صورة بديلة بدلًا من لقطة الشاشة.',
       'هذا المركز معاينة ثابتة؛ لا يجمع بيانات شخصية، ولا يستقبل استفسارات، ولا يُجري حجوزات.',
     ],
     readingTitle: 'كيف تقرأ حالة المشروع',

@@ -52,7 +52,7 @@ Ownership: these are IYC's own brand assets used on an IYC-owned property. The h
 | D07, D08 | Interface with simulated telemetry / local retrieval simulation. | D07 fictional-vendor framing review. |
 | D09 | Original procedural digital art (code-generated; no third-party artwork). | None beyond names. |
 
-D04 and D06 are **provisional**: pending visual corrections to those demos may supersede them (refresh steps in `docs/MEDIA_PROVENANCE.json`). Arabic alt text needs native review. Display in the Demo Center was owner-instructed on 2026-12-01; public publication is not approved.
+D04 and D06 are final for internal preview use (owner decision 2026-12-01, `docs/MEDIA_ADDENDUM_20261201.json`). D01 and D03–D06 show images the owner reports as generated with ChatGPT image generation (OpenAI) on 2026-11-30; rights are unreviewed (`docs/RELEASE_GATE_PREWORK_20261204.md` §1). Arabic alt text needs native review. Display in the Demo Center was owner-instructed on 2026-12-01; public publication is not approved.
 
 ## Not included
 
